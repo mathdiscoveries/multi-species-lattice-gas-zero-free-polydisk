@@ -1,0 +1,220 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-Species Repulsive Lattice Gases"
+  description: >-
+    For finite simple graphs, 27 compared Lean 4 statements cover six theorem groups (proved in the audited library with zero sorry, zero native_decide, and standard axioms only). Site deletion and rescaling give an inhomogeneous tree-gauge criterion. For q>=1, dissipative couplings |W|<=1, and Mayer cap F>0, the bounded-degree polydisk is open for Delta in {1,2} and closed for Delta>=3, with sharpness witnesses for 0<F<=2q, while a ferromagnetic K_11 shows the need for dissipativity. For integers Delta>=1 and q>=1, strict scalar-objective gaps hold against Scott-Sokal Cor. 5.2 (q=1, F>0), BFPS at F=1 except (1,1) (supremum 1/2), Temmel at F=1 (q>=2), and the shifted-species baseline (q>=2). Forest partitions agree for color-blind fugacities and matching color-independent edge row sums; K_3 separates Potts from soft-core Widom-Rowlinson (unlike weight 1/2), and finite Bethe trees give near-boundary zeros. Cycles satisfy a transfer-trace identity and unconditional O(1/n^2) real-zero pinching for even n>=4 and w_0,w_1 in [0,1] with F>0. Unequal bipartite degree bounds admit strictly larger radii, with quantified finite-graph bidisk corollaries for (4,2), (6,3), and (3,2). Companion archive: https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math-ph", "cond-mat.stat-mech", "math.CO"]
+  msc2020: ["82B20", "82B26", "05C31", "30C15", "68V20"]
+
+sources:
+  - title: "Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-Species Repulsive Lattice Gases"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk"
+    type: paper
+    location: "https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "This Lean 4 + Mathlib package formalizes all 6 of 6 main theorem groups together with their supporting lemmas, rational certificates, and finite-graph/unconditional corollaries unconditionally in pure-kernel Lean 4 across 27 compared theorem targets in Challenge.lean / Solution.lean / comparator.json (definition_names: []; 68 explicit #print axioms queries in MultiSpeciesLatticeGas/Verify.lean; 73 public Sanity.lean theorems; zero outside-Lean barriers within the 27 compared statements, while the BFPS and Temmel G box K_q graph-to-scalar derivations live in the companion paper). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On a problem of Spencer"
+    authors:
+      - "James B. Shearer"
+    id: "https://doi.org/10.1007/BF02579368"
+    type: paper
+    location: "Combinatorica 5 (1985), 241-245 (https://doi.org/10.1007/BF02579368)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Hard-core sharp branching threshold (Delta - 1)^(Delta - 1) / Delta^Delta for independence polynomials of bounded-degree graphs with Delta >= 2; for Delta = 1, the separate degree-one threshold is 1/2, attained by K_2 whose independence polynomial 1 + 2z vanishes at -1/2 (bibliographic metadata verified; paywalled full text not directly read, threshold verified via Scott-Sokal 2005 and Neumann 2025)."
+  - title: "The repulsive lattice gas, the independent-set polynomial, and the Lovász local lemma"
+    authors:
+      - "Alexander D. Scott"
+      - "Alan D. Sokal"
+    id: "arXiv:cond-mat/0309352"
+    type: paper
+    location: "Journal of Statistical Physics 118 (2005), 1151-1261 (https://doi.org/10.1007/s10955-004-2055-4)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Corollary 5.2 single-species (q = 1) soft-core Dobrushin scalar objective (scottSokalPhi, exponent Delta) and Corollary 5.7 hard-core sharp threshold."
+  - title: "An Improvement of the Lovász Local Lemma via Cluster Expansion"
+    authors:
+      - "Rodrigo Bissacot"
+      - "Roberto Fernández"
+      - "Aldo Procacci"
+      - "Benedetto Scoppola"
+    id: "arXiv:0910.1824"
+    type: paper
+    location: "Combinatorics, Probability and Computing 20 (2011), 709-719 (https://doi.org/10.1017/S0963548311000253)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 4 closed-neighborhood cluster-expansion criterion yielding the G box K_q hard-Potts scalar objective (bfpsPhi, F = 1) over triangle-free base graphs."
+  - title: "Sufficient conditions for uniform bounds in abstract polymer systems and explorative partition schemes"
+    authors:
+      - "Christoph Temmel"
+    id: "arXiv:1209.4035"
+    type: paper
+    location: "Journal of Statistical Physics 157 (2014), 1225-1254 (https://doi.org/10.1007/s10955-014-1108-6)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Eq. (21) Returning SCUB criterion yielding the G box K_q hard-Potts scalar objective (temmelPhi, F = 1) over triangle-free base graphs."
+  - title: "Zero-free regions of partition functions with applications to algorithms and graph limits"
+    authors:
+      - "Guus Regts"
+    id: "arXiv:1507.02089"
+    type: paper
+    location: "Combinatorica 38 (2018), 987-1015 (https://doi.org/10.1007/s00493-016-3506-7)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "O(1 / Delta^Delta) multi-state zero-free regions and Section 6 open problem on optimal bounded-degree zero-free bounds."
+  - title: "A Multi-Body Dobrushin-Sokal Criterion - Part I"
+    authors:
+      - "Jan Philipp Neumann"
+    id: "arXiv:2508.12078v1"
+    type: paper
+    location: "arXiv:2508.12078v1 (2025)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 2.1 Eq. (3) multi-body lattice-gas criterion whose pairwise soft-core specialization matches Scott-Sokal Corollary 5.2 (exponent Delta), alongside Section 5 pure hard-core hypergraph independence polynomials."
+  - title: "Cluster expansion for abstract polymer models. New bounds from an old approach"
+    authors:
+      - "Roberto Fernández"
+      - "Aldo Procacci"
+    id: "arXiv:math-ph/0605041"
+    type: paper
+    location: "Communications in Mathematical Physics 274 (2007), 123-140 (https://doi.org/10.1007/s00220-007-0279-2)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Tree-graph improved polymer convergence criterion cited as cluster-expansion background."
+  - title: "Topological and subsystem codes on low-degree graphs with flag qubits"
+    authors:
+      - "C. Chamberland"
+      - "G. Zhu"
+      - "T. J. Yoder"
+      - "J. B. Hertzberg"
+      - "A. W. Cross"
+    id: "arXiv:1907.09528"
+    type: paper
+    location: "Physical Review X 10 (2020), 011022 (https://doi.org/10.1103/PhysRevX.10.011022)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Heavy-hexagonal (3, 2) bipartite degree class cited for the certified bipartite bidisks."
+  - title: "On zero-free regions for the anti-ferromagnetic Potts model on bounded-degree graphs"
+    authors:
+      - "F. Bencs"
+      - "E. Davies"
+      - "V. Patel"
+      - "Guus Regts"
+    id: "arXiv:1812.07532"
+    type: paper
+    location: "Annales de l'Institut Henri Poincaré D 8 (2021), 459-489 (https://doi.org/10.4171/AIHPD/108)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Zero-free regions for vacancy-free antiferromagnetic Potts partition functions cited as nearest-neighbor background."
+  - title: "The limit of the zero locus of the independence polynomial for bounded degree graphs"
+    authors:
+      - "F. Bencs"
+      - "P. Buys"
+      - "H. Peters"
+    id: "arXiv:2111.06451"
+    type: paper
+    location: "Michigan Mathematical Journal 75 (2025), 423-448 (https://doi.org/10.1307/mmj/20226256)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Limit zero locus of the q = 1 hard-core independence polynomial on bounded-degree graphs cited as nearest-neighbor background."
+
+related_formalizations: []
+
+status:
+  scope: "Complete pure-kernel Lean 4 + Mathlib formalization across 11 .lean files (6,413 lines): proves all 6 of 6 main theorem groups together with supporting lemmas, rational certificates, and finite-graph/unconditional corollaries (27 compared theorem targets in comparator.json with 0 definition targets; 68 explicit #print axioms queries in MultiSpeciesLatticeGas/Verify.lean covering named public declarations across the 6 implementation modules, distinct from Sanity.lean's 73 public test/witness theorems and compiler-generated projections/recursors) with zero outside-Lean barriers within the 27 compared statements (the finite-graph G box K_q neighborhood derivations linking BFPS and Temmel to bfpsPhi and temmelPhi live in the companion paper). In the audited MultiSpeciesLatticeGas library and its Solution.lean re-export: zero sorry, zero native_decide, and standard axioms only (Challenge.lean intentionally holds 27 Palomar Comparator proof placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4 kernel checking: the bundled receipt (MultiSpeciesLatticeGas/receipt.json) records the Lean 4 kernel audit via the default lake build (which builds MultiSpeciesLatticeGas, Challenge.lean, and Solution.lean only, omitting Sanity and Verify) together with separate explicit commands lake build MultiSpeciesLatticeGas.Sanity and lake build MultiSpeciesLatticeGas.Verify (or lake build MultiSpeciesLatticeGas MultiSpeciesLatticeGas.Sanity MultiSpeciesLatticeGas.Verify Challenge Solution), plus kernel-expression comparison between Challenge.lean and MultiSpeciesLatticeGas / Solution.lean (Challenge.lean intentionally holds 27 Palomar Comparator proof placeholders). Independent Palomar Comparator verification of Solution.lean against Challenge.lean and automated editorial review are pending submission; recorded audit model identities, prompt transcripts, and session logs are omitted from the public export (tracked in internal repository metadata only)."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical proof checking was performed by the Lean 4 kernel via the default lake build (MultiSpeciesLatticeGas, Challenge.lean, and Solution.lean) together with the separate explicit audit builds lake build MultiSpeciesLatticeGas.Sanity and lake build MultiSpeciesLatticeGas.Verify (or lake build MultiSpeciesLatticeGas MultiSpeciesLatticeGas.Sanity MultiSpeciesLatticeGas.Verify Challenge Solution) and the Challenge/Solution kernel-expression audit recorded in MultiSpeciesLatticeGas/receipt.json (Challenge.lean intentionally holds 27 Palomar Comparator proof placeholders). Independent Palomar Comparator verification and automated editorial review are pending submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while mechanical proof checking was performed by the Lean 4 kernel via the default lake build (MultiSpeciesLatticeGas, Challenge.lean, and Solution.lean) together with the separate explicit audit builds lake build MultiSpeciesLatticeGas.Sanity and lake build MultiSpeciesLatticeGas.Verify (or lake build MultiSpeciesLatticeGas MultiSpeciesLatticeGas.Sanity MultiSpeciesLatticeGas.Verify Challenge Solution) and the Challenge/Solution kernel audit recorded in MultiSpeciesLatticeGas/receipt.json (Challenge.lean intentionally holds 27 Palomar Comparator proof placeholders). Independent Palomar Comparator verification and automated editorial review are pending submission. Recorded audit model identities, prompt transcripts, and session logs are omitted from the public export (tracked in internal repository metadata only). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Within the 27 compared statements (covering all 6 main theorem groups), every theorem is formalized directly over finite simple graphs SimpleGraph V, exact complex grand canonical partition sums, explicit (q + 1) x (q + 1) periodic-ring transfer matrices on SimpleGraph.cycleGraph n, and explicit finite Bethe trees betheTree (Delta - 1) L with no residual gaps inside that compared scope. Outside the Lean compared scope, the finite-graph G box K_q neighborhood derivations linking the cited BFPS (2011) and Temmel (2014) graph criteria to the Lean-checked scalar rational objectives bfpsPhi and temmelPhi are proved in the companion paper."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via MultiSpeciesLatticeGas/Verify.lean (68 explicit #print axioms queries covering named public declarations across the 6 implementation modules, distinct from compiler-generated projections/recursors), MultiSpeciesLatticeGas/Sanity.lean (73 public test and non-vacuity witness theorems), and kernel-expression comparison between Challenge.lean and MultiSpeciesLatticeGas / Solution.lean (in the audited MultiSpeciesLatticeGas library and its Solution.lean re-export: zero sorry, zero native_decide, standard axioms only, while Challenge.lean intentionally holds 27 Palomar Comparator proof placeholders). Independent mechanical replay in the Palomar submission pipeline and automated editorial review are pending submission. An automated statement-fidelity assessment mapped the 27 formal Lean theorem statements against their informal mathematical statements and audited project-local domain definitions; the pinned MultiSpeciesLatticeGas/fidelity.json records the claim-mapping ledger, domain-model checks, non-vacuity witness references, and domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "MultiSpeciesLatticeGas"
+  theorems:
+    - name: "grandPartition_erase_add_damped"
+      informal: "Theorem 1(1) — Site-Multiaffine Deletion–Damping Recursion: For every finite simple graph `G = (V, E)`, active vertex subset `S ⊆ V`, active vertex `u ∈ S`, species count `q`, site fugacities `lam : V → Fin q → ℂ`, and symmetric pair Boltzmann coupling `W`, `grandPartition G S lam W hW = grandPartition G (S.erase u) lam W hW + ∑ c : Fin q, lam u c * grandPartition G (S.erase u) (dampedFugacity G u c lam W) W hW`."
+    - name: "pinnedOccupationRatio_one_add_sum"
+      informal: "Theorem 1(2a) — Pinned Occupation Sum Identity: For every `v ∈ S` such that `grandPartition G (S.erase v) lam W hW ≠ 0` and `grandPartition G S lam W hW ≠ 0`, the pinned occupation ratios `pinnedOccupationRatio G S lam W hW v c` satisfy `1 + ∑ c : Fin q, pinnedOccupationRatio G S lam W hW v c = grandPartition G S lam W hW / grandPartition G (S.erase v) lam W hW` and `1 + ∑ c : Fin q, pinnedOccupationRatio G S lam W hW v c ≠ 0`."
+    - name: "grandPartition_update_site_ratio"
+      informal: "Theorem 1(2b) — Single-Site Rescaling Ratio Formula: For every `v ∈ S`, multiplier vector `m : Fin q → ℂ`, and symmetric coupling `W` with `grandPartition G (S.erase v) lam W hW ≠ 0` and `grandPartition G S lam W hW ≠ 0`, rescaling site `v` alone via `rescaledSiteFugacity lam v m` satisfies `grandPartition G S (rescaledSiteFugacity lam v m) W hW / grandPartition G S lam W hW = 1 - (∑ c : Fin q, (1 - m c) * pinnedOccupationRatio G S lam W hW v c) / (1 + ∑ c : Fin q, pinnedOccupationRatio G S lam W hW v c)`."
+    - name: "single_neighbor_damping_bound"
+      informal: "Supporting Lemma — Single-Neighbor Complex Damping Inequality: For every `q : ℕ`, `r > 0`, `F ≥ 0`, and complex vectors `w, z : Fin q → ℂ` satisfying `‖z c‖ ≤ r / (1 + q r)` for all `c` and `∑ c : Fin q, ‖1 - w c‖ ≤ F`, we have `1 + ∑ c : Fin q, z c ≠ 0` and `‖1 - (∑ c : Fin q, (1 - w c) * z c) / (1 + ∑ c : Fin q, z c)‖ ≤ 1 + F * r`."
+    - name: "rStar_pos_and_quad"
+      informal: "Supporting Lemma — Tree-Gauge Root Quadratic Identity: For every `Δ ≥ 3`, `q ≥ 1`, and `F > 0`, `r = rStar Δ q F` satisfies `r > 0`, `q (Δ - 1) F r^2 + (Δ - 2) F r = 1`, and `q F r^2 < 1`."
+    - name: "grandPartition_norm_ge_pow"
+      informal: "Theorem 2(a) — Inhomogeneous Tree-Gauge Master Criterion: For any finite simple graph `G` with symmetric dissipative couplings (`‖W u v c c'‖ ≤ 1` on edges of `G`), site-dependent active species subsets `Q v ⊆ Fin q`, fugacity caps `α v ≥ 0`, gauge parameters `r v > 0`, directional Mayer bounds `F u v ≥ 0` satisfying `∑_{c' ∈ Q v} ‖1 - W u v c c'‖ ≤ F u v` for every adjacent `u, v` and `c ∈ Q u`, and root margin `η ∈ (0, 1]` such that for every `u ∈ V` and every `U ⊆ G.neighborFinset u` with `|U| < deg_G(u)` or `U = ∅` we have `α u ∏_{v ∈ U} (1 + F u v * r v) ≤ r u / (1 + |Q u| r u)` together with the root-margin inequality `|Q u| α u ∏_{v ∈ G.neighborFinset u} (1 + F u v * r v) ≤ 1 - η`, any fugacity profile satisfying `‖lam v c‖ ≤ α v` on `Q v` and `lam v c = 0` outside `Q v` satisfies `‖grandPartition G Finset.univ lam W hW‖ ≥ η ^ |V|` and `grandPartition G Finset.univ lam W hW ≠ 0`."
+    - name: "polydisk_zero_free_open"
+      informal: "Theorem 2(b, `Δ ∈ {1, 2}`) — Bounded-Degree Open Polydisk: For `Δ ∈ {1, 2}`, `q ≥ 1`, `F > 0`, and every finite simple graph `G` of maximum degree `≤ Δ` with symmetric dissipative couplings of Mayer row-sum `≤ F`, `‖lam v c‖ ≤ (1 - η) * alphaCrit Δ q F` (`η ∈ (0, 1]`) implies `‖grandPartition G Finset.univ lam W hW‖ ≥ η ^ |V|`, and `‖lam v c‖ < alphaCrit Δ q F` for all `v, c` implies `grandPartition G Finset.univ lam W hW ≠ 0`."
+    - name: "polydisk_zero_free_closed"
+      informal: "Theorem 2(b, `Δ ≥ 3`) — Bounded-Degree Closed Polydisk: For `Δ ≥ 3`, `q ≥ 1`, `F > 0`, and every finite simple graph `G` of maximum degree `≤ Δ` with symmetric dissipative couplings of Mayer row-sum `≤ F`, on the closed polydisk `‖lam v c‖ ≤ alphaCrit Δ q F` for all `v, c`, `(1 - q F r_*^2) / (1 + q r_*) > 0`, `‖grandPartition G Finset.univ lam W hW‖ ≥ ((1 - q F r_*^2) / (1 + q r_*)) ^ |V|`, and `grandPartition G Finset.univ lam W hW ≠ 0` where `r_* = rStar Δ q F`."
+    - name: "ferromagnetic_K11_lee_yang_counterexample"
+      informal: "Theorem 2(c) — Necessity of Dissipative Coupling Hypothesis: On the complete graph `K_11 = (⊤ : SimpleGraph (Fin 11))` (`deg ≤ 10`, `q = 1`), the ferromagnetic coupling `W ≡ 2 > 1` retains unit Mayer row-sum `‖1 - 2‖ = 1` where `alphaCrit 10 1 1 = 9^9 / 10^10`, yet at `z = -1 / 32` we have `‖z‖ = 1 / 32 < alphaCrit 10 1 1` and `grandPartition G Finset.univ (fun _ _ => z) W hW = 0`."
+    - name: "alphaCrit_isGreatest_treeGaugePhi"
+      informal: "Supporting Variational Theorem — Global Maximum of Homogeneous Tree-Gauge Objective: For every `Δ ≥ 2`, `q ≥ 1`, and `F > 0`, `rStar Δ q F > 0`, `treeGaugePhi Δ q F (rStar Δ q F) = alphaCrit Δ q F`, and `alphaCrit Δ q F` is the global maximum (`IsGreatest`) of `treeGaugePhi Δ q F r = r / ((1 + q r)(1 + F r)^{Δ - 1})` over all `r > 0`."
+    - name: "scott_sokal_soft_strict_lt"
+      informal: "Theorem 3(1) — Strict Algebraic Dominance Over Scott–Sokal `q = 1` Soft-Core Scalar Objective `scottSokalPhi`: For every `Δ ≥ 1` and `F > 0`, `scottSokalPhi Δ F r = r / ((1 + r)(1 + F r)^Δ)` attains a global maximum `α_ss` on `(0, ∞)` (`IsGreatest`) satisfying `α_ss < alphaCrit Δ 1 F`."
+    - name: "bfps_strict_lt"
+      informal: "Theorem 3(2a) — BFPS Scalar Objective `bfpsPhi` at `F = 1`: For `bfpsPhi Δ q μ = μ / (μ + (1 + (q - 1) μ)(1 + μ)^Δ)` (`F = 1`), at `(Δ, q) = (1, 1)` (`K_2`) `IsLUB {y : ℝ | ∃ μ > 0, bfpsPhi 1 1 μ = y} (alphaCrit 1 1 1)`, while for every `Δ ≥ 1` and `q ≥ 1` with `2 ≤ Δ ∨ 2 ≤ q`, `bfpsPhi Δ q` attains a global maximum `α_bfps` on `(0, ∞)` (`IsGreatest`) satisfying `α_bfps < alphaCrit Δ q 1`."
+    - name: "temmel_scub_strict_lt"
+      informal: "Theorem 3(2b) — Temmel Scalar Objective `temmelPhi` at `F = 1`: For `temmelPhi Δ q μ = μ / ((1 + μ)(1 + (q - 2) μ)(1 + μ)^Δ)` (`F = 1`), at `(Δ, q) = (2, 3)` `IsGreatest {y : ℝ | ∃ μ > 0, temmelPhi 2 3 μ = y} (27 / 256)`, and for every `Δ ≥ 1` and `q ≥ 2`, `temmelPhi Δ q` attains a global maximum `α_tem` on `(0, ∞)` (`IsGreatest`) satisfying `α_tem < alphaCrit Δ q 1`."
+    - name: "grandPartition_forest_mayer_universal"
+      informal: "Theorem 4(a1) — Exact Mayer-Sum Universality on Finite Forests: On any finite acyclic graph `G` (`G.IsAcyclic`), active vertex subset `S ⊆ V`, and species-symmetric site fugacity profile `lam v c = lamSite v`, any two symmetric Boltzmann couplings `W₁, W₂` sharing the same constant row sums `∑_{c'} W₁ u v c c' = ∑_{c'} W₂ u v c c' = q - F u v` on every edge of `G` satisfy `grandPartition G S (fun v _ => lamSite v) W₁ hW₁ = grandPartition G S (fun v _ => lamSite v) W₂ hW₂`."
+    - name: "K3_potts_sub_widomRowlinson"
+      informal: "Theorem 4(a2) — `K_3` Potts vs. Soft-Core Widom–Rowlinson Non-Universality: Both `pottsCoupling3` (`w_0 = 0, w_1 = 1`) and `widomRowlinsonCoupling3` (soft-core Widom–Rowlinson with `w_0 = 1` and unlike occupied weight `w_1 = 1/2`, distinct from hard Widom–Rowlinson where `w_1 = 0`) are symmetric 3-species Boltzmann matrices with identical row sum `2 = 3 - 1`, yet on the triangle `K_3 = (⊤ : SimpleGraph (Fin 3))` at uniform fugacity `z ∈ ℂ`, `grandPartition K_3 univ z pottsCoupling3 - grandPartition K_3 univ z widomRowlinsonCoupling3 = -(9 / 4) * z^3`."
+    - name: "K2_boundary_zero"
+      informal: "Theorem 4(b, `Δ = 1`) — Exact `K_2` Boundary Zero: For every `q ≥ 1`, `F > 0`, and symmetric coupling `W : Fin q → Fin q → ℂ` with constant row sum `∑_{c'} W c c' = q - F`, on `K_2 = (⊤ : SimpleGraph (Fin 2))` at uniform fugacity `z = -alphaCrit 1 q F`, `grandPartition K_2 Finset.univ (fun _ _ => z) (fun _ _ => W) hW = 0`."
+    - name: "bethe_tree_zero_above_alphaCrit"
+      informal: "Theorem 4(b, `Δ ≥ 2`) — Finite Bethe-Tree Real Negative Zeros Arbitrarily Close to `-α_c`: For every `Δ ≥ 2`, `q ≥ 1`, `F > 0`, real symmetric coupling `W : Fin q → Fin q → ℝ` with constant row sum `∑_{c'} W c c' = q - F`, and every `α > alphaCrit Δ q F`, there exist a depth `L ≥ 1` and a real parameter `α₀ ∈ (alphaCrit Δ q F, α]` such that `betheTree (Δ - 1) L` is acyclic, has maximum degree `≤ Δ`, and satisfies `grandPartition (betheTree (Δ - 1) L) Finset.univ (fun _ _ => -α₀) W = 0`."
+    - name: "ring_grandPartition_transfer_trace"
+      informal: "Theorem 5(a) — Periodic Ring `C_n` Transfer-Matrix Trace and Scalar Power-Sum Formula: For every `n ≥ 3`, `q : ℕ`, `z, w0, w1 ∈ ℂ`, and quadratic roots `μ_+, μ_- ∈ ℂ` satisfying `μ_+ + μ_- = 1 + (q - F) z` and `μ_+ μ_- = -F z` where `F = (1 - w0) + (q - 1)(1 - w1)`, on `SimpleGraph.cycleGraph n` with symmetric BEG coupling `begCoupling q w0 w1`, `grandPartition (cycleGraph n) univ z (begCoupling q w0 w1) = (ringTransferMatrix q z w0 w1 ^ n).trace = μ_+^n + μ_-^n + (q - 1) ((w0 - w1) z)^n`."
+    - name: "ring_disorder_variety_exact_zero"
+      informal: "Theorem 5(b) — Disorder Variety `w0 = w1` Exact Real Negative Roots: For every `n ≥ 3`, `q ≥ 1`, `w ∈ [0, 1)` (`F = q (1 - w) > 0`), and mode index `k` with `2 k + 1 < n`, `lam = -1 / ringModeDenomPlus q F ((2 k + 1) π / (2 n))^2 < 0` is an exact real negative zero of `grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun _ _ => lam) (fun _ _ => begCoupling q w w) hW = 0`."
+    - name: "ring_real_zero_sandwich"
+      informal: "Theorem 5(c) — Spin-Sector Subdominance & Non-Asymptotic `O(1 / n^2)` Real-Zero Pinching on Even `C_n`: For `q ≥ 1`, `w0, w1 ∈ [0, 1]`, `F = (1 - w0) + (q - 1)(1 - w1) > 0`, and every even `n ≥ 4`, set `D_n = ringModeDenomPlus q F (π / n)`; if `(q - 1) (|w0 - w1| / (√F · D_n))^n < 2`, then (i) `2 ≤ q` implies `|w0 - w1| ≤ F`, (ii) `F < √F (√q + √F)`, and (iii) there exists `lam0 < 0` with `grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun _ _ => lam0) (fun _ _ => begCoupling q w0 w1) hW = 0` and `alphaCrit 2 q F < |lam0| < 1 / D_n^2 ≤ alphaCrit 2 q F + 2 π^2 alphaCrit 2 q F / n^2`."
+    - name: "bipartite_bidisk_zero_free"
+      informal: "Theorem 6(a) — Sublattice-Asymmetric Bipartite Closed Bidisk: On any finite bipartite graph `G` partitioned by `sideA : V → Bool` (`G.Adj u v → sideA u ≠ sideA v`) with positive integers `Δ_A, Δ_B ≥ 1` bounding the degrees on the respective sides (`G.degree a ≤ Δ_A` for `sideA a = true` and `G.degree b ≤ Δ_B` for `sideA b = false`), active species sets `Q_A, Q_B ⊆ Fin q`, symmetric dissipative couplings (`‖W u v c c'‖ ≤ 1` on edges of `G`), directional Mayer bounds `F_AB, F_BA > 0` (`∑_{c' ∈ Q_B} ‖1 - W a b c c'‖ ≤ F_AB` for each adjacent `a, b` with `sideA a = true` and `c ∈ Q_A`, and `∑_{c' ∈ Q_A} ‖1 - W b a c c'‖ ≤ F_BA` for each adjacent `b, a` with `sideA b = false` and `c ∈ Q_B`), and positive gauge parameters `r_A, r_B > 0` satisfying `|Q_A| F_AB r_A r_B < 1` and `|Q_B| F_BA r_A r_B < 1`, on the closed supported bidisk where `‖lam a c‖ ≤ bipartiteAlpha Δ_A |Q_A| F_AB r_A r_B` for `c ∈ Q_A` and `lam a c = 0` for `c ∉ Q_A` (`sideA a = true`) and where `‖lam b c‖ ≤ bipartiteAlpha Δ_B |Q_B| F_BA r_B r_A` for `c ∈ Q_B` and `lam b c = 0` for `c ∉ Q_B` (`sideA b = false`), we have `η > 0`, `‖grandPartition G Finset.univ lam W hW‖ ≥ η ^ |V|`, and `grandPartition G Finset.univ lam W hW ≠ 0` where `η = min((1 - |Q_A| F_AB r_A r_B) / (1 + |Q_A| r_A), (1 - |Q_B| F_BA r_A r_B) / (1 + |Q_B| r_B))`."
+    - name: "bipartite_asymmetric_strict_enhancement"
+      informal: "Theorem 6(b1) — General Strict Bipartite Enhancement for `Δ_A > Δ_B ≥ 1`: For every `Δ_A > Δ_B ≥ 1`, `q ≥ 1`, and `F > 0`, there exist positive rationals `rA, rB > 0` with `q F rA rB < 1` and `alphaCrit Δ_A q F < min(bipartiteAlpha Δ_A q F rA rB, bipartiteAlpha Δ_B q F rB rA)`."
+    - name: "bipartite_lieb_dice_heavyhex_certificates"
+      informal: "Theorem 6(b2) — Rational Bidisk Enhancement Certificates for Degree Classes `(4, 2)`, `(6, 3)`, and `(3, 2)`: Explicit positive rational pairs `(r_A, r_B)` with `q r_A r_B < 1` certify `min(α_A, α_B) > (13474 / 10000) * alphaCrit 4 3 1` for degree class `(4, 2)` (`CuO_2` Lieb) at `q = 3, F = 1`, `min(α_A, α_B) > (14065 / 10000) * alphaCrit 4 2 1` for degree class `(4, 2)` (`CuO_2` Lieb) at `q = 2, F = 1`, `min(α_A, α_B) > (13422 / 10000) * alphaCrit 6 3 1` for degree class `(6, 3)` (Dice) at `q = 3, F = 1`, and `alphaCrit 3 3 1 = 3 / 32` with `min(α_A, α_B) > (11939 / 10000) * alphaCrit 3 3 1` for degree class `(3, 2)` (Heavy-Hex) at `q = 3, F = 1`."
+    - name: "uniformDissipativeMatrix_polydisk_sharp"
+      informal: "Theorem 4(c) — Admissible Dissipative Polydisk Sharpness Witness Across `0 < F ≤ 2q`: For every `q ≥ 1` and `0 < F ≤ 2 q`, `uniformDissipativeMatrix q F` (`W_{c, c'} = 1 - F / q`) satisfies symmetry `W c c' = W c' c`, entrywise dissipativity `|W c c'| ≤ 1`, Boltzmann row sum `∑_{c'} W c c' = q - F`, and complex Mayer row sum `∑_{c'} ‖1 - (W c c' : ℂ)‖ = F`; on `K_2 = (⊤ : SimpleGraph (Fin 2))` (`deg ≤ 1`) its complex lift satisfies `IsSymmetricCoupling`, `IsDissipativeCoupling`, edge Mayer row-sum `≤ F`, and `grandPartition K_2 Finset.univ (fun _ _ => -alphaCrit 1 q F) W = 0`; and for every `Δ ≥ 2` and `α > alphaCrit Δ q F` there exist `L ≥ 1` and `α₀ ∈ (alphaCrit Δ q F, α]` such that `betheTree (Δ - 1) L` is acyclic with degree `≤ Δ` and the complex lift of `uniformDissipativeMatrix q F` satisfies `IsSymmetricCoupling`, `IsDissipativeCoupling`, edge Mayer row-sum `≤ F`, and `grandPartition (betheTree (Δ - 1) L) Finset.univ (fun _ _ => -α₀) W = 0`."
+    - name: "shifted_species_strict_lt"
+      informal: "Theorem 3(2c) — Shifted-Species Scalar Dominance at `F = 1`: For every `Δ ≥ 1` and `q ≥ 2`, the neutral shifted-species scalar objective `μ ↦ μ / ((1 + (q - 1) μ)(1 + μ)^Δ)` attains its global maximum `alphaCrit (Δ + 1) (q - 1) 1` on `(0, ∞)` (`IsGreatest`), and `alphaCrit (Δ + 1) (q - 1) 1 < alphaCrit Δ q 1`."
+    - name: "ring_real_zero_sandwich_unconditional"
+      informal: "Theorem 5(c') — Unconditional Non-Asymptotic `O(1 / n^2)` Real-Zero Pinching on Even `C_n`: For every `q ≥ 1`, `w0, w1 ∈ [0, 1]` with `F = (1 - w0) + (q - 1)(1 - w1) > 0`, and every even `n ≥ 4`, setting `D_n = ringModeDenomPlus q F (π / n)`, unconditionally (without assuming `hdom`) we have (i) `2 ≤ q` implies `|w0 - w1| ≤ F`, (ii) `F < √F (√q + √F)`, and (iii) there exists `lam0 < 0` with `grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun _ _ => lam0) (fun _ _ => begCoupling q w0 w1) hW = 0` and `alphaCrit 2 q F < |lam0| < 1 / D_n^2 ≤ alphaCrit 2 q F + 2 π^2 alphaCrit 2 q F / n^2`."
+    - name: "bipartite_lieb_dice_heavyhex_zero_free"
+      informal: "Theorem 6(b3) — Quantified Finite-Graph Zero-Free Bidisk Corollary for Degree Classes `(4, 2)`, `(6, 3)`, and `(3, 2)`: For each of the four certified parameter tuples `(Δ_A, Δ_B, q, gain, r_A, r_B)` — `(4, 2, 3, 13474/10000, 1873/3641, 125/462)`, `(4, 2, 2, 14065/10000, 2497/4073, 826/2601)`, `(6, 3, 3, 13422/10000, 1030/3481, 709/3983)`, and `(3, 2, 3, 11939/10000, 61/113, 995/2788)` — and every finite bipartite simple graph `G` partitioned by `sideA : V → Bool` (`G.Adj u v → sideA u ≠ sideA v`) with sublattice degree bounds `G.degree a ≤ Δ_A` (`sideA a = true`) and `G.degree b ≤ Δ_B` (`sideA b = false`), symmetric dissipative couplings `W` (`‖W u v c c'‖ ≤ 1` on edges of `G`) of unit Mayer row-sum (`∑_{c'} ‖1 - W u v c c'‖ ≤ 1` on edges of `G`), and complex fugacities on the closed bidisk `‖lam a c‖ ≤ bipartiteAlpha Δ_A q 1 r_A r_B` (`sideA a = true`) and `‖lam b c‖ ≤ bipartiteAlpha Δ_B q 1 r_B r_A` (`sideA b = false`), we have `gain * alphaCrit Δ_A q 1 < min (bipartiteAlpha Δ_A q 1 r_A r_B) (bipartiteAlpha Δ_B q 1 r_B r_A)`, `0 < η`, `η ^ |V| ≤ ‖grandPartition G Finset.univ lam W hW‖`, and `grandPartition G Finset.univ lam W hW ≠ 0` where `η = min ((1 - q r_A r_B) / (1 + q r_A)) ((1 - q r_A r_B) / (1 + q r_B))`."

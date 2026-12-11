@@ -1,0 +1,86 @@
+'MultiSpeciesLatticeGas.IsSymmetricCoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.IsDissipativeCoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.siteBondWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.dampedFugacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.rescaledSiteFugacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.pinnedOccupationRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.rStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.treeGaugePhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.alphaCrit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.scottSokalPhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.bfpsPhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.temmelPhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.pottsCoupling3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.widomRowlinsonCoupling3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.BetheVertex' does not depend on any axioms
+'MultiSpeciesLatticeGas.betheParent' does not depend on any axioms
+'MultiSpeciesLatticeGas.betheTree' does not depend on any axioms
+'MultiSpeciesLatticeGas.instDecidableRelBetheTree' does not depend on any axioms
+'MultiSpeciesLatticeGas.begCoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ringTransferMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ringModeDenomPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.bipartiteAlpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.uniformDissipativeMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.edgeLiftWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_congr_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_zero_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_erase_add_damped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_update_site_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.single_neighbor_damping_bound_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.single_neighbor_damping_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.rStar_pos_and_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_norm_ge_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.alphaCrit_low_degree_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.polydisk_zero_free_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.polydisk_zero_free_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.bernoulli_sos_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.scottSokal_isGreatest_eq_alphaCrit_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.bfps_strict_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.temmel_scub_strict_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.shifted_species_strict_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.speciesSymWeightedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.exists_active_degree_le_one_of_isAcyclic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.K2_boundary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.betheTree_isAcyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.betheTree_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.betheSubtreeAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.grandPartition_betheTree_eq_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.matrix_pow_trace_eq_sum_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ringTransferMatrix_pow_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ringMode_roots_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ring_real_zero_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.bipartite_bidisk_zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

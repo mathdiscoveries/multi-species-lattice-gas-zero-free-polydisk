@@ -1,0 +1,972 @@
+{
+  "schema_version": 2,
+  "target": "MultiSpeciesLatticeGas",
+  "spec_module": "Challenge",
+  "sources_sha256": "0b25e681b379592b1a038a44a20dd797b39353a7446189ead273123d252d7cf6",
+  "scope": "27 compared theorems C01–C27 in six main theorem groups. Verify.lean issues 68 #print axioms queries. Sanity.lean has 73 theorems = 25 witnesses + 48 definition tests. The physics review covers 24 definitions, including the decidable adjacency instance. C09 and C23 are closed. The compared scope has 0 outside-Lean barriers.",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every finite simple graph `G = (V, E)`, active vertex subset `S ⊆ V`, active vertex `u ∈ S`, species count `q`, site fugacities `lam : V → Fin q → ℂ`, and symmetric pair Boltzmann coupling `W`, `grandPartition G S lam W hW = grandPartition G (S.erase u) lam W hW + ∑ c : Fin q, lam u c * grandPartition G (S.erase u) (dampedFugacity G u c lam W) W hW`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.grandPartition_erase_add_damped",
+      "lean_statement_sha256": "51d5df5b6a90f31a6a3c536c1f1e974b37d368d92dd96a8f519615f32de7f332",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.grandPartition_erase_add_damped_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C02",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `v ∈ S` such that `grandPartition G (S.erase v) lam W hW ≠ 0` and `grandPartition G S lam W hW ≠ 0`, the pinned occupation ratios `pinnedOccupationRatio G S lam W hW v c` satisfy `1 + ∑ c : Fin q, pinnedOccupationRatio G S lam W hW v c = grandPartition G S lam W hW / grandPartition G (S.erase v) lam W hW` and `1 + ∑ c : Fin q, pinnedOccupationRatio G S lam W hW v c ≠ 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum",
+      "lean_statement_sha256": "bacf79611f78e2ed3bc7cb201aeb6c91aa8ef54e414916e31fdaa81acdd2a3bb",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.pinnedOccupationRatio_one_add_sum_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C03",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `v ∈ S`, multiplier vector `m : Fin q → ℂ`, and symmetric coupling `W` with `grandPartition G (S.erase v) lam W hW ≠ 0` and `grandPartition G S lam W hW ≠ 0`, rescaling site `v` alone via `rescaledSiteFugacity lam v m` satisfies `grandPartition G S (rescaledSiteFugacity lam v m) W hW / grandPartition G S lam W hW = 1 - (∑ c : Fin q, (1 - m c) * pinnedOccupationRatio G S lam W hW v c) / (1 + ∑ c : Fin q, pinnedOccupationRatio G S lam W hW v c)`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+      "lean_statement_sha256": "6cc9ff8acc5a5fa73de31549d44cd87dc2bcf99429c32cdcd866686b98adf3f1",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.grandPartition_update_site_ratio_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C04",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every `q : ℕ`, `r > 0`, `F ≥ 0`, and complex vectors `w, z : Fin q → ℂ` satisfying `‖z c‖ ≤ r / (1 + q r)` for all `c` and `∑ c : Fin q, ‖1 - w c‖ ≤ F`, we have `1 + ∑ c : Fin q, z c ≠ 0` and `‖1 - (∑ c : Fin q, (1 - w c) * z c) / (1 + ∑ c : Fin q, z c)‖ ≤ 1 + F * r`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+      "lean_statement_sha256": "92c7005f787c296c281e2e43db80e43bf76473754e6f799fb7e853bfd6de2c28",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.single_neighbor_damping_bound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C05",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every `Δ ≥ 3`, `q ≥ 1`, and `F > 0`, `r = rStar Δ q F` satisfies `r > 0`, `q (Δ - 1) F r^2 + (Δ - 2) F r = 1`, and `q F r^2 < 1`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.rStar_pos_and_quad",
+      "lean_statement_sha256": "455fc56f9ab2da2a1b88283f8f3cb904ca995870da6ecd276caffc159d930835",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.rStar_pos_and_quad_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C06",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For any finite simple graph `G` with symmetric dissipative couplings (`‖W u v c c'‖ ≤ 1` on edges of `G`), site-dependent active species subsets `Q v ⊆ Fin q`, fugacity caps `α v ≥ 0`, gauge parameters `r v > 0`, directional Mayer bounds `F u v ≥ 0` satisfying `∑_{c' ∈ Q v} ‖1 - W u v c c'‖ ≤ F u v` for every adjacent `u, v` and `c ∈ Q u`, and root margin `η ∈ (0, 1]` such that for every `u ∈ V` and every `U ⊆ G.neighborFinset u` with `|U| < deg_G(u)` or `U = ∅` we have `α u ∏_{v ∈ U} (1 + F u v * r v) ≤ r u / (1 + |Q u| r u)` together with the root-margin inequality `|Q u| α u ∏_{v ∈ G.neighborFinset u} (1 + F u v * r v) ≤ 1 - η`, any fugacity profile satisfying `‖lam v c‖ ≤ α v` on `Q v` and `lam v c = 0` outside `Q v` satisfies `‖grandPartition G Finset.univ lam W hW‖ ≥ η ^ |V|` and `grandPartition G Finset.univ lam W hW ≠ 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+      "lean_statement_sha256": "6eff2a4526afe75efaed28f49d382c8e845f5d40e314dc46875e8843a3b2cba9",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.grandPartition_norm_ge_pow_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C07",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For `Δ ∈ {1, 2}`, `q ≥ 1`, `F > 0`, and every finite simple graph `G` of maximum degree `≤ Δ` with symmetric dissipative couplings of Mayer row-sum `≤ F`, `‖lam v c‖ ≤ (1 - η) * alphaCrit Δ q F` (`η ∈ (0, 1]`) implies `‖grandPartition G Finset.univ lam W hW‖ ≥ η ^ |V|`, and `‖lam v c‖ < alphaCrit Δ q F` for all `v, c` implies `grandPartition G Finset.univ lam W hW ≠ 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.polydisk_zero_free_open",
+      "lean_statement_sha256": "f86525601bf5e348934f4ad63d1a5e23780176686564a4c721dc3359ff6560a3",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_open_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C08",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For `Δ ≥ 3`, `q ≥ 1`, `F > 0`, and every finite simple graph `G` of maximum degree `≤ Δ` with symmetric dissipative couplings of Mayer row-sum `≤ F`, on the closed polydisk `‖lam v c‖ ≤ alphaCrit Δ q F` for all `v, c`, `(1 - q F r_*^2) / (1 + q r_*) > 0`, `‖grandPartition G Finset.univ lam W hW‖ ≥ ((1 - q F r_*^2) / (1 + q r_*)) ^ |V|`, and `grandPartition G Finset.univ lam W hW ≠ 0` where `r_* = rStar Δ q F`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+      "lean_statement_sha256": "970777308e53c23e4019a85371d3c0bf780431127146829645de5dd667e94893",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_closed_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C09",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "On the complete graph `K_11 = (⊤ : SimpleGraph (Fin 11))` (`deg ≤ 10`, `q = 1`), the ferromagnetic coupling `W ≡ 2 > 1` retains unit Mayer row-sum `‖1 - 2‖ = 1` where `alphaCrit 10 1 1 = 9^9 / 10^10`, yet at `z = -1 / 32` we have `‖z‖ = 1 / 32 < alphaCrit 10 1 1` and `grandPartition G Finset.univ (fun _ _ => z) W hW = 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+      "lean_statement_sha256": "5aee4515b3f14f773f6e42bc85bb3137f3cdaf92795d3a1cc6a68fb93cf47f67",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C10",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every `Δ ≥ 2`, `q ≥ 1`, and `F > 0`, `rStar Δ q F > 0`, `treeGaugePhi Δ q F (rStar Δ q F) = alphaCrit Δ q F`, and `alphaCrit Δ q F` is the global maximum (`IsGreatest`) of `treeGaugePhi Δ q F r = r / ((1 + q r)(1 + F r)^{Δ - 1})` over all `r > 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi",
+      "lean_statement_sha256": "29033325d4643be2d8f55295f64ad9fd9c6395a212f9fe664e738e8ceb8791c0",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.alphaCrit_isGreatest_treeGaugePhi_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `Δ ≥ 1` and `F > 0`, `scottSokalPhi Δ F r = r / ((1 + r)(1 + F r)^Δ)` attains a global maximum `α_ss` on `(0, ∞)` (`IsGreatest`) satisfying `α_ss < alphaCrit Δ 1 F`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt",
+      "lean_statement_sha256": "1e7451af19a40029190c250b67ca545bdb4e632165e272f36c6d022d75043db4",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.scott_sokal_soft_strict_lt_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C12",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For `bfpsPhi Δ q μ = μ / (μ + (1 + (q - 1) μ)(1 + μ)^Δ)` (`F = 1`), at `(Δ, q) = (1, 1)` (`K_2`) `IsLUB {y : ℝ | ∃ μ > 0, bfpsPhi 1 1 μ = y} (alphaCrit 1 1 1)`, while for every `Δ ≥ 1` and `q ≥ 1` with `2 ≤ Δ ∨ 2 ≤ q`, `bfpsPhi Δ q` attains a global maximum `α_bfps` on `(0, ∞)` (`IsGreatest`) satisfying `α_bfps < alphaCrit Δ q 1`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.bfps_strict_lt",
+      "lean_statement_sha256": "3c3e1aa68b4866fe384b1b8a9afa52aae775256182fc33c378f71a2f06052556",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.bfps_strict_lt_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C13",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For `temmelPhi Δ q μ = μ / ((1 + μ)(1 + (q - 2) μ)(1 + μ)^Δ)` (`F = 1`), at `(Δ, q) = (2, 3)` `IsGreatest {y : ℝ | ∃ μ > 0, temmelPhi 2 3 μ = y} (27 / 256)`, and for every `Δ ≥ 1` and `q ≥ 2`, `temmelPhi Δ q` attains a global maximum `α_tem` on `(0, ∞)` (`IsGreatest`) satisfying `α_tem < alphaCrit Δ q 1`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.temmel_scub_strict_lt",
+      "lean_statement_sha256": "f60852aeb6b286563afe8cae7ffb4a4f88afd1d9edf1439b032565251519d486",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.temmel_scub_strict_lt_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C14",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "On any finite acyclic graph `G` (`G.IsAcyclic`), active vertex subset `S ⊆ V`, and species-symmetric site fugacity profile `lam v c = lamSite v`, any two symmetric Boltzmann couplings `W₁, W₂` sharing the same constant row sums `∑_{c'} W₁ u v c c' = ∑_{c'} W₂ u v c c' = q - F u v` on every edge of `G` satisfy `grandPartition G S (fun v _ => lamSite v) W₁ hW₁ = grandPartition G S (fun v _ => lamSite v) W₂ hW₂`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal",
+      "lean_statement_sha256": "e2e15c4876faae8ed133497c14774b90bac119f5dc3cab77e742227bede08990",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.grandPartition_forest_mayer_universal_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C15",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "Both `pottsCoupling3` and `widomRowlinsonCoupling3` are symmetric 3-species Boltzmann matrices with identical row sum `2 = 3 - 1`, yet on the triangle `K_3 = (⊤ : SimpleGraph (Fin 3))` at uniform fugacity `z ∈ ℂ`, `grandPartition K_3 univ z pottsCoupling3 - grandPartition K_3 univ z widomRowlinsonCoupling3 = -(9 / 4) * z^3`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+      "lean_statement_sha256": "ba5b19096c5e6bff33152ac2d30ab6dcbe7934ce2f257d52f952187fc05c5e1e",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.K3_potts_sub_widomRowlinson_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C16",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `q ≥ 1`, `F > 0`, and symmetric coupling `W : Fin q → Fin q → ℂ` with constant row sum `∑_{c'} W c c' = q - F`, on `K_2 = (⊤ : SimpleGraph (Fin 2))` at uniform fugacity `z = -alphaCrit 1 q F`, `grandPartition K_2 Finset.univ (fun _ _ => z) (fun _ _ => W) hW = 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.K2_boundary_zero",
+      "lean_statement_sha256": "205d850decfef48cba088e424d255abe741f6fabe943ac8e1c58c843328b8492",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.K2_boundary_zero_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C17",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `Δ ≥ 2`, `q ≥ 1`, `F > 0`, real symmetric coupling `W : Fin q → Fin q → ℝ` with constant row sum `∑_{c'} W c c' = q - F`, and every `α > alphaCrit Δ q F`, there exist a depth `L ≥ 1` and a real parameter `α₀ ∈ (alphaCrit Δ q F, α]` such that `betheTree (Δ - 1) L` is acyclic, has maximum degree `≤ Δ`, and satisfies `grandPartition (betheTree (Δ - 1) L) Finset.univ (fun _ _ => -α₀) W = 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit",
+      "lean_statement_sha256": "0093e8bfd8ddd498d87ff77d2bb1a086e5b2d5acb6d32939f00514580b37ea13",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.bethe_tree_zero_above_alphaCrit_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C18",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `n ≥ 3`, `q : ℕ`, `z, w0, w1 ∈ ℂ`, and quadratic roots `μ_+, μ_- ∈ ℂ` satisfying `μ_+ + μ_- = 1 + (q - F) z` and `μ_+ μ_- = -F z` where `F = (1 - w0) + (q - 1)(1 - w1)`, on `SimpleGraph.cycleGraph n` with symmetric BEG coupling `begCoupling q w0 w1`, `grandPartition (cycleGraph n) univ z (begCoupling q w0 w1) = (ringTransferMatrix q z w0 w1 ^ n).trace = μ_+^n + μ_-^n + (q - 1) ((w0 - w1) z)^n`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace",
+      "lean_statement_sha256": "c9b309bf48af0325740040c3e51970bbc9ac4279d504c8b808b415acc63d8583",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.ring_grandPartition_transfer_trace_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C19",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `n ≥ 3`, `q ≥ 1`, `w ∈ [0, 1)` (`F = q (1 - w) > 0`), and mode index `k` with `2 k + 1 < n`, `lam = -1 / ringModeDenomPlus q F ((2 k + 1) π / (2 n))^2 < 0` is an exact real negative zero of `grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun _ _ => lam) (fun _ _ => begCoupling q w w) hW = 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+      "lean_statement_sha256": "e0a1831fb62cbc6f5ac8ea7d2778049b272bf9fb3f0fc87b7bbd05192b74cd3f",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.ring_disorder_variety_exact_zero_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C20",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For `q ≥ 1`, `w0, w1 ∈ [0, 1]`, `F = (1 - w0) + (q - 1)(1 - w1) > 0`, and every even `n ≥ 4`, set `D_n = ringModeDenomPlus q F (π / n)`; if `(q - 1) (|w0 - w1| / (√F · D_n))^n < 2`, then (i) `2 ≤ q` implies `|w0 - w1| ≤ F`, (ii) `F < √F (√q + √F)`, and (iii) there exists `lam0 < 0` with `grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun _ _ => lam0) (fun _ _ => begCoupling q w0 w1) hW = 0` and `alphaCrit 2 q F < |lam0| < 1 / D_n^2 ≤ alphaCrit 2 q F + 2 π^2 alphaCrit 2 q F / n^2`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+      "lean_statement_sha256": "a96bd9ba1974c722c34d771be634c180b7d8892e65fef7d7cf489806367ae462",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C21",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "On any finite bipartite graph `G` partitioned by `sideA : V → Bool` (`G.Adj u v → sideA u ≠ sideA v`) with positive integers `Δ_A, Δ_B ≥ 1` bounding the degrees on the respective sides (`G.degree a ≤ Δ_A` for `sideA a = true` and `G.degree b ≤ Δ_B` for `sideA b = false`), active species sets `Q_A, Q_B ⊆ Fin q`, symmetric dissipative couplings (`‖W u v c c'‖ ≤ 1` on edges of `G`), directional Mayer bounds `F_AB, F_BA > 0` (`∑_{c' ∈ Q_B} ‖1 - W a b c c'‖ ≤ F_AB` for each adjacent `a, b` with `sideA a = true` and `c ∈ Q_A`, and `∑_{c' ∈ Q_A} ‖1 - W b a c c'‖ ≤ F_BA` for each adjacent `b, a` with `sideA b = false` and `c ∈ Q_B`), and positive gauge parameters `r_A, r_B > 0` satisfying `|Q_A| F_AB r_A r_B < 1` and `|Q_B| F_BA r_A r_B < 1`, on the closed supported bidisk where `‖lam a c‖ ≤ bipartiteAlpha Δ_A |Q_A| F_AB r_A r_B` for `c ∈ Q_A` and `lam a c = 0` for `c ∉ Q_A` (`sideA a = true`) and where `‖lam b c‖ ≤ bipartiteAlpha Δ_B |Q_B| F_BA r_B r_A` for `c ∈ Q_B` and `lam b c = 0` for `c ∉ Q_B` (`sideA b = false`), we have `η > 0`, `‖grandPartition G Finset.univ lam W hW‖ ≥ η ^ |V|`, and `grandPartition G Finset.univ lam W hW ≠ 0` where `η = min((1 - |Q_A| F_AB r_A r_B) / (1 + |Q_A| r_A), (1 - |Q_B| F_BA r_A r_B) / (1 + |Q_B| r_B))`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+      "lean_statement_sha256": "e242a136457d8d7f9f1aff0f9e37f1079da8baf3fc90f749a196f7519969f4d2",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.bipartite_bidisk_zero_free_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C22",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `Δ_A > Δ_B ≥ 1`, `q ≥ 1`, and `F > 0`, there exist positive rationals `rA, rB > 0` with `q F rA rB < 1` and `alphaCrit Δ_A q F < min(bipartiteAlpha Δ_A q F rA rB, bipartiteAlpha Δ_B q F rB rA)`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement",
+      "lean_statement_sha256": "29188d8d40a4c23cbb061f13aa6a7837231a767f4ba4725dc6e6c76226bca443",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.bipartite_asymmetric_strict_enhancement_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C23",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "Explicit positive rational pairs `(r_A, r_B)` with `q r_A r_B < 1` certify `min(α_A, α_B) > (13474 / 10000) * alphaCrit 4 3 1` for degree class `(4, 2)` (`CuO_2` Lieb) at `q = 3, F = 1`, `min(α_A, α_B) > (14065 / 10000) * alphaCrit 4 2 1` for degree class `(4, 2)` (`CuO_2` Lieb) at `q = 2, F = 1`, `min(α_A, α_B) > (13422 / 10000) * alphaCrit 6 3 1` for degree class `(6, 3)` (Dice) at `q = 3, F = 1`, and `alphaCrit 3 3 1 = 3 / 32` with `min(α_A, α_B) > (11939 / 10000) * alphaCrit 3 3 1` for degree class `(3, 2)` (Heavy-Hex) at `q = 3, F = 1` (yielding finite-graph zero-free bidisks via `C21` on finite bipartite graphs with those sublattice degree bounds).",
+      "lean_theorem": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates",
+      "lean_statement_sha256": "588c802e6ceab8ce831894fc7a46f11fd9c5c30031a3714be9a2d2167f37c1ce",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C24",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `q ≥ 1` and `0 < F ≤ 2 q`, `uniformDissipativeMatrix q F` (`W_{c, c'} = 1 - F / q`) satisfies symmetry `W c c' = W c' c`, entrywise dissipativity `|W c c'| ≤ 1`, Boltzmann row sum `∑_{c'} W c c' = q - F`, and complex Mayer row sum `∑_{c'} ‖1 - (W c c' : ℂ)‖ = F`; on `K_2 = (⊤ : SimpleGraph (Fin 2))` (`deg ≤ 1`) its complex lift satisfies `IsSymmetricCoupling`, `IsDissipativeCoupling`, edge Mayer row-sum `≤ F`, and `grandPartition K_2 Finset.univ (fun _ _ => -alphaCrit 1 q F) W = 0`; and for every `Δ ≥ 2` and `α > alphaCrit Δ q F` there exist `L ≥ 1` and `α₀ ∈ (alphaCrit Δ q F, α]` such that `betheTree (Δ - 1) L` is acyclic with degree `≤ Δ` and the complex lift of `uniformDissipativeMatrix q F` satisfies `IsSymmetricCoupling`, `IsDissipativeCoupling`, edge Mayer row-sum `≤ F`, and `grandPartition (betheTree (Δ - 1) L) Finset.univ (fun _ _ => -α₀) W = 0`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp",
+      "lean_statement_sha256": "ea9dadd5af54bd2728d6b2d9a599133b6a6ec28a2a18813affedf843420195e0",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.uniformDissipativeMatrix_polydisk_sharp_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C25",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `Δ ≥ 1` and `q ≥ 2`, the neutral shifted-species scalar objective `μ ↦ μ / ((1 + (q - 1) μ)(1 + μ)^Δ)` attains its global maximum `alphaCrit (Δ + 1) (q - 1) 1` on `(0, ∞)` (`IsGreatest`), and `alphaCrit (Δ + 1) (q - 1) 1 < alphaCrit Δ q 1`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+      "lean_statement_sha256": "b7fecd51c341d32601b2971d5c9bc0387baf6d59e39e9d026e8c4b40a966497e",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.shifted_species_strict_lt_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C26",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every `q ≥ 1`, `w0, w1 ∈ [0, 1]` with `F = (1 - w0) + (q - 1)(1 - w1) > 0`, and every even `n ≥ 4`, setting `D_n = ringModeDenomPlus q F (π / n)`, unconditionally (without assuming the spin-sector subdominance hypothesis `hdom`) we have (i) `2 ≤ q` implies `|w0 - w1| ≤ F`, (ii) `F < √F (√q + √F)`, and (iii) there exists `lam0 < 0` with `grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun _ _ => lam0) (fun _ _ => begCoupling q w0 w1) hW = 0` and `alphaCrit 2 q F < |lam0| < 1 / D_n^2 ≤ alphaCrit 2 q F + 2 π^2 alphaCrit 2 q F / n^2`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+      "lean_statement_sha256": "c72e259b77abf61bbf80e7733f00bba46c043139af3147f12437becb7e7a3e96",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_unconditional_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C27",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For each of the four certified parameter tuples `(Δ_A, Δ_B, q, gain, r_A, r_B)` — `(4, 2, 3, 13474/10000, 1873/3641, 125/462)`, `(4, 2, 2, 14065/10000, 2497/4073, 826/2601)`, `(6, 3, 3, 13422/10000, 1030/3481, 709/3983)`, and `(3, 2, 3, 11939/10000, 61/113, 995/2788)` — and every finite bipartite simple graph `G` partitioned by `sideA : V → Bool` (`G.Adj u v → sideA u ≠ sideA v`) with sublattice degree bounds `G.degree a ≤ Δ_A` (`sideA a = true`) and `G.degree b ≤ Δ_B` (`sideA b = false`), symmetric dissipative couplings `W` (`‖W u v c c'‖ ≤ 1` on edges of `G`) of unit Mayer row-sum (`∑_{c'} ‖1 - W u v c c'‖ ≤ 1` on edges of `G`), and complex fugacities on the closed bidisk `‖lam a c‖ ≤ bipartiteAlpha Δ_A q 1 r_A r_B` (`sideA a = true`) and `‖lam b c‖ ≤ bipartiteAlpha Δ_B q 1 r_B r_A` (`sideA b = false`), we have `gain * alphaCrit Δ_A q 1 < min (bipartiteAlpha Δ_A q 1 r_A r_B) (bipartiteAlpha Δ_B q 1 r_B r_A)`, `0 < η`, `η ^ |V| ≤ ‖grandPartition G Finset.univ lam W hW‖`, and `grandPartition G Finset.univ lam W hW ≠ 0` where `η = min ((1 - q r_A r_B) / (1 + q r_A)) ((1 - q r_A r_B) / (1 + q r_B))`.",
+      "lean_theorem": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free",
+      "lean_statement_sha256": "f7129c44a9d0cdfe657e82bc4b70081e529c0d9270bfe8d1c4ef1b3ed954a448",
+      "nonvacuous_witness": "MultiSpeciesLatticeGas.Sanity.bipartite_lieb_dice_heavyhex_zero_free_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.K2_boundary_zero",
+      "justification": "The prescribed row sum subtracts (F:ℂ) from (q:ℂ). Negative real parts are allowed."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+      "justification": "The cubic coefficient divides the complex numeral 9 by 4, a nonzero complex denominator for every z."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+      "justification": "The ordered Potts minus Widom–Rowlinson difference and signed cubic coefficient are complex arithmetic."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.alphaCrit",
+      "justification": "The Δ=0 branch is constant. For q≥1,F>0 the other denominators are q+√(qF)>0, (√q+√F)²>0, or the product of positive gauge factors at positive rStar. Unrestricted calls use total division."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.alphaCrit",
+      "justification": "The degree-one radicand qF and the degree-two radicands q,F are positive under q≥1,F>0. Other branches use zero or rStar. Negative F is accepted only as unrestricted input to the total definition."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit",
+      "justification": "The genuine natural difference Δ−1 sets branching in the vertex type and graph. Δ≥2 gives at least one branch. The separate Boltzmann row sum q−F uses ℝ."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bfpsPhi",
+      "justification": "For μ>0 and q≥1, 1+(q−1)μ≥1 and (1+μ)^Δ>0. Adding μ makes the divisor positive, including the exceptional (1,1) case. The standalone definition permits poles."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bfpsPhi",
+      "justification": "The coefficient (q:ℝ)−1 is real. It equals −1 for q=0 in the standalone function."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartiteAlpha",
+      "justification": "For positive gauges and F_dir>0, both 1+q_side r_self and 1+F_dir r_other are positive, including q_side=0 or exponent zero. Arbitrary real arguments need not have this property."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bipartiteAlpha",
+      "justification": "The exponent is the natural predecessor of the side degree bound. This returns zero at degree zero or one. C21–C23 and C27 use positive side bounds, so no exponent underflows."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+      "justification": "The two η denominators are at least 1 since they use nonnegative color counts times positive own-side radii. Each numerator is positive by its own strict product bound."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+      "justification": "In both directed Mayer bounds 1−W is complex. Both slack numerators 1−|Q|F_dir r_A r_B are real and positive by hypothesis."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates",
+      "justification": "The radius denominators 3641, 462, 4073, 2601, 3481, 3983, 113 and 2788, the scale 10000, and 32 in 3/32 are positive real numerals. All substituted side radii and F=1 are positive."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free",
+      "justification": "All four branches use positive numeral denominators for the gain and gauges. Both 1+q r_A and 1+q r_B exceed 1, as do the bases of the side-radius power factors. Thus no tuple or margin invokes division by zero."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free",
+      "justification": "The defect 1−W is complex and the numerator 1−q r_A r_B is real, positive in every hcase branch by the corresponding C23 certificate. Both degree predecessors inside the side radii are natural with degree at least 2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+      "justification": "The fixed z divides by 32 in ℂ. Its norm uses real 32, and the critical radius divides by the positive real power 10¹⁰."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+      "justification": "The term 1−W is the complex value −1 at W=2. Its norm equals 1. The negative fugacity also lives in ℂ."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal",
+      "justification": "Both row-sum specifications use the complex cast of q minus the complex edge value F(u,v)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+      "justification": "The branch constraint divides r(u) by 1+|Q(u)|r(u)≥1 for every u. An empty active-color set gives exactly 1."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+      "justification": "Each 1−W is taken in ℂ before its norm, and 1−η in the root constraint is real. The strict cardinality comparison subtracts nothing."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+      "justification": "hFull protects the rescaled-to-original quotient, hErase protects each pinned ratio, and C02 makes 1+ΣR the quotient of two nonzero complex numbers. The rescaled partition itself may vanish."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+      "justification": "Both 1−m(c) and 1 minus the pinned correction are complex field differences. Site erasure is a finite-set operation."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.pinnedOccupationRatio",
+      "justification": "The bare definition permits a zero erased partition and then returns zero by total complex division. C02 and C03 explicitly require the erased partition to be nonzero whenever they use this as a ratio."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum",
+      "justification": "hErase guards Z(S)/Z(S.erase v) and each pinned term. hFull then makes their stated sum plus 1 nonzero."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+      "justification": "C05 supplies rStar>0 for Δ≥3, q≥1, F>0. Thus 1+qrStar>0, and qFrStar²<1 makes the numerator positive as required for the norm estimate."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+      "justification": "The Mayer defect 1−W is complex. The slack 1−qFr² is real after the cast of q, and C05 gives its strict positivity."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.polydisk_zero_free_open",
+      "justification": "The edge defect 1−W is complex, and the shrinkage 1−η is real for 0<η≤1, including zero at η=1."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.rStar",
+      "justification": "Degrees 1 and 2 divide by √(qF)>0 on q≥1,F>0. For Δ=d+3, b=(d+1)F>0 and a=q(d+2)F>0 give √(b²+4a)+b>0. Degree zero has no division. F=0 is a totalized case outside these applications."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.rStar",
+      "justification": "For q≥1,F>0, qF>0 and b²+4a>0 with a=q(d+2)F. At arbitrary F a negative radicand invokes the total real square root. No theorem treats that value as a positive optimizer."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.rStar_pos_and_quad",
+      "justification": "Lean casts Δ to ℝ before both Δ−1 and Δ−2 in the equation. Its degree guard also gives Δ≥3."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.ringModeDenomPlus",
+      "justification": "Real.sqrt is total for arbitrary F and θ. C19, C20 and C26 all have 0<F≤q and 0<θ<π/2. Hence the second radicand is at least q cos²θ>0, and the first is positive."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ringModeDenomPlus",
+      "justification": "The second radicand subtracts F sin²θ from the real cast of q. It can be negative on unrestricted inputs."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+      "justification": "The angle uses 2n>0. From 2k+1<n and 0<F=q(1−w)≤q, cos θ>0 and q−F sin²θ≥q cos²θ>0. Thus the squared mode denominator is positive."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+      "justification": "The factor 1−w in F is real and positive when w<1. The sign of the real fugacity is field negation."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace",
+      "justification": "The row coefficient, q−1, the weight defects and w₀−w₁ are complex differences. For q=0 the spin coefficient is −1."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+      "justification": "Even n≥4 gives n,n²>0 and cos(π/n)>0. The weight bounds and q≥1 give 0<F≤q, so D_n>0 and √F D_n>0 even before using the spin-mode inequality. Both reciprocal squares are legitimate."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+      "justification": "The premise gives F>0 and q≥1, and the weight intervals imply F≤q. Thus √F and √q are positive and the nested second root at π/n has radicand at least q cos²(π/n)>0."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+      "justification": "The weight defects, w₀−w₁, and the cast q minus 1 in F and the spin condition are real. At q=1 only the multiplicity vanishes."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+      "justification": "Both n and n² are positive. The angle lies in (0,π/4], so D_n is a sum of positive terms and its squared reciprocal is well-defined. α_c(2,q,F) also has positive denominator. These facts use only the physical hypotheses."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+      "justification": "The premises imply 0<F≤q and q≥1. At θ=π/n with even n≥4, q−F sin²θ≥q cos²θ>0. Every real square root in F’s mode or the threshold inequality has a positive radicand."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+      "justification": "In F the cast of q precedes subtraction, so q−1 is a real multiplicity. The weight defects and w₀−w₁ are real too. At q=1 the off-diagonal term in F vanishes legitimately."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.scottSokalPhi",
+      "justification": "C11 takes r>0 and F>0, making (1+r)(1+Fr)^Δ positive. Negative arbitrary arguments of the definition can produce a pole."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+      "justification": "On the image domain μ>0, both 1+(q−1)μ and 1+μ are positive. Their powered product is nonzero. Both critical radii have positive species counts, F=1 and positive degrees."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+      "justification": "In the image set the coefficient is (q:ℝ)−1. In both α_c arguments with shifted species the predecessor q−1 is natural. Since 2≤q, it equals the ordinary difference and leaves at least one species."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+      "justification": "Since r>0, 1+qr≥1. The triangle bound gives ‖Σz‖≤qr/(1+qr)<1, protecting the complex denominator 1+Σz even at q=0."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+      "justification": "The defect 1−w(c) and the outer 1 minus the quotient are complex. Their norms are real."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.temmelPhi",
+      "justification": "At q≥2 and μ>0 the middle factor 1+(q−2)μ≥1. Both powers or factors of 1+μ are positive. Outside this domain the function uses total real division."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.temmelPhi",
+      "justification": "The cast (q:ℝ)−2 can be negative at q=0,1. C13 restricts q≥2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.temmel_scub_strict_lt",
+      "justification": "The distinguished maximum divides by the positive real numeral 256. Both image sets evaluate temmelPhi only at positive μ and color counts at least 2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.treeGaugePhi",
+      "justification": "On the positive-radius domain in C10 the terms 1+qr and 1+Fr are positive, so their powered product cannot vanish. The standalone real function is defined also at poles."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.treeGaugePhi",
+      "justification": "The natural exponent Δ−1 is zero at degrees 0 and 1. C10 assumes Δ≥2. Degree 1 gives the intended zeroth power when considering that boundary separately."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix",
+      "justification": "F is divided by the real cast of q. C24 requires q≥1. At q=0 the scalar division is total and no matrix entry is indexed by Fin 0."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix",
+      "justification": "The entry 1−F/(q:ℝ) is real and can be negative, attaining −1 at F=2q with q>0."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp",
+      "justification": "Only Δ−1 in the tree branch is natural. The quantified premise Δ≥2 guards every occurrence. The row difference q−F is real and the lifted defects 1−W are complex."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.widomRowlinsonCoupling3",
+      "justification": "Only the unequal-color branch divides, giving 1/2 in ℂ with nonzero denominator 2."
+    }
+  ],
+  "discipline": "physics",
+  "domain_model_checks": [
+    {
+      "decl": "MultiSpeciesLatticeGas.BetheVertex",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 4(b), C17. Address representation of a finite rooted Cayley-tree branch.",
+      "restrictions": [
+        "Vertices have a finite depth bound L and an address in a b-letter alphabet."
+      ],
+      "restriction_excerpts": [
+        "Σ d : Fin (L + 1), Fin d.val → Fin b"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.IsDissipativeCoupling",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 2(a–c), C06–C09. Contractive complex pair Boltzmann weights.",
+      "restrictions": [
+        "Interacting pairs have entrywise modulus at most one."
+      ],
+      "restriction_excerpts": [
+        "(hDiss : IsDissipativeCoupling G W)",
+        "dissipative couplings |W|<=1"
+      ],
+      "stated_in": [
+        "theorem",
+        "project.description"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 1(1), C01. Exchange symmetry of an unoriented pair Boltzmann factor.",
+      "restrictions": [
+        "The supplied coupling table must obey exchange symmetry on all vertex pairs, including nonedges."
+      ],
+      "restriction_excerpts": [
+        "∀ u v c c', W u v c c' = W v u c' c"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.alphaCrit",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorems 2(b) and 4(b–c), C07–C08, C16–C17 and C24. Uniform zero-free radius.",
+      "restrictions": [
+        "For q≥1 and F>0 the bounded-degree guarantee is open at degrees 1 and 2 and closed from degree 3, with sharpness witnesses for 0<F≤2q."
+      ],
+      "restriction_excerpts": [
+        "For `Δ ∈ {1, 2}`, `q ≥ 1`, `F > 0`",
+        "‖lam v c‖ < alphaCrit Δ q F",
+        "For `Δ ≥ 3`, `q ≥ 1`, `F > 0`",
+        "‖lam v c‖ ≤ alphaCrit Δ q F",
+        "For every `q ≥ 1` and `0 < F ≤ 2 q`",
+        "For q>=1, dissipative couplings |W|<=1, and Mayer cap F>0, the bounded-degree polydisk is open for Delta in {1,2} and closed for Delta>=3, with sharpness witnesses for 0<F<=2q"
+      ],
+      "stated_in": [
+        "theorem",
+        "project.description"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.begCoupling",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 5(a), C18. Species-permutation-invariant dilute Potts coupling, extending the occupied states of the spin-one Blume–Emery–Griffiths model.",
+      "restrictions": [
+        "Only two occupied-pair weights occur, one diagonal and one off-diagonal."
+      ],
+      "restriction_excerpts": [
+        "def begCoupling (q : ℕ) (w0 w1 : ℂ) : Fin q → Fin q → ℂ :=\n  fun c c' => if c = c' then w0 else w1"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.betheParent",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 4(b), C17. Directed parent relation on finite rooted word trees.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.betheTree",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 4(b), C17, and Theorem 4(c), C24. Finite rooted Bethe-tree sharpness witnesses.",
+      "restrictions": [
+        "The sharpness family uses finite rooted (Δ−1)-ary trees for Δ≥2."
+      ],
+      "restriction_excerpts": [
+        "finite `(Δ - 1)`-ary Bethe-tree real negative zeros (`Δ ≥ 2`)"
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.bfpsPhi",
+      "discipline": "physics",
+      "canonical_reference": "Bissacot, Fernández, Procacci and Scoppola, An Improvement of the Lovász Local Lemma via Cluster Expansion, Theorem 4, Eqs. (2.12–2.13), arXiv:0910.1824. Companion C12.",
+      "restrictions": [
+        "Scalar F=1 comparison on positive μ for positive degree and species counts.",
+        "The graph interpretation specializes to hard Potts on a triangle-free base with degree cap Δ. The companion paper derives the neighborhood count and the Lean target compares the resulting scalar.",
+        "The package scopes the compared targets to the scalar comparisons."
+      ],
+      "restriction_excerpts": [
+        "BFPS Scalar Objective `bfpsPhi` at `F = 1`",
+        "∃ μ > 0, bfpsPhi",
+        "for every `Δ ≥ 1` and `q ≥ 1`",
+        "triangle-free base graph `G` of maximum degree `Δ`",
+        "the finite-graph `G □ K_q` neighborhood derivations are proved in the companion paper"
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "README.md"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.bipartiteAlpha",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 6(a–b), C21–C23 and C27. Side-specific specialization of the tree-gauge criterion.",
+      "restrictions": [
+        "The closed bidisk uses positive side degree bounds, positive directional caps and gauges, and a strict root margin on each side."
+      ],
+      "restriction_excerpts": [
+        "(hΔA : 1 ≤ Δ_A) (hΔB : 1 ≤ Δ_B)",
+        "(hFAB : 0 < F_AB) (hFBA : 0 < F_BA) (hrA : 0 < r_A) (hrB : 0 < r_B)",
+        "(hprodA : (Q_A.card : ℝ) * F_AB * r_A * r_B < 1)",
+        "(hprodB : (Q_B.card : ℝ) * F_BA * r_A * r_B < 1)"
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.dampedFugacity",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 1(1), C01. Conditioning the pair-interaction configuration sum at an occupied site.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.grandPartition",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 1(1), C01. Finite grand-canonical configuration sum with site activities and pair Boltzmann factors.",
+      "restrictions": [
+        "Finite simple graph with single-site exclusion and forced vacancies outside the active set."
+      ],
+      "restriction_excerpts": [
+        "[Fintype V]",
+        "(G : SimpleGraph V) [DecidableRel G.Adj] (S : Finset V)",
+        "∑ σ : V → Option (Fin q),",
+        "if (∀ v, v ∉ S → σ v = none) then"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.instDecidableRelBetheTree",
+      "discipline": "physics",
+      "canonical_reference": "Finite rooted word tree, C17 and C24. Decidability of the undirected one-letter extension relation in MultiSpeciesLatticeGas/Defs.lean.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.pinnedOccupationRatio",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 1(2a–b), C02–C03. Ratio of a species-pinned partition sum to the vacancy-pinned sum.",
+      "restrictions": [
+        "For occupation odds the site is active and its vacancy-pinned partition sum is nonzero."
+      ],
+      "restriction_excerpts": [
+        "(hv : v ∈ S)",
+        "(hErase : grandPartition G (S.erase v) lam W hW ≠ 0)"
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.pottsCoupling3",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 4(a2), C15. Zero-temperature antiferromagnetic Potts interaction on occupied nearest neighbors.",
+      "restrictions": [
+        "Three colors, with zero weight for equal colors and unit weight for distinct colors."
+      ],
+      "restriction_excerpts": [
+        "def pottsCoupling3 : Fin 3 → Fin 3 → ℂ :=\n  fun c c' => if c = c' then 0 else 1"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.rStar",
+      "discipline": "physics",
+      "canonical_reference": "Companion C05 and C10, with the degree-one boundary case C16. Positive homogeneous tree gauge.",
+      "restrictions": [
+        "The maximizer interpretation for the branch objective uses Δ≥2, q≥1, and F>0."
+      ],
+      "restriction_excerpts": [
+        "For every `Δ ≥ 2`, `q ≥ 1`, and `F > 0`",
+        "treeGaugePhi Δ q F (rStar Δ q F) = alphaCrit Δ q F"
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.rescaledSiteFugacity",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 1(2b), C03. Local species-dependent activity update.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.ringModeDenomPlus",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 5(b–c′), C19, C20 and C26. Positive mode denominator for the density-sector roots.",
+      "restrictions": [
+        "For exact disorder-line zeros the two weights coincide in [0,1), q≥1, n≥3 and the mode satisfies 2k+1<n.",
+        "Pinching uses even n≥4, real weights in [0,1], and their positive F. C26 eliminates the spin-bound premise."
+      ],
+      "restriction_excerpts": [
+        "Disorder Variety `w0 = w1` Exact Real Negative Roots",
+        "For every `n ≥ 3`, `q ≥ 1`, `w ∈ [0, 1)` (`F = q (1 - w) > 0`), and mode index `k` with `2 k + 1 < n`",
+        "For every `q ≥ 1`, `w0, w1 ∈ [0, 1]` with `F = (1 - w0) + (q - 1)(1 - w1) > 0`, and every even `n ≥ 4`",
+        "unconditionally (without assuming the spin-sector subdominance hypothesis `hdom`)"
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.ringTransferMatrix",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 5(a), C18. Periodic nearest-neighbor transfer matrix in the outgoing-site activity convention.",
+      "restrictions": [
+        "One common activity z and one common equal/unequal pair of occupied bond weights around the ring."
+      ],
+      "restriction_excerpts": [
+        "def ringTransferMatrix (q : ℕ) (z w0 w1 : ℂ)",
+        "(match s with | none => 1 | some _ => z) *",
+        "(match s, t with | some c, some c' => if c = c' then w0 else w1 | _, _ => 1)"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.scottSokalPhi",
+      "discipline": "physics",
+      "canonical_reference": "Scott and Sokal, The repulsive lattice gas, the independent-set polynomial, and the Lovász local lemma, Corollary 5.2, Eq. (5.7), arXiv:cond-mat/0309352. Companion C11.",
+      "restrictions": [
+        "Single-species scalar comparison for Δ≥1 and F>0, optimized over r>0."
+      ],
+      "restriction_excerpts": [
+        "Scott–Sokal `q = 1` Soft-Core Scalar Objective",
+        "For every `Δ ≥ 1` and `F > 0`",
+        "on `(0, ∞)`"
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.siteBondWeight",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 1(1), C01. Dilute spin gas with neutral vacancy bonds.",
+      "restrictions": [
+        "Each endpoint is vacant or carries one species. A bond touching a vacancy has weight one."
+      ],
+      "restriction_excerpts": [
+        "(σ : V → Option (Fin q))",
+        "| some c, some c' => W u v c c'\n  | _, _ => 1"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.temmelPhi",
+      "discipline": "physics",
+      "canonical_reference": "Temmel, Sufficient conditions for uniform bounds in abstract polymer systems and explorative partition schemes, Eq. (21), arXiv:1209.4035. Companion C13.",
+      "restrictions": [
+        "Scalar F=1 comparison at Δ≥1, q≥2 and positive μ.",
+        "The graph interpretation specializes to hard Potts on a triangle-free base with degree cap Δ. The companion paper derives the neighborhood count and the Lean target compares the resulting scalar.",
+        "The package scopes the compared targets to the scalar comparisons."
+      ],
+      "restriction_excerpts": [
+        "Temmel Scalar Objective `temmelPhi` at `F = 1`",
+        "for every `Δ ≥ 1` and `q ≥ 2`",
+        "∃ μ > 0, temmelPhi",
+        "triangle-free base graph `G` of maximum degree `Δ` is proved in the companion paper.",
+        "the finite-graph `G □ K_q` neighborhood derivations are proved in the companion paper"
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "README.md"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.treeGaugePhi",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 2(a) branch condition C06 and homogeneous variational claim C10.",
+      "restrictions": [
+        "The variational comparison is homogeneous with a positive gauge, Δ≥2, q≥1, and F>0."
+      ],
+      "restriction_excerpts": [
+        "Global Maximum of Homogeneous Tree-Gauge Objective",
+        "For every `Δ ≥ 2`, `q ≥ 1`, and `F > 0`",
+        "over all `r > 0`"
+      ],
+      "stated_in": [
+        "theorem"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.uniformDissipativeMatrix",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 4(c), C24. Species-independent dissipative witness with prescribed Mayer row sum.",
+      "restrictions": [
+        "C24 uses a real species-independent witness with entry 1−F/q, for q≥1 and 0<F≤2q.",
+        "During the sharpness construction the Mayer cap is attained throughout, with zero entries at F=q and norm one only at the upper endpoint."
+      ],
+      "restriction_excerpts": [
+        "noncomputable def uniformDissipativeMatrix (q : ℕ) (F : ℝ) : Matrix (Fin q) (Fin q) ℝ :=\n  fun _ _ => 1 - F / (q : ℝ)",
+        "For every `q ≥ 1` and `0 < F ≤ 2 q`",
+        "entrywise dissipativity `|W c c'| ≤ 1`",
+        "attaining `|W_{c, c'}| = 1` only at `F = 2q`, with entries `0` at\n`F = q`) and saturating the Mayer row-sum cap `F`"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "qualified"
+    },
+    {
+      "decl": "MultiSpeciesLatticeGas.widomRowlinsonCoupling3",
+      "discipline": "physics",
+      "canonical_reference": "Companion Theorem 4(a2), C15. Soft-core, three-species lattice variant of the Widom–Rowlinson unlike-species repulsion.",
+      "restrictions": [
+        "Three species with a finite unlike-species penalty of weight 1/2 and like-species weight 1."
+      ],
+      "restriction_excerpts": [
+        "def widomRowlinsonCoupling3 : Fin 3 → Fin 3 → ℂ :=\n  fun c c' => if c = c' then 1 else (1 / 2 : ℂ)"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified"
+    }
+  ]
+}

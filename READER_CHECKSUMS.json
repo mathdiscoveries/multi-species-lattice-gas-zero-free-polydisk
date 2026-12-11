@@ -1,0 +1,54 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "d98dba1f8b7513af9a8e3ea83ea2a726c084290f883768b9be7f67827e3a891b",
+      "source_lines": 78,
+      "reader_sha256": "d6ecc8e86ac14b286100ca95a07b210ed8fe4c45a038e1058fb6c4d4821e20a8",
+      "reader_lines": 98,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "5e177fdf1e8b384f377840f3c0a920517b357d21a8e4bb7c9fe3ba781a1755fa",
+      "source_lines": 13,
+      "reader_sha256": "af558b176fe42d25141fd22cf216622dc862e1321974e2e009ee9f44ba677b30",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "MultiSpeciesLatticeGas/fidelity.json",
+      "source_sha256": "e6734640f987fad2e2a30fb453006406e1f294e4e5d00d9bc28c3b116e264c04",
+      "source_lines": 1043,
+      "reader_sha256": "b5e8ddf6f8de0ebfd59c8478ff4819178c30284418ab94019865c0c17b0bd184",
+      "reader_lines": 972,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "MultiSpeciesLatticeGas/receipt.json",
+      "source_sha256": "eba900bc68a336984be7c5d5c8b3b2fee2419d54d3b7ee1cf7a8feab88a981f1",
+      "source_lines": 3280,
+      "reader_sha256": "83f57adce95624d76ce4451ad5d331e2e226acaacf4eb64f2a1f72d3cf99ff04",
+      "reader_lines": 3154,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "f238e436bd28e2d09ff4aa8cb8cedae90a2585d262cb6c088596739757c7276c",
+      "source_lines": 49,
+      "reader_sha256": "bde60043936870955a23561d36bb257b36b20abefcc6a93afdc14773b23fb98c",
+      "reader_lines": 51,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "8d39a3b613adb67495e3e56b0b51c233484ec35eb9f79e8db2334f3f91b18912",
+      "source_lines": 220,
+      "reader_sha256": "0bc0d8867381064e642fddcd54d255249c45e2a4ef7663ab740a401aede49fd2",
+      "reader_lines": 220,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

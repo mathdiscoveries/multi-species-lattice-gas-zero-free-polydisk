@@ -1,0 +1,98 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-Species Repulsive Lattice Gases",
+  "description": "Lean 4 + Mathlib formalization (multi-species-lattice-gas-zero-free-polydisk; 27 compared theorem targets in comparator.json with 0 definition targets covering all 6 of 6 main theorem groups together with their supporting lemmas, rational certificates, and finite-graph/unconditional corollaries; 68 explicit #print axioms queries in MultiSpeciesLatticeGas/Verify.lean covering named public declarations across the 6 implementation modules, and 73 public Sanity.lean theorems, within an 11-file (6,413-line) Lean package; in the audited MultiSpeciesLatticeGas library and its Solution.lean re-export: zero sorry, zero native_decide, and standard axioms only, while Challenge.lean intentionally holds 27 Palomar Comparator specification sorry placeholders). Proves site-multiaffine deletion-damping identities, bounded-degree Lee-Yang-Fisher zero-free polydisks for q >= 1 under |W| <= 1 and Mayer cap F > 0 (open for Delta in {1, 2}, closed for Delta >= 3) and ferromagnetic K_11 necessity; for positive integers Delta >= 1 and q >= 1, strict algebraic dominance over the Scott-Sokal Corollary 5.2 scalar objective scottSokalPhi (q = 1, F > 0), the BFPS scalar objective bfpsPhi at F = 1 (when Delta >= 2 or q >= 2, with supremum 1/2 at (1, 1)), the Temmel Eq. (21) scalar objective temmelPhi at F = 1 (when q >= 2, attaining 27/256 at (2, 3)), and the neutral shifted-species scalar baseline mu / ((1 + (q - 1) mu)(1 + mu)^Delta) at F = 1 (global maximum alpha_c(Delta + 1, q - 1, 1) < alpha_c(Delta, q, 1) for q >= 2) — while the finite-graph G box K_q neighborhood derivations linking BFPS and Temmel to those scalar objectives live in the companion paper; forest Mayer-sum universality (under color-blind site fugacities and matching color-independent edge row sums), K_3 separation between 3-state Potts and 3-species soft-core Widom-Rowlinson (unlike occupied weight 1/2), finite Bethe-tree near-boundary zeros, and admissible dissipative sharpness witnesses W = 1 - F/q across 0 < F <= 2q; periodic-ring transfer-matrix trace and scalar power-sum formula plus conditional and unconditional even-C_n O(1/n^2) real-zero pinching (for q >= 1, real w_0, w_1 in [0, 1] with F = 1 - w_0 + (q - 1)(1 - w_1) > 0, and even n >= 4); and sublattice-asymmetric bipartite bidisks with rational lower-bound gain certificates and a quantified finite-graph bidisk corollary at F = 1 for degree classes (4, 2) at q = 3 (> +34.74%) and q = 2 (> +40.65%), (6, 3) at q = 3 (> +34.22%), and (3, 2) at q = 3 (> +19.39%). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "statistical mechanics",
+    "Lee-Yang-Fisher zeros",
+    "repulsive lattice gas",
+    "Potts model",
+    "soft-core Widom-Rowlinson model",
+    "Blume-Emery-Griffiths model",
+    "transfer matrix"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1007/BF02579368",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10955-004-2055-4",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:cond-mat/0309352",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1017/s0963548311000253",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10955-014-1108-6",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00493-016-3506-7",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1507.02089",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2508.12078v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00220-007-0279-2",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1103/PhysRevX.10.011022",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4171/AIHPD/108",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1307/mmj/20226256",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

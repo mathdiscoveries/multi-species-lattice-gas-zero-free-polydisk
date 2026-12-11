@@ -1,0 +1,3154 @@
+{
+  "status": "PASS",
+  "verify_file": "MultiSpeciesLatticeGas/Verify.lean",
+  "declarations_verified": 68,
+  "axioms_stdout_sha256": "292a9dc2707801d0bc9431af9a27eaa15ac63b7cda5060f8409e303eeed08ce0",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 191,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.K2_boundary_zero",
+      "snippet": "(hW : IsSymmetricCoupling (fun (_ _ : Fin 2) => W)) (hRow : ∀ c : Fin q, ∑ c' : Fin q, W c c' = (q : ℂ) - (F : ℂ)) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 189,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+      "snippet": "-(9 / 4 : ℂ) * z ^ 3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 187,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+      "snippet": "grandPartition (⊤ : SimpleGraph (Fin 3)) Finset.univ (fun _ _ => z) (fun _ _ => pottsCoupling3) hPotts -",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 74,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.alphaCrit",
+      "snippet": "| 1 => 1 / ((q : ℝ) + Real.sqrt ((q : ℝ) * F))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 74,
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.alphaCrit",
+      "api": "Real.sqrt",
+      "snippet": "| 1 => 1 / ((q : ℝ) + Real.sqrt ((q : ℝ) * F))",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 197,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit",
+      "snippet": "(hRow : ∀ c : Fin q, ∑ c' : Fin q, W c c' = (q : ℝ) - F) {α : ℝ} (hα : alphaCrit Δ q F < α) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 78,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bfpsPhi",
+      "snippet": "noncomputable def bfpsPhi (Δ q : ℕ) (μ : ℝ) : ℝ := μ / (μ + (1 + ((q : ℝ) - 1) * μ) * (1 + μ) ^ Δ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 78,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bfpsPhi",
+      "snippet": "noncomputable def bfpsPhi (Δ q : ℕ) (μ : ℝ) : ℝ := μ / (μ + (1 + ((q : ℝ) - 1) * μ) * (1 + μ) ^ Δ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 101,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartiteAlpha",
+      "snippet": "r_self / ((1 + (q_side : ℝ) * r_self) * (1 + F_dir * r_other) ^ (Δ_side - 1))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 101,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bipartiteAlpha",
+      "snippet": "r_self / ((1 + (q_side : ℝ) * r_self) * (1 + F_dir * r_other) ^ (Δ_side - 1))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 243,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+      "snippet": "let η := min ((1 - (Q_A.card : ℝ) * F_AB * r_A * r_B) / (1 + (Q_A.card : ℝ) * r_A)) ((1 - (Q_B.card : ℝ) * F_BA * r_A * r_B) / (1 + (Q_B.car",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 237,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+      "snippet": "(hMayerAB : ∀ a b, G.Adj a b → sideA a = true → ∀ c ∈ Q_A, ∑ c' ∈ Q_B, ‖1 - W a b c c'‖ ≤ F_AB)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 249,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates",
+      "snippet": "((3 : ℝ) * (1873 / 3641 : ℝ) * (125 / 462 : ℝ) < 1 ∧ (13474 / 10000 : ℝ) * alphaCrit 4 3 1 < min (bipartiteAlpha 4 3 1 (1873 / 3641 : ℝ) (12",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 280,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free",
+      "snippet": "(hcase : (Δ_A = 4 ∧ Δ_B = 2 ∧ q = 3 ∧ gain = 13474 / 10000 ∧ r_A = 1873 / 3641 ∧ r_B = 125 / 462) ∨",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 287,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free",
+      "snippet": "(hMayer : ∀ u v, G.Adj u v → ∀ c : Fin q, ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ 1)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+      "snippet": "let z : ℂ := (-1 / 32 : ℂ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 163,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+      "snippet": "(∀ v : Fin 11, G.degree v ≤ 10) ∧ (∀ u v c, ∑ c' : Fin 1, ‖1 - W u v c c'‖ ≤ 1) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal",
+      "snippet": "(hRow₁ : ∀ u v, G.Adj u v → ∀ c : Fin q, ∑ c' : Fin q, W₁ u v c c' = (q : ℂ) - F u v)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 137,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+      "snippet": "α u * (∏ v ∈ U, (1 + F u v * r v)) ≤ r u / (1 + ((Q u).card : ℝ) * r u))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 134,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+      "snippet": "(hMayer : ∀ u v, G.Adj u v → ∀ c ∈ Q u, ∑ c' ∈ Q v, ‖1 - W u v c c'‖ ≤ F u v)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 120,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+      "snippet": "grandPartition G S (rescaledSiteFugacity lam v m) W hW / grandPartition G S lam W hW =",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 121,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+      "snippet": "1 - (∑ c : Fin q, (1 - m c) * pinnedOccupationRatio G S lam W hW v c) /",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 63,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.pinnedOccupationRatio",
+      "snippet": "lam v c * grandPartition G (S.erase v) (dampedFugacity G v c lam W) W hW / grandPartition G (S.erase v) lam W hW",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum",
+      "snippet": "1 + ∑ c : Fin q, pinnedOccupationRatio G S lam W hW v c = grandPartition G S lam W hW / grandPartition G (S.erase v) lam W hW ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 155,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+      "snippet": "0 < (1 - (q : ℝ) * F * r ^ 2) / (1 + (q : ℝ) * r) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 152,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+      "snippet": "(hMayer : ∀ u v, G.Adj u v → ∀ c : Fin q, ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 144,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.polydisk_zero_free_open",
+      "snippet": "(hMayer : ∀ u v, G.Adj u v → ∀ c : Fin q, ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.rStar",
+      "snippet": "| 1 => 1 / Real.sqrt ((q : ℝ) * F)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.rStar",
+      "api": "Real.sqrt",
+      "snippet": "| 1 => 1 / Real.sqrt ((q : ℝ) * F)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 127,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.rStar_pos_and_quad",
+      "snippet": "0 < rStar Δ q F ∧ (q : ℝ) * ((Δ : ℝ) - 1) * F * rStar Δ q F ^ 2 + ((Δ : ℝ) - 2) * F * rStar Δ q F = 1 ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 99,
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.ringModeDenomPlus",
+      "api": "Real.sqrt",
+      "snippet": "Real.sqrt F * Real.cos θ + Real.sqrt ((q : ℝ) - F * Real.sin θ ^ 2)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 99,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ringModeDenomPlus",
+      "snippet": "Real.sqrt F * Real.cos θ + Real.sqrt ((q : ℝ) - F * Real.sin θ ^ 2)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 213,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+      "snippet": "let θ : ℝ := ((2 * k + 1 : ℝ) * Real.pi) / (2 * (n : ℝ))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 212,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+      "snippet": "let F : ℝ := (q : ℝ) * (1 - w)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 203,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace",
+      "snippet": "(hsum : μp + μm = 1 + ((q : ℂ) - ((1 - w0) + ((q : ℂ) - 1) * (1 - w1))) * z)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 221,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+      "snippet": "ringModeDenomPlus q ((1 - w0) + ((q : ℝ) - 1) * (1 - w1)) (Real.pi / (n : ℝ)))) ^ n < 2) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 220,
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+      "api": "Real.sqrt",
+      "snippet": "(hdom : ((q : ℝ) - 1) * (|w0 - w1| / (Real.sqrt ((1 - w0) + ((q : ℝ) - 1) * (1 - w1)) *",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 219,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+      "snippet": "(hF_pos : 0 < (1 - w0) + ((q : ℝ) - 1) * (1 - w1)) (hn4 : 4 ≤ n) (heven : Even n)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 273,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+      "snippet": "let Dn : ℝ := ringModeDenomPlus q F (Real.pi / (n : ℝ))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 274,
+      "kind": "junk_value_api",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+      "api": "Real.sqrt",
+      "snippet": "(2 ≤ q → |w0 - w1| ≤ F) ∧ F < Real.sqrt F * (Real.sqrt (q : ℝ) + Real.sqrt F) ∧",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 271,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+      "snippet": "(hF_pos : 0 < (1 - w0) + ((q : ℝ) - 1) * (1 - w1)) (hn4 : 4 ≤ n) (heven : Even n) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 77,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.scottSokalPhi",
+      "snippet": "noncomputable def scottSokalPhi (Δ : ℕ) (F r : ℝ) : ℝ := r / ((1 + r) * (1 + F * r) ^ Δ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 267,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+      "snippet": "IsGreatest {y : ℝ | ∃ μ : ℝ, 0 < μ ∧ μ / ((1 + ((q : ℝ) - 1) * μ) * (1 + μ) ^ Δ) = y} (alphaCrit (Δ + 1) (q - 1) 1) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 267,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+      "snippet": "IsGreatest {y : ℝ | ∃ μ : ℝ, 0 < μ ∧ μ / ((1 + ((q : ℝ) - 1) * μ) * (1 + μ) ^ Δ) = y} (alphaCrit (Δ + 1) (q - 1) 1) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 124,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+      "snippet": "(hz : ∀ c, ‖z c‖ ≤ r / (1 + (q : ℝ) * r)) (hMayer : ∑ c : Fin q, ‖1 - w c‖ ≤ F) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 124,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+      "snippet": "(hz : ∀ c, ‖z c‖ ≤ r / (1 + (q : ℝ) * r)) (hMayer : ∑ c : Fin q, ‖1 - w c‖ ≤ F) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 79,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.temmelPhi",
+      "snippet": "noncomputable def temmelPhi (Δ q : ℕ) (μ : ℝ) : ℝ := μ / ((1 + μ) * (1 + ((q : ℝ) - 2) * μ) * (1 + μ) ^ Δ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 79,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.temmelPhi",
+      "snippet": "noncomputable def temmelPhi (Δ q : ℕ) (μ : ℝ) : ℝ := μ / ((1 + μ) * (1 + ((q : ℝ) - 2) * μ) * (1 + μ) ^ Δ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 175,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.temmel_scub_strict_lt",
+      "snippet": "IsGreatest {y : ℝ | ∃ μ : ℝ, 0 < μ ∧ temmelPhi 2 3 μ = y} (27 / 256 : ℝ) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 70,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.treeGaugePhi",
+      "snippet": "noncomputable def treeGaugePhi (Δ q : ℕ) (F r : ℝ) : ℝ := r / ((1 + (q : ℝ) * r) * (1 + F * r) ^ (Δ - 1))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 70,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.treeGaugePhi",
+      "snippet": "noncomputable def treeGaugePhi (Δ q : ℕ) (F r : ℝ) : ℝ := r / ((1 + (q : ℝ) * r) * (1 + F * r) ^ (Δ - 1))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 102,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix",
+      "snippet": "noncomputable def uniformDissipativeMatrix (q : ℕ) (F : ℝ) : Matrix (Fin q) (Fin q) ℝ := fun _ _ => 1 - F / (q : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 102,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix",
+      "snippet": "noncomputable def uniformDissipativeMatrix (q : ℕ) (F : ℝ) : Matrix (Fin q) (Fin q) ℝ := fun _ _ => 1 - F / (q : ℝ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 255,
+      "kind": "nat_truncating_sub",
+      "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp",
+      "snippet": "(∀ c : Fin q, ∑ c' : Fin q, uniformDissipativeMatrix q F c c' = (q : ℝ) - F) ∧ (∀ c : Fin q, ∑ c' : Fin q, ‖(1 : ℂ) - (uniformDissipativeMat",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 81,
+      "kind": "division_operator",
+      "declaration": "MultiSpeciesLatticeGas.widomRowlinsonCoupling3",
+      "snippet": "noncomputable def widomRowlinsonCoupling3 : Fin 3 → Fin 3 → ℂ := fun c c' => if c = c' then 1 else (1 / 2 : ℂ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 27,
+    "exact_lean_claims": 27,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 27,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "MultiSpeciesLatticeGas.BetheVertex": "Nat → Nat → Type",
+      "MultiSpeciesLatticeGas.betheParent": "(b L : Nat) → MultiSpeciesLatticeGas.BetheVertex b L → MultiSpeciesLatticeGas.BetheVertex b L → Prop",
+      "MultiSpeciesLatticeGas.betheTree": "(b L : Nat) → SimpleGraph (MultiSpeciesLatticeGas.BetheVertex b L)",
+      "MultiSpeciesLatticeGas.instDecidableRelBetheTree": "(b L : Nat) → DecidableRel (MultiSpeciesLatticeGas.betheTree b L).Adj",
+      "MultiSpeciesLatticeGas.IsSymmetricCoupling": "{V : Type} → {q : Nat} → (V → V → Fin q → Fin q → Complex) → Prop",
+      "MultiSpeciesLatticeGas.IsDissipativeCoupling": "{V : Type} → {q : Nat} → SimpleGraph V → (V → V → Fin q → Fin q → Complex) → Prop",
+      "MultiSpeciesLatticeGas.siteBondWeight": "{V : Type} → {q : Nat} → (V → V → Fin q → Fin q → Complex) → (V → Option (Fin q)) → V → V → Complex",
+      "MultiSpeciesLatticeGas.grandPartition": "{V : Type} →   [Fintype V] →     [DecidableEq V] →       {q : Nat} →         (G : SimpleGraph V) →           [DecidableRel G.Adj] →             Finset V →               (V → Fin q → Complex) →                 (W : V → V → Fin q → Fin q → Complex) → MultiSpeciesLatticeGas.IsSymmetricCoupling W → Complex",
+      "MultiSpeciesLatticeGas.dampedFugacity": "{V : Type} →   {q : Nat} →     (G : SimpleGraph V) →       [DecidableRel G.Adj] → V → Fin q → (V → Fin q → Complex) → (V → V → Fin q → Fin q → Complex) → V → Fin q → Complex",
+      "MultiSpeciesLatticeGas.rescaledSiteFugacity": "{V : Type} → [DecidableEq V] → {q : Nat} → (V → Fin q → Complex) → V → (Fin q → Complex) → V → Fin q → Complex",
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio": "{V : Type} →   [Fintype V] →     [DecidableEq V] →       {q : Nat} →         (G : SimpleGraph V) →           [DecidableRel G.Adj] →             Finset V →               (V → Fin q → Complex) →                 (W : V → V → Fin q → Fin q → Complex) →                   MultiSpeciesLatticeGas.IsSymmetricCoupling W → V → Fin q → Complex",
+      "MultiSpeciesLatticeGas.rStar": "Nat → Nat → Real → Real",
+      "MultiSpeciesLatticeGas.treeGaugePhi": "Nat → Nat → Real → Real → Real",
+      "MultiSpeciesLatticeGas.alphaCrit": "Nat → Nat → Real → Real",
+      "MultiSpeciesLatticeGas.scottSokalPhi": "Nat → Real → Real → Real",
+      "MultiSpeciesLatticeGas.bfpsPhi": "Nat → Nat → Real → Real",
+      "MultiSpeciesLatticeGas.temmelPhi": "Nat → Nat → Real → Real",
+      "MultiSpeciesLatticeGas.pottsCoupling3": "Fin 3 → Fin 3 → Complex",
+      "MultiSpeciesLatticeGas.widomRowlinsonCoupling3": "Fin 3 → Fin 3 → Complex",
+      "MultiSpeciesLatticeGas.begCoupling": "(q : Nat) → Complex → Complex → Fin q → Fin q → Complex",
+      "MultiSpeciesLatticeGas.ringTransferMatrix": "(q : Nat) → Complex → Complex → Complex → Matrix (Option (Fin q)) (Option (Fin q)) Complex",
+      "MultiSpeciesLatticeGas.ringModeDenomPlus": "Nat → Real → Real → Real",
+      "MultiSpeciesLatticeGas.bipartiteAlpha": "Nat → Nat → Real → Real → Real → Real",
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix": "(q : Nat) → Real → Matrix (Fin q) (Fin q) Real",
+      "MultiSpeciesLatticeGas.edgeLiftWeight": "{V : Type} →   {q : Nat} →     (W : V → V → Fin q → Fin q → Complex) →       MultiSpeciesLatticeGas.IsSymmetricCoupling W → (V → Option (Fin q)) → Sym2 V → Complex",
+      "MultiSpeciesLatticeGas.grandPartition_congr_lam": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (S : Finset V) {lam₁ lam₂ : V → Fin q → Complex},   (∀ (v : V), SetLike.instMembership.mem S v → ∀ (c : Fin q), Eq (lam₁ v c) (lam₂ v c)) →     ∀ (W : V → V → Fin q → Fin q → Complex) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),       Eq (MultiSpeciesLatticeGas.grandPartition G S lam₁ W hW) (MultiSpeciesLatticeGas.grandPartition G S lam₂ W hW)",
+      "MultiSpeciesLatticeGas.grandPartition_empty": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),   Eq (MultiSpeciesLatticeGas.grandPartition G Finset.instEmptyCollection.emptyCollection lam W hW) 1",
+      "MultiSpeciesLatticeGas.grandPartition_zero_lam": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (S : Finset V) (W : V → V → Fin q → Fin q → Complex) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),   Eq (MultiSpeciesLatticeGas.grandPartition G S (fun x x_1 => 0) W hW) 1",
+      "MultiSpeciesLatticeGas.grandPartition_erase_add_damped": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (S : Finset V) {u : V},   SetLike.instMembership.mem S u →     ∀ (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex)       (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),       Eq (MultiSpeciesLatticeGas.grandPartition G S lam W hW)         (instHAdd.hAdd (MultiSpeciesLatticeGas.grandPartition G (S.erase u) lam W hW)           (Finset.univ.sum fun c =>             instHMul.hMul (lam u c)               (MultiSpeciesLatticeGas.grandPartition G (S.erase u) (MultiSpeciesLatticeGas.dampedFugacity G u c lam W) W                 hW)))",
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (S : Finset V) {v : V},   SetLike.instMembership.mem S v →     ∀ (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex)       (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),       Ne (MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW) 0 →         Ne (MultiSpeciesLatticeGas.grandPartition G S lam W hW) 0 →           And             (Eq               (instHAdd.hAdd 1 (Finset.univ.sum fun c => MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c))               (instHDiv.hDiv (MultiSpeciesLatticeGas.grandPartition G S lam W hW)                 (MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW)))             (Ne               (instHAdd.hAdd 1 (Finset.univ.sum fun c => MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c))               0)",
+      "MultiSpeciesLatticeGas.grandPartition_update_site_ratio": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (S : Finset V) {v : V},   SetLike.instMembership.mem S v →     ∀ (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex)       (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (m : Fin q → Complex),       Ne (MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW) 0 →         Ne (MultiSpeciesLatticeGas.grandPartition G S lam W hW) 0 →           Eq             (instHDiv.hDiv               (MultiSpeciesLatticeGas.grandPartition G S (MultiSpeciesLatticeGas.rescaledSiteFugacity lam v m) W hW)               (MultiSpeciesLatticeGas.grandPartition G S lam W hW))             (instHSub.hSub 1               (instHDiv.hDiv                 (Finset.univ.sum fun c =>                   instHMul.hMul (instHSub.hSub 1 (m c)) (MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c))                 (instHAdd.hAdd 1                   (Finset.univ.sum fun c => MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c))))",
+      "MultiSpeciesLatticeGas.single_neighbor_damping_bound_sub": "∀ {q : Nat} (Qv : Finset (Fin q)) (r F : Real),   Real.instLT.lt 0 r →     Real.instLE.le 0 F →       ∀ (w z : Fin q → Complex),         (∀ (c : Fin q),             SetLike.instMembership.mem Qv c →               Real.instLE.le (Complex.instNorm.norm (z c))                 (instHDiv.hDiv r (instHAdd.hAdd 1 (instHMul.hMul Qv.card.cast r)))) →           (∀ (c : Fin q), Not (SetLike.instMembership.mem Qv c) → Eq (z c) 0) →             Real.instLE.le (Qv.sum fun c => Complex.instNorm.norm (instHSub.hSub 1 (w c))) F →               And (Ne (instHAdd.hAdd 1 (Finset.univ.sum fun c => z c)) 0)                 (Real.instLE.le                   (Complex.instNorm.norm                     (instHSub.hSub 1                       (instHDiv.hDiv (Finset.univ.sum fun c => instHMul.hMul (instHSub.hSub 1 (w c)) (z c))                         (instHAdd.hAdd 1 (Finset.univ.sum fun c => z c)))))                   (instHAdd.hAdd 1 (instHMul.hMul F r)))",
+      "MultiSpeciesLatticeGas.single_neighbor_damping_bound": "∀ {q : Nat} (r F : Real),   Real.instLT.lt 0 r →     Real.instLE.le 0 F →       ∀ (w z : Fin q → Complex),         (∀ (c : Fin q),             Real.instLE.le (Complex.instNorm.norm (z c)) (instHDiv.hDiv r (instHAdd.hAdd 1 (instHMul.hMul q.cast r)))) →           Real.instLE.le (Finset.univ.sum fun c => Complex.instNorm.norm (instHSub.hSub 1 (w c))) F →             And (Ne (instHAdd.hAdd 1 (Finset.univ.sum fun c => z c)) 0)               (Real.instLE.le                 (Complex.instNorm.norm                   (instHSub.hSub 1                     (instHDiv.hDiv (Finset.univ.sum fun c => instHMul.hMul (instHSub.hSub 1 (w c)) (z c))                       (instHAdd.hAdd 1 (Finset.univ.sum fun c => z c)))))                 (instHAdd.hAdd 1 (instHMul.hMul F r)))",
+      "MultiSpeciesLatticeGas.rStar_pos_and_quad": "∀ {Δ q : Nat} {F : Real},   instLENat.le 3 Δ →     instLENat.le 1 q →       Real.instLT.lt 0 F →         And (Real.instLT.lt 0 (MultiSpeciesLatticeGas.rStar Δ q F))           (And             (Eq               (instHAdd.hAdd                 (instHMul.hMul (instHMul.hMul (instHMul.hMul q.cast (instHSub.hSub Δ.cast 1)) F)                   (instHPow.hPow (MultiSpeciesLatticeGas.rStar Δ q F) 2))                 (instHMul.hMul (instHMul.hMul (instHSub.hSub Δ.cast 2) F) (MultiSpeciesLatticeGas.rStar Δ q F)))               1)             (Real.instLT.lt               (instHMul.hMul (instHMul.hMul q.cast F) (instHPow.hPow (MultiSpeciesLatticeGas.rStar Δ q F) 2)) 1))",
+      "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),   MultiSpeciesLatticeGas.IsDissipativeCoupling G W →     ∀ (Q : V → Finset (Fin q)) (α r : V → Real) (F : V → V → Real) (η : Real),       Real.instLT.lt 0 η →         Real.instLE.le η 1 →           (∀ (v : V), Real.instLE.le 0 (α v)) →             (∀ (v : V), Real.instLT.lt 0 (r v)) →               (∀ (u v : V), G.Adj u v → Real.instLE.le 0 (F u v)) →                 (∀ (u v : V),                     G.Adj u v →                       ∀ (c : Fin q),                         SetLike.instMembership.mem (Q u) c →                           Real.instLE.le ((Q v).sum fun c' => Complex.instNorm.norm (instHSub.hSub 1 (W u v c c')))                             (F u v)) →                   (∀ (v : V) (c : Fin q),                       SetLike.instMembership.mem (Q v) c → Real.instLE.le (Complex.instNorm.norm (lam v c)) (α v)) →                     (∀ (v : V) (c : Fin q), Not (SetLike.instMembership.mem (Q v) c) → Eq (lam v c) 0) →                       (∀ (u : V) (U : Finset V),                           Finset.instPartialOrder.le U (G.neighborFinset u) →                             Or (instLTNat.lt U.card (G.degree u)) (Eq U Finset.instEmptyCollection.emptyCollection) →                               Real.instLE.le                                 (instHMul.hMul (α u) (U.prod fun v => instHAdd.hAdd 1 (instHMul.hMul (F u v) (r v))))                                 (instHDiv.hDiv (r u) (instHAdd.hAdd 1 (instHMul.hMul (Q u).card.cast (r u))))) →                         (∀ (u : V),                             Real.instLE.le                               (instHMul.hMul (instHMul.hMul (Q u).card.cast (α u))                                 ((G.neighborFinset u).prod fun v => instHAdd.hAdd 1 (instHMul.hMul (F u v) (r v))))                               (instHSub.hSub 1 η)) →                           And                             (Real.instLE.le (instHPow.hPow η (Fintype.card V))                               (Complex.instNorm.norm (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW)))                             (Ne (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW) 0)",
+      "MultiSpeciesLatticeGas.alphaCrit_low_degree_identities": "∀ {q : Nat} {F : Real},   instLENat.le 1 q →     Real.instLT.lt 0 F →       have r := instHDiv.hDiv 1 (instHMul.hMul q.cast F).sqrt;       And (Eq (MultiSpeciesLatticeGas.alphaCrit 1 q F) (instHDiv.hDiv r (instHAdd.hAdd 1 (instHMul.hMul q.cast r))))         (And           (Eq             (instHMul.hMul (instHMul.hMul q.cast (MultiSpeciesLatticeGas.alphaCrit 1 q F))               (instHAdd.hAdd 1 (instHMul.hMul F r)))             1)           (And             (Eq (instHMul.hMul (MultiSpeciesLatticeGas.alphaCrit 2 q F) (instHAdd.hAdd 1 (instHMul.hMul F r)))               (instHDiv.hDiv r (instHAdd.hAdd 1 (instHMul.hMul q.cast r))))             (Eq               (instHMul.hMul (instHMul.hMul q.cast (MultiSpeciesLatticeGas.alphaCrit 2 q F))                 (instHPow.hPow (instHAdd.hAdd 1 (instHMul.hMul F r)) 2))               1)))",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_open": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {Δ q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],   Or (Eq Δ 1) (Eq Δ 2) →     instLENat.le 1 q →       ∀ {F : Real},         Real.instLT.lt 0 F →           (∀ (v : V), instLENat.le (G.degree v) Δ) →             ∀ (W : V → V → Fin q → Fin q → Complex) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),               MultiSpeciesLatticeGas.IsDissipativeCoupling G W →                 (∀ (u v : V),                     G.Adj u v →                       ∀ (c : Fin q),                         Real.instLE.le (Finset.univ.sum fun c' => Complex.instNorm.norm (instHSub.hSub 1 (W u v c c')))                           F) →                   And                     (∀ (lam : V → Fin q → Complex) (η : Real),                       Real.instLT.lt 0 η →                         Real.instLE.le η 1 →                           (∀ (v : V) (c : Fin q),                               Real.instLE.le (Complex.instNorm.norm (lam v c))                                 (instHMul.hMul (instHSub.hSub 1 η) (MultiSpeciesLatticeGas.alphaCrit Δ q F))) →                             Real.instLE.le (instHPow.hPow η (Fintype.card V))                               (Complex.instNorm.norm (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW)))                     (∀ (lam : V → Fin q → Complex),                       (∀ (v : V) (c : Fin q),                           Real.instLT.lt (Complex.instNorm.norm (lam v c)) (MultiSpeciesLatticeGas.alphaCrit Δ q F)) →                         Ne (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW) 0)",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_closed": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {Δ q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],   instLENat.le 3 Δ →     instLENat.le 1 q →       ∀ {F : Real},         Real.instLT.lt 0 F →           (∀ (v : V), instLENat.le (G.degree v) Δ) →             ∀ (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex)               (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),               MultiSpeciesLatticeGas.IsDissipativeCoupling G W →                 (∀ (u v : V),                     G.Adj u v →                       ∀ (c : Fin q),                         Real.instLE.le (Finset.univ.sum fun c' => Complex.instNorm.norm (instHSub.hSub 1 (W u v c c')))                           F) →                   (∀ (v : V) (c : Fin q),                       Real.instLE.le (Complex.instNorm.norm (lam v c)) (MultiSpeciesLatticeGas.alphaCrit Δ q F)) →                     have r := MultiSpeciesLatticeGas.rStar Δ q F;                     And                       (Real.instLT.lt 0                         (instHDiv.hDiv (instHSub.hSub 1 (instHMul.hMul (instHMul.hMul q.cast F) (instHPow.hPow r 2)))                           (instHAdd.hAdd 1 (instHMul.hMul q.cast r))))                       (And                         (Real.instLE.le                           (instHPow.hPow                             (instHDiv.hDiv                               (instHSub.hSub 1 (instHMul.hMul (instHMul.hMul q.cast F) (instHPow.hPow r 2)))                               (instHAdd.hAdd 1 (instHMul.hMul q.cast r)))                             (Fintype.card V))                           (Complex.instNorm.norm (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW)))                         (Ne (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW) 0))",
+      "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample": "let G := SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top; let W := fun x x_1 x_2 x_3 => 2; have hW := ⋯; have z := -1 / 32; And (∀ (v : Fin 11), instLENat.le (G.degree v) 10)   (And     (∀ (u v : Fin 11) (c : Fin 1),       Real.instLE.le (Finset.univ.sum fun c' => Complex.instNorm.norm (instHSub.hSub 1 (W u v c c'))) 1)     (And (Eq (MultiSpeciesLatticeGas.alphaCrit 10 1 1) (instHDiv.hDiv (instHPow.hPow 9 9) (instHPow.hPow 10 10)))       (And (Eq (Complex.instNorm.norm z) (1 / 32))         (And (Real.instLT.lt (Complex.instNorm.norm z) (MultiSpeciesLatticeGas.alphaCrit 10 1 1))           (Eq (MultiSpeciesLatticeGas.grandPartition G Finset.univ (fun x x_1 => z) W hW) 0)))))",
+      "MultiSpeciesLatticeGas.bernoulli_sos_isGreatest": "∀ {m : Nat},   instLENat.le 1 m →     ∀ {A B rs : Real},       Real.instLT.lt 0 A →         Real.instLT.lt 0 B →           Real.instLT.lt 0 rs →             Eq                 (instHAdd.hAdd (instHMul.hMul (instHMul.hMul (instHMul.hMul m.cast A) B) (instHPow.hPow rs 2))                   (instHMul.hMul (instHMul.hMul (instHSub.hSub m.cast 1) B) rs))                 1 →               IsGreatest                 (Set.ofPred fun y =>                   Exists fun r =>                     And (Real.instLT.lt 0 r)                       (Eq                         (instHDiv.hDiv r                           (instHMul.hMul (instHAdd.hAdd 1 (instHMul.hMul A r))                             (instHPow.hPow (instHAdd.hAdd 1 (instHMul.hMul B r)) m)))                         y))                 (instHDiv.hDiv rs                   (instHMul.hMul (instHAdd.hAdd 1 (instHMul.hMul A rs))                     (instHPow.hPow (instHAdd.hAdd 1 (instHMul.hMul B rs)) m)))",
+      "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi": "∀ {Δ q : Nat} {F : Real},   instLENat.le 2 Δ →     instLENat.le 1 q →       Real.instLT.lt 0 F →         And (GT.gt (MultiSpeciesLatticeGas.rStar Δ q F) 0)           (And             (Eq (MultiSpeciesLatticeGas.treeGaugePhi Δ q F (MultiSpeciesLatticeGas.rStar Δ q F))               (MultiSpeciesLatticeGas.alphaCrit Δ q F))             (IsGreatest               (Set.ofPred fun y =>                 Exists fun r => And (Real.instLT.lt 0 r) (Eq (MultiSpeciesLatticeGas.treeGaugePhi Δ q F r) y))               (MultiSpeciesLatticeGas.alphaCrit Δ q F)))",
+      "MultiSpeciesLatticeGas.scottSokal_isGreatest_eq_alphaCrit_succ": "∀ {Δ : Nat} {F : Real},   instLENat.le 1 Δ →     Real.instLT.lt 0 F →       IsGreatest         (Set.ofPred fun y =>           Exists fun r => And (Real.instLT.lt 0 r) (Eq (MultiSpeciesLatticeGas.scottSokalPhi Δ F r) y))         (MultiSpeciesLatticeGas.alphaCrit (instHAdd.hAdd Δ 1) 1 F)",
+      "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt": "∀ {Δ : Nat} {F : Real},   instLENat.le 1 Δ →     Real.instLT.lt 0 F →       Exists fun α_ss =>         And           (IsGreatest             (Set.ofPred fun y =>               Exists fun r => And (Real.instLT.lt 0 r) (Eq (MultiSpeciesLatticeGas.scottSokalPhi Δ F r) y))             α_ss)           (Real.instLT.lt α_ss (MultiSpeciesLatticeGas.alphaCrit Δ 1 F))",
+      "MultiSpeciesLatticeGas.bfps_strict_lt": "∀ {Δ q : Nat},   instLENat.le 1 Δ →     instLENat.le 1 q →       Or (instLENat.le 2 Δ) (instLENat.le 2 q) →         And           (IsLUB             (Set.ofPred fun y => Exists fun μ => And (Real.instLT.lt 0 μ) (Eq (MultiSpeciesLatticeGas.bfpsPhi 1 1 μ) y))             (MultiSpeciesLatticeGas.alphaCrit 1 1 1))           (Exists fun α_bfps =>             And               (IsGreatest                 (Set.ofPred fun y =>                   Exists fun μ => And (Real.instLT.lt 0 μ) (Eq (MultiSpeciesLatticeGas.bfpsPhi Δ q μ) y))                 α_bfps)               (Real.instLT.lt α_bfps (MultiSpeciesLatticeGas.alphaCrit Δ q 1)))",
+      "MultiSpeciesLatticeGas.temmel_scub_strict_lt": "∀ {Δ q : Nat},   instLENat.le 1 Δ →     instLENat.le 2 q →       And         (IsGreatest           (Set.ofPred fun y => Exists fun μ => And (Real.instLT.lt 0 μ) (Eq (MultiSpeciesLatticeGas.temmelPhi 2 3 μ) y))           (27 / 256))         (Exists fun α_tem =>           And             (IsGreatest               (Set.ofPred fun y =>                 Exists fun μ => And (Real.instLT.lt 0 μ) (Eq (MultiSpeciesLatticeGas.temmelPhi Δ q μ) y))               α_tem)             (Real.instLT.lt α_tem (MultiSpeciesLatticeGas.alphaCrit Δ q 1)))",
+      "MultiSpeciesLatticeGas.shifted_species_strict_lt": "∀ {Δ q : Nat},   instLENat.le 1 Δ →     instLENat.le 2 q →       And         (IsGreatest           (Set.ofPred fun y =>             Exists fun μ =>               And (Real.instLT.lt 0 μ)                 (Eq                   (instHDiv.hDiv μ                     (instHMul.hMul (instHAdd.hAdd 1 (instHMul.hMul (instHSub.hSub q.cast 1) μ))                       (instHPow.hPow (instHAdd.hAdd 1 μ) Δ)))                   y))           (MultiSpeciesLatticeGas.alphaCrit (instHAdd.hAdd Δ 1) (instHSub.hSub q 1) 1))         (Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit (instHAdd.hAdd Δ 1) (instHSub.hSub q 1) 1)           (MultiSpeciesLatticeGas.alphaCrit Δ q 1))",
+      "MultiSpeciesLatticeGas.speciesSymWeightedSum": "{V : Type} →   [Fintype V] →     [DecidableEq V] →       {q : Nat} →         (G : SimpleGraph V) →           [DecidableRel G.Adj] →             Finset V →               (V → Complex) →                 (V → Complex) →                   (W : V → V → Fin q → Fin q → Complex) → MultiSpeciesLatticeGas.IsSymmetricCoupling W → Complex",
+      "MultiSpeciesLatticeGas.exists_active_degree_le_one_of_isAcyclic": "∀ {V : Type} [Fintype V] [inst : DecidableEq V] {G : SimpleGraph V} [inst_1 : DecidableRel G.Adj],   G.IsAcyclic →     ∀ {S : Finset V},       S.Nonempty →         Exists fun u => And (SetLike.instMembership.mem S u) (instLENat.le (Finset.filter (G.Adj u) (S.erase u)).card 1)",
+      "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],   G.IsAcyclic →     ∀ (S : Finset V) (lamSite : V → Complex) (W₁ W₂ : V → V → Fin q → Fin q → Complex)       (hW₁ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₁) (hW₂ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₂)       (F : V → V → Complex),       (∀ (u v : V),           G.Adj u v → ∀ (c : Fin q), Eq (Finset.univ.sum fun c' => W₁ u v c c') (instHSub.hSub q.cast (F u v))) →         (∀ (u v : V),             G.Adj u v → ∀ (c : Fin q), Eq (Finset.univ.sum fun c' => W₂ u v c c') (instHSub.hSub q.cast (F u v))) →           Eq (MultiSpeciesLatticeGas.grandPartition G S (fun v x => lamSite v) W₁ hW₁)             (MultiSpeciesLatticeGas.grandPartition G S (fun v x => lamSite v) W₂ hW₂)",
+      "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson": "∀ (z : Complex),   And (∀ (c : Fin 3), Eq (Finset.univ.sum fun c' => MultiSpeciesLatticeGas.pottsCoupling3 c c') 2)     (And (∀ (c : Fin 3), Eq (Finset.univ.sum fun c' => MultiSpeciesLatticeGas.widomRowlinsonCoupling3 c c') 2)       (Exists fun hPotts =>         Exists fun hWR =>           Eq             (instHSub.hSub               (MultiSpeciesLatticeGas.grandPartition SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top                 Finset.univ (fun x x_1 => z) (fun x x_1 => MultiSpeciesLatticeGas.pottsCoupling3) hPotts)               (MultiSpeciesLatticeGas.grandPartition SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top                 Finset.univ (fun x x_1 => z) (fun x x_1 => MultiSpeciesLatticeGas.widomRowlinsonCoupling3) hWR))             (instHMul.hMul (Complex.instNeg.neg (9 / 4)) (instHPow.hPow z 3))))",
+      "MultiSpeciesLatticeGas.K2_boundary_zero": "∀ {q : Nat},   instLENat.le 1 q →     ∀ {F : Real},       Real.instLT.lt 0 F →         ∀ (W : Fin q → Fin q → Complex) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun x x_1 => W),           (∀ (c : Fin q), Eq (Finset.univ.sum fun c' => W c c') (instHSub.hSub q.cast (Complex.ofReal F))) →             let G := SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top;             have z := Complex.instNeg.neg (Complex.ofReal (MultiSpeciesLatticeGas.alphaCrit 1 q F));             Eq (MultiSpeciesLatticeGas.grandPartition G Finset.univ (fun x x_1 => z) (fun x x_1 => W) hW) 0",
+      "MultiSpeciesLatticeGas.betheTree_isAcyclic": "∀ (b L : Nat), (MultiSpeciesLatticeGas.betheTree b L).IsAcyclic",
+      "MultiSpeciesLatticeGas.betheTree_degree_le": "∀ (b L : Nat) (v : MultiSpeciesLatticeGas.BetheVertex b L),   instLENat.le ((MultiSpeciesLatticeGas.betheTree b L).degree v) (instHAdd.hAdd b 1)",
+      "MultiSpeciesLatticeGas.betheSubtreeAB": "Nat → Nat → Real → Real → Nat → Prod Real Real",
+      "MultiSpeciesLatticeGas.grandPartition_betheTree_eq_AB": "∀ {b q : Nat} (L : Nat) (F z : Real) (W : Fin q → Fin q → Complex)   (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun x x_1 => W),   (∀ (c : Fin q), Eq (Finset.univ.sum fun c' => W c c') (instHSub.hSub q.cast (Complex.ofReal F))) →     Eq       (MultiSpeciesLatticeGas.grandPartition (MultiSpeciesLatticeGas.betheTree b L) Finset.univ         (fun x x_1 => Complex.ofReal z) (fun x x_1 => W) hW)       (Complex.ofReal         (instHAdd.hAdd (MultiSpeciesLatticeGas.betheSubtreeAB b q F z L).fst           (instHMul.hMul q.cast (MultiSpeciesLatticeGas.betheSubtreeAB b q F z L).snd)))",
+      "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit": "∀ {Δ q : Nat},   instLENat.le 2 Δ →     instLENat.le 1 q →       ∀ {F : Real},         Real.instLT.lt 0 F →           ∀ (W : Fin q → Fin q → Real),             (∀ (c c' : Fin q), Eq (W c c') (W c' c)) →               (∀ (c : Fin q), Eq (Finset.univ.sum fun c' => W c c') (instHSub.hSub q.cast F)) →                 ∀ {α : Real},                   Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit Δ q F) α →                     Exists fun L =>                       Exists fun α₀ =>                         Exists fun hW =>                           And (instLENat.le 1 L)                             (And (Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit Δ q F) α₀)                               (And (Real.instLE.le α₀ α)                                 (And (MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L).IsAcyclic                                   (And                                     (∀ (v : MultiSpeciesLatticeGas.BetheVertex (instHSub.hSub Δ 1) L),                                       instLENat.le ((MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L).degree v)                                         Δ)                                     (Eq                                       (MultiSpeciesLatticeGas.grandPartition                                         (MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L) Finset.univ                                         (fun x x_1 => Complex.instNeg.neg (Complex.ofReal α₀))                                         (fun x x_1 c c' => Complex.ofReal (W c c')) hW)                                       0)))))",
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp": "∀ {q : Nat},   instLENat.le 1 q →     ∀ {F : Real},       Real.instLT.lt 0 F →         Real.instLE.le F (instHMul.hMul 2 q.cast) →           And             (∀ (c c' : Fin q),               Eq (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')                 (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c' c))             (And (∀ (c c' : Fin q), Real.instLE.le (abs (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')) 1)               (And                 (∀ (c : Fin q),                   Eq (Finset.univ.sum fun c' => MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')                     (instHSub.hSub q.cast F))                 (And                   (∀ (c : Fin q),                     Eq                       (Finset.univ.sum fun c' =>                         Complex.instNorm.norm                           (instHSub.hSub 1 (Complex.ofReal (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c'))))                       F)                   (And                     (Exists fun hW =>                       And                         (∀ (v : Fin 2),                           instLENat.le (SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top.degree v) 1)                         (And                           (MultiSpeciesLatticeGas.IsDissipativeCoupling                             SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top fun x x_1 c c' =>                             Complex.ofReal (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c'))                           (And                             (∀ (u v : Fin 2),                               SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top.Adj u v →                                 ∀ (c : Fin q),                                   Real.instLE.le                                     (Finset.univ.sum fun c' =>                                       Complex.instNorm.norm                                         (instHSub.hSub 1                                           (Complex.ofReal (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c'))))                                     F)                             (Eq                               (MultiSpeciesLatticeGas.grandPartition                                 SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.top Finset.univ                                 (fun x x_1 =>                                   Complex.instNeg.neg (Complex.ofReal (MultiSpeciesLatticeGas.alphaCrit 1 q F)))                                 (fun x x_1 c c' =>                                   Complex.ofReal (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c'))                                 hW)                               0))))                     (∀ {Δ : Nat},                       instLENat.le 2 Δ →                         ∀ {α : Real},                           Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit Δ q F) α →                             Exists fun L =>                               Exists fun α₀ =>                                 Exists fun hW =>                                   And (instLENat.le 1 L)                                     (And (Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit Δ q F) α₀)                                       (And (Real.instLE.le α₀ α)                                         (And (MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L).IsAcyclic                                           (And                                             (∀ (v : MultiSpeciesLatticeGas.BetheVertex (instHSub.hSub Δ 1) L),                                               instLENat.le                                                 ((MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L).degree v) Δ)                                             (And                                               (MultiSpeciesLatticeGas.IsDissipativeCoupling                                                 (MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L)                                                 fun x x_1 c c' =>                                                 Complex.ofReal                                                   (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c'))                                               (And                                                 (∀ (u v : MultiSpeciesLatticeGas.BetheVertex (instHSub.hSub Δ 1) L),                                                   (MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L).Adj u v →                                                     ∀ (c : Fin q),                                                       Real.instLE.le                                                         (Finset.univ.sum fun c' =>                                                           Complex.instNorm.norm                                                             (instHSub.hSub 1                                                               (Complex.ofReal                                                                 (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c                                                                   c'))))                                                         F)                                                 (Eq                                                   (MultiSpeciesLatticeGas.grandPartition                                                     (MultiSpeciesLatticeGas.betheTree (instHSub.hSub Δ 1) L) Finset.univ                                                     (fun x x_1 => Complex.instNeg.neg (Complex.ofReal α₀))                                                     (fun x x_1 c c' =>                                                       Complex.ofReal                                                         (MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c'))                                                     hW)                                                   0))))))))))))",
+      "MultiSpeciesLatticeGas.matrix_pow_trace_eq_sum_cyclic": "∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (M : Matrix α α Complex) (d : Nat),   Eq (instHPow.hPow M (instHAdd.hAdd d 1)).trace     (Finset.univ.sum fun σ => Finset.univ.prod fun i => M (σ i) (σ (instHAdd.hAdd i 1)))",
+      "MultiSpeciesLatticeGas.ringTransferMatrix_pow_trace": "∀ (q : Nat) (z w0 w1 μp μm : Complex) {n : Nat},   instLENat.le 1 n →     Eq (instHAdd.hAdd μp μm)         (instHAdd.hAdd 1 (instHMul.hMul (instHAdd.hAdd w0 (instHMul.hMul (instHSub.hSub q.cast 1) w1)) z)) →       Eq (instHMul.hMul μp μm)           (instHMul.hMul             (Complex.instNeg.neg               (instHAdd.hAdd (instHSub.hSub 1 w0) (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1))))             z) →         Eq (instHPow.hPow (MultiSpeciesLatticeGas.ringTransferMatrix q z w0 w1) n).trace           (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow μp n) (instHPow.hPow μm n))             (instHMul.hMul (instHSub.hSub q.cast 1) (instHPow.hPow (instHMul.hMul (instHSub.hSub w0 w1) z) n)))",
+      "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace": "∀ {n q : Nat},   instLENat.le 3 n →     ∀ (z w0 w1 μp μm : Complex),       Eq (instHAdd.hAdd μp μm)           (instHAdd.hAdd 1             (instHMul.hMul               (instHSub.hSub q.cast                 (instHAdd.hAdd (instHSub.hSub 1 w0) (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1))))               z)) →         Eq (instHMul.hMul μp μm)             (instHMul.hMul               (Complex.instNeg.neg                 (instHAdd.hAdd (instHSub.hSub 1 w0) (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1))))               z) →           Exists fun hW =>             And               (Eq                 (MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun x x_1 => z)                   (fun x x_1 => MultiSpeciesLatticeGas.begCoupling q w0 w1) hW)                 (instHPow.hPow (MultiSpeciesLatticeGas.ringTransferMatrix q z w0 w1) n).trace)               (Eq                 (MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun x x_1 => z)                   (fun x x_1 => MultiSpeciesLatticeGas.begCoupling q w0 w1) hW)                 (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow μp n) (instHPow.hPow μm n))                   (instHMul.hMul (instHSub.hSub q.cast 1) (instHPow.hPow (instHMul.hMul (instHSub.hSub w0 w1) z) n))))",
+      "MultiSpeciesLatticeGas.ringMode_roots_spec": "∀ {q : Nat},   instLENat.le 1 q →     ∀ {F θ : Real},       Real.instLT.lt 0 F →         Real.instLE.le F q.cast →           Real.instLT.lt 0 (Real.cos θ) →             have D := MultiSpeciesLatticeGas.ringModeDenomPlus q F θ;             have lam := instHDiv.hDiv (-1) (instHPow.hPow D 2);             have r := instHDiv.hDiv F.sqrt D;             have μp := instHMul.hMul (Complex.ofReal r) (Complex.exp (instHMul.hMul (Complex.ofReal θ) Complex.I));             have μm :=               instHMul.hMul (Complex.ofReal r)                 (Complex.exp (instHMul.hMul (Complex.instNeg.neg (Complex.ofReal θ)) Complex.I));             And (Real.instLT.lt 0 D)               (And                 (Eq (instHAdd.hAdd μp μm)                   (instHAdd.hAdd 1 (instHMul.hMul (instHSub.hSub q.cast (Complex.ofReal F)) (Complex.ofReal lam))))                 (And                   (Eq (instHMul.hMul μp μm)                     (instHMul.hMul (Complex.instNeg.neg (Complex.ofReal F)) (Complex.ofReal lam)))                   (∀ (n : Nat),                     Eq (instHAdd.hAdd (instHPow.hPow μp n) (instHPow.hPow μm n))                       (Complex.ofReal                         (instHMul.hMul (instHMul.hMul 2 (instHPow.hPow r n)) (Real.cos (instHMul.hMul n.cast θ)))))))",
+      "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero": "∀ {n q k : Nat},   instLENat.le 3 n →     instLENat.le 1 q →       ∀ {w : Real},         Real.instLE.le 0 w →           Real.instLT.lt w 1 →             instLTNat.lt (instHAdd.hAdd (instHMul.hMul 2 k) 1) n →               have F := instHMul.hMul q.cast (instHSub.hSub 1 w);               have θ :=                 instHDiv.hDiv (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k.cast) 1) Real.pi)                   (instHMul.hMul 2 n.cast);               have lam := instHDiv.hDiv (-1) (instHPow.hPow (MultiSpeciesLatticeGas.ringModeDenomPlus q F θ) 2);               And (Real.instLT.lt lam 0)                 (Exists fun hW =>                   Eq                     (MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ                       (fun x x_1 => Complex.ofReal lam)                       (fun x x_1 => MultiSpeciesLatticeGas.begCoupling q (Complex.ofReal w) (Complex.ofReal w)) hW)                     0)",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich": "∀ {n q : Nat},   instLENat.le 1 q →     ∀ {w0 w1 : Real},       Real.instLE.le 0 w0 →         Real.instLE.le w0 1 →           Real.instLE.le 0 w1 →             Real.instLE.le w1 1 →               Real.instLT.lt 0                   (instHAdd.hAdd (instHSub.hSub 1 w0) (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1))) →                 instLENat.le 4 n →                   Even n →                     Real.instLT.lt                         (instHMul.hMul (instHSub.hSub q.cast 1)                           (instHPow.hPow                             (instHDiv.hDiv (abs (instHSub.hSub w0 w1))                               (instHMul.hMul                                 (instHAdd.hAdd (instHSub.hSub 1 w0)                                     (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1))).sqrt                                 (MultiSpeciesLatticeGas.ringModeDenomPlus q                                   (instHAdd.hAdd (instHSub.hSub 1 w0)                                     (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1)))                                   (instHDiv.hDiv Real.pi n.cast))))                             n))                         2 →                       have F :=                         instHAdd.hAdd (instHSub.hSub 1 w0)                           (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1));                       have Dn := MultiSpeciesLatticeGas.ringModeDenomPlus q F (instHDiv.hDiv Real.pi n.cast);                       And (instLENat.le 2 q → Real.instLE.le (abs (instHSub.hSub w0 w1)) F)                         (And (Real.instLT.lt F (instHMul.hMul F.sqrt (instHAdd.hAdd q.cast.sqrt F.sqrt)))                           (Exists fun lam0 =>                             Exists fun hW =>                               And (Real.instLT.lt lam0 0)                                 (And (Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit 2 q F) (abs lam0))                                   (And (Real.instLT.lt (abs lam0) (instHDiv.hDiv 1 (instHPow.hPow Dn 2)))                                     (And                                       (Real.instLE.le (instHDiv.hDiv 1 (instHPow.hPow Dn 2))                                         (instHAdd.hAdd (MultiSpeciesLatticeGas.alphaCrit 2 q F)                                           (instHDiv.hDiv                                             (instHMul.hMul (instHMul.hMul 2 (instHPow.hPow Real.pi 2))                                               (MultiSpeciesLatticeGas.alphaCrit 2 q F))                                             (instHPow.hPow n.cast 2))))                                       (Eq                                         (MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ                                           (fun x x_1 => Complex.ofReal lam0)                                           (fun x x_1 =>                                             MultiSpeciesLatticeGas.begCoupling q (Complex.ofReal w0)                                               (Complex.ofReal w1))                                           hW)                                         0))))))",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional": "∀ {n q : Nat},   instLENat.le 1 q →     ∀ {w0 w1 : Real},       Real.instLE.le 0 w0 →         Real.instLE.le w0 1 →           Real.instLE.le 0 w1 →             Real.instLE.le w1 1 →               Real.instLT.lt 0                   (instHAdd.hAdd (instHSub.hSub 1 w0) (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1))) →                 instLENat.le 4 n →                   Even n →                     have F :=                       instHAdd.hAdd (instHSub.hSub 1 w0) (instHMul.hMul (instHSub.hSub q.cast 1) (instHSub.hSub 1 w1));                     have Dn := MultiSpeciesLatticeGas.ringModeDenomPlus q F (instHDiv.hDiv Real.pi n.cast);                     And (instLENat.le 2 q → Real.instLE.le (abs (instHSub.hSub w0 w1)) F)                       (And (Real.instLT.lt F (instHMul.hMul F.sqrt (instHAdd.hAdd q.cast.sqrt F.sqrt)))                         (Exists fun lam0 =>                           Exists fun hW =>                             And (Real.instLT.lt lam0 0)                               (And (Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit 2 q F) (abs lam0))                                 (And (Real.instLT.lt (abs lam0) (instHDiv.hDiv 1 (instHPow.hPow Dn 2)))                                   (And                                     (Real.instLE.le (instHDiv.hDiv 1 (instHPow.hPow Dn 2))                                       (instHAdd.hAdd (MultiSpeciesLatticeGas.alphaCrit 2 q F)                                         (instHDiv.hDiv                                           (instHMul.hMul (instHMul.hMul 2 (instHPow.hPow Real.pi 2))                                             (MultiSpeciesLatticeGas.alphaCrit 2 q F))                                           (instHPow.hPow n.cast 2))))                                     (Eq                                       (MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ                                         (fun x x_1 => Complex.ofReal lam0)                                         (fun x x_1 =>                                           MultiSpeciesLatticeGas.begCoupling q (Complex.ofReal w0) (Complex.ofReal w1))                                         hW)                                       0))))))",
+      "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : Nat} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]   (sideA : V → Bool),   (∀ (u v : V), G.Adj u v → Ne (sideA u) (sideA v)) →     ∀ {Δ_A Δ_B : Nat},       instLENat.le 1 Δ_A →         instLENat.le 1 Δ_B →           (∀ (a : V), Eq (sideA a) Bool.true → instLENat.le (G.degree a) Δ_A) →             (∀ (b : V), Eq (sideA b) Bool.false → instLENat.le (G.degree b) Δ_B) →               ∀ (Q_A Q_B : Finset (Fin q)) {F_AB F_BA r_A r_B : Real},                 Real.instLT.lt 0 F_AB →                   Real.instLT.lt 0 F_BA →                     Real.instLT.lt 0 r_A →                       Real.instLT.lt 0 r_B →                         Real.instLT.lt (instHMul.hMul (instHMul.hMul (instHMul.hMul Q_A.card.cast F_AB) r_A) r_B) 1 →                           Real.instLT.lt (instHMul.hMul (instHMul.hMul (instHMul.hMul Q_B.card.cast F_BA) r_A) r_B) 1 →                             ∀ (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex)                               (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),                               MultiSpeciesLatticeGas.IsDissipativeCoupling G W →                                 (∀ (a b : V),                                     G.Adj a b →                                       Eq (sideA a) Bool.true →                                         ∀ (c : Fin q),                                           SetLike.instMembership.mem Q_A c →                                             Real.instLE.le                                               (Q_B.sum fun c' => Complex.instNorm.norm (instHSub.hSub 1 (W a b c c')))                                               F_AB) →                                   (∀ (b a : V),                                       G.Adj b a →                                         Eq (sideA b) Bool.false →                                           ∀ (c : Fin q),                                             SetLike.instMembership.mem Q_B c →                                               Real.instLE.le                                                 (Q_A.sum fun c' => Complex.instNorm.norm (instHSub.hSub 1 (W b a c c')))                                                 F_BA) →                                     (∀ (a : V) (c : Fin q),                                         Eq (sideA a) Bool.true →                                           SetLike.instMembership.mem Q_A c →                                             Real.instLE.le (Complex.instNorm.norm (lam a c))                                               (MultiSpeciesLatticeGas.bipartiteAlpha Δ_A Q_A.card F_AB r_A r_B)) →                                       (∀ (a : V) (c : Fin q),                                           Eq (sideA a) Bool.true →                                             Not (SetLike.instMembership.mem Q_A c) → Eq (lam a c) 0) →                                         (∀ (b : V) (c : Fin q),                                             Eq (sideA b) Bool.false →                                               SetLike.instMembership.mem Q_B c →                                                 Real.instLE.le (Complex.instNorm.norm (lam b c))                                                   (MultiSpeciesLatticeGas.bipartiteAlpha Δ_B Q_B.card F_BA r_B r_A)) →                                           (∀ (b : V) (c : Fin q),                                               Eq (sideA b) Bool.false →                                                 Not (SetLike.instMembership.mem Q_B c) → Eq (lam b c) 0) →                                             have η :=                                               Real.instMin.min                                                 (instHDiv.hDiv                                                   (instHSub.hSub 1                                                     (instHMul.hMul                                                       (instHMul.hMul (instHMul.hMul Q_A.card.cast F_AB) r_A) r_B))                                                   (instHAdd.hAdd 1 (instHMul.hMul Q_A.card.cast r_A)))                                                 (instHDiv.hDiv                                                   (instHSub.hSub 1                                                     (instHMul.hMul                                                       (instHMul.hMul (instHMul.hMul Q_B.card.cast F_BA) r_A) r_B))                                                   (instHAdd.hAdd 1 (instHMul.hMul Q_B.card.cast r_B)));                                             And (Real.instLT.lt 0 η)                                               (And                                                 (Real.instLE.le (instHPow.hPow η (Fintype.card V))                                                   (Complex.instNorm.norm                                                     (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW)))                                                 (Ne (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW) 0))",
+      "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement": "∀ {Δ_A Δ_B q : Nat},   instLENat.le 1 Δ_B →     instLTNat.lt Δ_B Δ_A →       instLENat.le 1 q →         ∀ {F : Real},           Real.instLT.lt 0 F →             Exists fun rA =>               Exists fun rB =>                 And (Rat.instLT.lt 0 rA)                   (And (Rat.instLT.lt 0 rB)                     (And (Real.instLT.lt (instHMul.hMul (instHMul.hMul (instHMul.hMul q.cast F) rA.cast) rB.cast) 1)                       (Real.instLT.lt (MultiSpeciesLatticeGas.alphaCrit Δ_A q F)                         (Real.instMin.min (MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q F rA.cast rB.cast)                           (MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q F rB.cast rA.cast)))))",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates": "And   (And (Real.instLT.lt (instHMul.hMul (instHMul.hMul 3 (1873 / 3641)) (125 / 462)) 1)     (Real.instLT.lt (instHMul.hMul (13474 / 10000) (MultiSpeciesLatticeGas.alphaCrit 4 3 1))       (Real.instMin.min (MultiSpeciesLatticeGas.bipartiteAlpha 4 3 1 (1873 / 3641) (125 / 462))         (MultiSpeciesLatticeGas.bipartiteAlpha 2 3 1 (125 / 462) (1873 / 3641)))))   (And     (And (Real.instLT.lt (instHMul.hMul (instHMul.hMul 2 (2497 / 4073)) (826 / 2601)) 1)       (Real.instLT.lt (instHMul.hMul (14065 / 10000) (MultiSpeciesLatticeGas.alphaCrit 4 2 1))         (Real.instMin.min (MultiSpeciesLatticeGas.bipartiteAlpha 4 2 1 (2497 / 4073) (826 / 2601))           (MultiSpeciesLatticeGas.bipartiteAlpha 2 2 1 (826 / 2601) (2497 / 4073)))))     (And       (And (Real.instLT.lt (instHMul.hMul (instHMul.hMul 3 (1030 / 3481)) (709 / 3983)) 1)         (Real.instLT.lt (instHMul.hMul (13422 / 10000) (MultiSpeciesLatticeGas.alphaCrit 6 3 1))           (Real.instMin.min (MultiSpeciesLatticeGas.bipartiteAlpha 6 3 1 (1030 / 3481) (709 / 3983))             (MultiSpeciesLatticeGas.bipartiteAlpha 3 3 1 (709 / 3983) (1030 / 3481)))))       (And (Eq (MultiSpeciesLatticeGas.alphaCrit 3 3 1) (3 / 32))         (And (Real.instLT.lt (instHMul.hMul (instHMul.hMul 3 (61 / 113)) (995 / 2788)) 1)           (Real.instLT.lt (instHMul.hMul (11939 / 10000) (MultiSpeciesLatticeGas.alphaCrit 3 3 1))             (Real.instMin.min (MultiSpeciesLatticeGas.bipartiteAlpha 3 3 1 (61 / 113) (995 / 2788))               (MultiSpeciesLatticeGas.bipartiteAlpha 2 3 1 (995 / 2788) (61 / 113))))))))",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {Δ_A Δ_B q : Nat} {gain r_A r_B : Real},   Or       (And (Eq Δ_A 4)         (And (Eq Δ_B 2)           (And (Eq q 3) (And (Eq gain (13474 / 10000)) (And (Eq r_A (1873 / 3641)) (Eq r_B (125 / 462)))))))       (Or         (And (Eq Δ_A 4)           (And (Eq Δ_B 2)             (And (Eq q 2) (And (Eq gain (14065 / 10000)) (And (Eq r_A (2497 / 4073)) (Eq r_B (826 / 2601)))))))         (Or           (And (Eq Δ_A 6)             (And (Eq Δ_B 3)               (And (Eq q 3) (And (Eq gain (13422 / 10000)) (And (Eq r_A (1030 / 3481)) (Eq r_B (709 / 3983)))))))           (And (Eq Δ_A 3)             (And (Eq Δ_B 2)               (And (Eq q 3) (And (Eq gain (11939 / 10000)) (And (Eq r_A (61 / 113)) (Eq r_B (995 / 2788))))))))) →     ∀ (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (sideA : V → Bool),       (∀ (u v : V), G.Adj u v → Ne (sideA u) (sideA v)) →         (∀ (a : V), Eq (sideA a) Bool.true → instLENat.le (G.degree a) Δ_A) →           (∀ (b : V), Eq (sideA b) Bool.false → instLENat.le (G.degree b) Δ_B) →             ∀ (lam : V → Fin q → Complex) (W : V → V → Fin q → Fin q → Complex)               (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),               MultiSpeciesLatticeGas.IsDissipativeCoupling G W →                 (∀ (u v : V),                     G.Adj u v →                       ∀ (c : Fin q),                         Real.instLE.le (Finset.univ.sum fun c' => Complex.instNorm.norm (instHSub.hSub 1 (W u v c c')))                           1) →                   (∀ (a : V) (c : Fin q),                       Eq (sideA a) Bool.true →                         Real.instLE.le (Complex.instNorm.norm (lam a c))                           (MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q 1 r_A r_B)) →                     (∀ (b : V) (c : Fin q),                         Eq (sideA b) Bool.false →                           Real.instLE.le (Complex.instNorm.norm (lam b c))                             (MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q 1 r_B r_A)) →                       And                         (Real.instLT.lt (instHMul.hMul gain (MultiSpeciesLatticeGas.alphaCrit Δ_A q 1))                           (Real.instMin.min (MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q 1 r_A r_B)                             (MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q 1 r_B r_A)))                         (have η :=                           Real.instMin.min                             (instHDiv.hDiv (instHSub.hSub 1 (instHMul.hMul (instHMul.hMul q.cast r_A) r_B))                               (instHAdd.hAdd 1 (instHMul.hMul q.cast r_A)))                             (instHDiv.hDiv (instHSub.hSub 1 (instHMul.hMul (instHMul.hMul q.cast r_A) r_B))                               (instHAdd.hAdd 1 (instHMul.hMul q.cast r_B)));                         And (Real.instLT.lt 0 η)                           (And                             (Real.instLE.le (instHPow.hPow η (Fintype.card V))                               (Complex.instNorm.norm (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW)))                             (Ne (MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW) 0)))"
+    },
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 55,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "MultiSpeciesLatticeGas.grandPartition_erase_add_damped": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (S : Finset V) {u : V}, u ∈ S → ∀ (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W), MultiSpeciesLatticeGas.grandPartition G S lam W hW = MultiSpeciesLatticeGas.grandPartition G (S.erase u) lam W hW + ∑ c : Fin q, lam u c * MultiSpeciesLatticeGas.grandPartition G (S.erase u) (MultiSpeciesLatticeGas.dampedFugacity G u c lam W) W hW",
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (S : Finset V) {v : V}, v ∈ S → ∀ (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W), MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW ≠ 0 → MultiSpeciesLatticeGas.grandPartition G S lam W hW ≠ 0 → 1 + ∑ c : Fin q, MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c = MultiSpeciesLatticeGas.grandPartition G S lam W hW / MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW ∧ 1 + ∑ c : Fin q, MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c ≠ 0",
+      "MultiSpeciesLatticeGas.grandPartition_update_site_ratio": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (S : Finset V) {v : V}, v ∈ S → ∀ (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (m : Fin q → ℂ), MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW ≠ 0 → MultiSpeciesLatticeGas.grandPartition G S lam W hW ≠ 0 → MultiSpeciesLatticeGas.grandPartition G S (MultiSpeciesLatticeGas.rescaledSiteFugacity lam v m) W hW / MultiSpeciesLatticeGas.grandPartition G S lam W hW = 1 - (∑ c : Fin q, (1 - m c) * MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c) / (1 + ∑ c : Fin q, MultiSpeciesLatticeGas.pinnedOccupationRatio G S lam W hW v c)",
+      "MultiSpeciesLatticeGas.single_neighbor_damping_bound": "∀ {q : ℕ} (r F : ℝ), 0 < r → 0 ≤ F → ∀ (w z : Fin q → ℂ), (∀ (c : Fin q), ‖z c‖ ≤ r / (1 + ↑q * r)) → ∑ c : Fin q, ‖1 - w c‖ ≤ F → 1 + ∑ c : Fin q, z c ≠ 0 ∧ ‖1 - (∑ c : Fin q, (1 - w c) * z c) / (1 + ∑ c : Fin q, z c)‖ ≤ 1 + F * r",
+      "MultiSpeciesLatticeGas.rStar_pos_and_quad": "∀ {Δ q : ℕ} {F : ℝ}, 3 ≤ Δ → 1 ≤ q → 0 < F → 0 < MultiSpeciesLatticeGas.rStar Δ q F ∧ ↑q * (↑Δ - 1) * F * MultiSpeciesLatticeGas.rStar Δ q F ^ 2 + (↑Δ - 2) * F * MultiSpeciesLatticeGas.rStar Δ q F = 1 ∧ ↑q * F * MultiSpeciesLatticeGas.rStar Δ q F ^ 2 < 1",
+      "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W), MultiSpeciesLatticeGas.IsDissipativeCoupling G W → ∀ (Q : V → Finset (Fin q)) (α r : V → ℝ) (F : V → V → ℝ) (η : ℝ), 0 < η → η ≤ 1 → (∀ (v : V), 0 ≤ α v) → (∀ (v : V), 0 < r v) → (∀ (u v : V), G.Adj u v → 0 ≤ F u v) → (∀ (u v : V), G.Adj u v → ∀ c ∈ Q u, ∑ c' ∈ Q v, ‖1 - W u v c c'‖ ≤ F u v) → (∀ (v : V), ∀ c ∈ Q v, ‖lam v c‖ ≤ α v) → (∀ (v : V), ∀ c ∉ Q v, lam v c = 0) → (∀ (u : V), ∀ U ⊆ G.neighborFinset u, U.card < G.degree u ∨ U = ∅ → α u * ∏ v ∈ U, (1 + F u v * r v) ≤ r u / (1 + ↑(Q u).card * r u)) → (∀ (u : V), ↑(Q u).card * α u * ∏ v ∈ G.neighborFinset u, (1 + F u v * r v) ≤ 1 - η) → η ^ Fintype.card V ≤ ‖MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW‖ ∧ MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW ≠ 0",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_open": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {Δ q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj], Δ = 1 ∨ Δ = 2 → 1 ≤ q → ∀ {F : ℝ}, 0 < F → (∀ (v : V), G.degree v ≤ Δ) → ∀ (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W), MultiSpeciesLatticeGas.IsDissipativeCoupling G W → (∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F) → (∀ (lam : V → Fin q → ℂ) (η : ℝ), 0 < η → η ≤ 1 → (∀ (v : V) (c : Fin q), ‖lam v c‖ ≤ (1 - η) * MultiSpeciesLatticeGas.alphaCrit Δ q F) → η ^ Fintype.card V ≤ ‖MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW‖) ∧ ∀ (lam : V → Fin q → ℂ), (∀ (v : V) (c : Fin q), ‖lam v c‖ < MultiSpeciesLatticeGas.alphaCrit Δ q F) → MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW ≠ 0",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_closed": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {Δ q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  3 ≤ Δ →\n    1 ≤ q →\n      ∀ {F : ℝ},\n        0 < F →\n          (∀ (v : V), G.degree v ≤ Δ) →\n            ∀ (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),\n              MultiSpeciesLatticeGas.IsDissipativeCoupling G W →\n                (∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F) →\n                  (∀ (v : V) (c : Fin q), ‖lam v c‖ ≤ MultiSpeciesLatticeGas.alphaCrit Δ q F) →\n                    have r := MultiSpeciesLatticeGas.rStar Δ q F;\n                    0 < (1 - ↑q * F * r ^ 2) / (1 + ↑q * r) ∧ ((1 - ↑q * F * r ^ 2) / (1 + ↑q * r)) ^ Fintype.card V ≤ ‖MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW‖ ∧ MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW ≠ 0",
+      "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample": "let G := ⊤;\nlet W := fun (x x_1 : Fin 11) (x_2 x_3 : Fin 1) => 2;\nhave hW := ⋯;\nhave z := -1 / 32;\n(∀ (v : Fin 11), G.degree v ≤ 10) ∧ (∀ (u v : Fin 11) (c : Fin 1), ∑ c' : Fin 1, ‖1 - W u v c c'‖ ≤ 1) ∧ MultiSpeciesLatticeGas.alphaCrit 10 1 1 = 9 ^ 9 / 10 ^ 10 ∧ ‖z‖ = 1 / 32 ∧ ‖z‖ < MultiSpeciesLatticeGas.alphaCrit 10 1 1 ∧ MultiSpeciesLatticeGas.grandPartition G Finset.univ (fun (x : Fin 11) (x_1 : Fin 1) => z) W hW = 0",
+      "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi": "∀ {Δ q : ℕ} {F : ℝ}, 2 ≤ Δ → 1 ≤ q → 0 < F → MultiSpeciesLatticeGas.rStar Δ q F > 0 ∧ MultiSpeciesLatticeGas.treeGaugePhi Δ q F (MultiSpeciesLatticeGas.rStar Δ q F) = MultiSpeciesLatticeGas.alphaCrit Δ q F ∧ IsGreatest {y : ℝ | ∃ (r : ℝ), 0 < r ∧ MultiSpeciesLatticeGas.treeGaugePhi Δ q F r = y} (MultiSpeciesLatticeGas.alphaCrit Δ q F)",
+      "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt": "∀ {Δ : ℕ} {F : ℝ}, 1 ≤ Δ → 0 < F → ∃ (α_ss : ℝ), IsGreatest {y : ℝ | ∃ (r : ℝ), 0 < r ∧ MultiSpeciesLatticeGas.scottSokalPhi Δ F r = y} α_ss ∧ α_ss < MultiSpeciesLatticeGas.alphaCrit Δ 1 F",
+      "MultiSpeciesLatticeGas.bfps_strict_lt": "∀ {Δ q : ℕ}, 1 ≤ Δ → 1 ≤ q → 2 ≤ Δ ∨ 2 ≤ q → IsLUB {y : ℝ | ∃ (μ : ℝ), 0 < μ ∧ MultiSpeciesLatticeGas.bfpsPhi 1 1 μ = y} (MultiSpeciesLatticeGas.alphaCrit 1 1 1) ∧ ∃ (α_bfps : ℝ), IsGreatest {y : ℝ | ∃ (μ : ℝ), 0 < μ ∧ MultiSpeciesLatticeGas.bfpsPhi Δ q μ = y} α_bfps ∧ α_bfps < MultiSpeciesLatticeGas.alphaCrit Δ q 1",
+      "MultiSpeciesLatticeGas.temmel_scub_strict_lt": "∀ {Δ q : ℕ}, 1 ≤ Δ → 2 ≤ q → IsGreatest {y : ℝ | ∃ (μ : ℝ), 0 < μ ∧ MultiSpeciesLatticeGas.temmelPhi 2 3 μ = y} (27 / 256) ∧ ∃ (α_tem : ℝ), IsGreatest {y : ℝ | ∃ (μ : ℝ), 0 < μ ∧ MultiSpeciesLatticeGas.temmelPhi Δ q μ = y} α_tem ∧ α_tem < MultiSpeciesLatticeGas.alphaCrit Δ q 1",
+      "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj], G.IsAcyclic → ∀ (S : Finset V) (lamSite : V → ℂ) (W₁ W₂ : V → V → Fin q → Fin q → ℂ) (hW₁ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₁) (hW₂ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₂) (F : V → V → ℂ), (∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, W₁ u v c c' = ↑q - F u v) → (∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, W₂ u v c c' = ↑q - F u v) → MultiSpeciesLatticeGas.grandPartition G S (fun (v : V) (x : Fin q) => lamSite v) W₁ hW₁ = MultiSpeciesLatticeGas.grandPartition G S (fun (v : V) (x : Fin q) => lamSite v) W₂ hW₂",
+      "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson": "∀ (z : ℂ), (∀ (c : Fin 3), ∑ c' : Fin 3, MultiSpeciesLatticeGas.pottsCoupling3 c c' = 2) ∧ (∀ (c : Fin 3), ∑ c' : Fin 3, MultiSpeciesLatticeGas.widomRowlinsonCoupling3 c c' = 2) ∧ ∃ (hPotts : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin 3) => MultiSpeciesLatticeGas.pottsCoupling3) (hWR : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin 3) => MultiSpeciesLatticeGas.widomRowlinsonCoupling3), MultiSpeciesLatticeGas.grandPartition ⊤ Finset.univ (fun (x x_1 : Fin 3) => z) (fun (x x_1 : Fin 3) => MultiSpeciesLatticeGas.pottsCoupling3) hPotts - MultiSpeciesLatticeGas.grandPartition ⊤ Finset.univ (fun (x x_1 : Fin 3) => z) (fun (x x_1 : Fin 3) => MultiSpeciesLatticeGas.widomRowlinsonCoupling3) hWR = -(9 / 4) * z ^ 3",
+      "MultiSpeciesLatticeGas.K2_boundary_zero": "∀ {q : ℕ},\n  1 ≤ q →\n    ∀ {F : ℝ},\n      0 < F →\n        ∀ (W : Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin 2) => W),\n          (∀ (c : Fin q), ∑ c' : Fin q, W c c' = ↑q - ↑F) →\n            let G := ⊤;\n            have z := -↑(MultiSpeciesLatticeGas.alphaCrit 1 q F);\n            MultiSpeciesLatticeGas.grandPartition G Finset.univ (fun (x : Fin 2) (x_1 : Fin q) => z) (fun (x x_1 : Fin 2) => W) hW = 0",
+      "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit": "∀ {Δ q : ℕ}, 2 ≤ Δ → 1 ≤ q → ∀ {F : ℝ}, 0 < F → ∀ (W : Fin q → Fin q → ℝ), (∀ (c c' : Fin q), W c c' = W c' c) → (∀ (c : Fin q), ∑ c' : Fin q, W c c' = ↑q - F) → ∀ {α : ℝ}, MultiSpeciesLatticeGas.alphaCrit Δ q F < α → ∃ (L : ℕ) (α₀ : ℝ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L) (c c' : Fin q) => ↑(W c c')), 1 ≤ L ∧ MultiSpeciesLatticeGas.alphaCrit Δ q F < α₀ ∧ α₀ ≤ α ∧ (MultiSpeciesLatticeGas.betheTree (Δ - 1) L).IsAcyclic ∧ (∀ (v : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L), (MultiSpeciesLatticeGas.betheTree (Δ - 1) L).degree v ≤ Δ) ∧ MultiSpeciesLatticeGas.grandPartition (MultiSpeciesLatticeGas.betheTree (Δ - 1) L) Finset.univ (fun (x : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L) (x_1 : Fin q) => -↑α₀) (fun (x x_1 : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L) (c c' : Fin q) => ↑(W c c')) hW = 0",
+      "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace": "∀ {n q : ℕ}, 3 ≤ n → ∀ (z w0 w1 μp μm : ℂ), μp + μm = 1 + (↑q - (1 - w0 + (↑q - 1) * (1 - w1))) * z → μp * μm = -(1 - w0 + (↑q - 1) * (1 - w1)) * z → ∃ (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q w0 w1), MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun (x : Fin n) (x_1 : Fin q) => z) (fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q w0 w1) hW = (MultiSpeciesLatticeGas.ringTransferMatrix q z w0 w1 ^ n).trace ∧ MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun (x : Fin n) (x_1 : Fin q) => z) (fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q w0 w1) hW = μp ^ n + μm ^ n + (↑q - 1) * ((w0 - w1) * z) ^ n",
+      "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero": "∀ {n q k : ℕ},\n  3 ≤ n →\n    1 ≤ q →\n      ∀ {w : ℝ},\n        0 ≤ w →\n          w < 1 →\n            2 * k + 1 < n →\n              have F := ↑q * (1 - w);\n              have θ := (2 * ↑k + 1) * Real.pi / (2 * ↑n);\n              have lam := -1 / MultiSpeciesLatticeGas.ringModeDenomPlus q F θ ^ 2;\n              lam < 0 ∧ ∃ (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q ↑w ↑w), MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun (x : Fin n) (x_1 : Fin q) => ↑lam) (fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q ↑w ↑w) hW = 0",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich": "∀ {n q : ℕ},\n  1 ≤ q →\n    ∀ {w0 w1 : ℝ},\n      0 ≤ w0 →\n        w0 ≤ 1 →\n          0 ≤ w1 →\n            w1 ≤ 1 →\n              0 < 1 - w0 + (↑q - 1) * (1 - w1) →\n                4 ≤ n →\n                  Even n →\n                    (↑q - 1) * (|w0 - w1| / (√(1 - w0 + (↑q - 1) * (1 - w1)) * MultiSpeciesLatticeGas.ringModeDenomPlus q (1 - w0 + (↑q - 1) * (1 - w1)) (Real.pi / ↑n))) ^ n < 2 →\n                      have F := 1 - w0 + (↑q - 1) * (1 - w1);\n                      have Dn := MultiSpeciesLatticeGas.ringModeDenomPlus q F (Real.pi / ↑n);\n                      (2 ≤ q → |w0 - w1| ≤ F) ∧ F < √F * (√↑q + √F) ∧ ∃ (lam0 : ℝ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q ↑w0 ↑w1), lam0 < 0 ∧ MultiSpeciesLatticeGas.alphaCrit 2 q F < |lam0| ∧ |lam0| < 1 / Dn ^ 2 ∧ 1 / Dn ^ 2 ≤ MultiSpeciesLatticeGas.alphaCrit 2 q F + 2 * Real.pi ^ 2 * MultiSpeciesLatticeGas.alphaCrit 2 q F / ↑n ^ 2 ∧ MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun (x : Fin n) (x_1 : Fin q) => ↑lam0) (fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q ↑w0 ↑w1) hW = 0",
+      "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {q : ℕ} (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (sideA : V → Bool),\n  (∀ (u v : V), G.Adj u v → sideA u ≠ sideA v) →\n    ∀ {Δ_A Δ_B : ℕ},\n      1 ≤ Δ_A →\n        1 ≤ Δ_B →\n          (∀ (a : V), sideA a = true → G.degree a ≤ Δ_A) →\n            (∀ (b : V), sideA b = false → G.degree b ≤ Δ_B) →\n              ∀ (Q_A Q_B : Finset (Fin q)) {F_AB F_BA r_A r_B : ℝ},\n                0 < F_AB →\n                  0 < F_BA →\n                    0 < r_A →\n                      0 < r_B →\n                        ↑Q_A.card * F_AB * r_A * r_B < 1 →\n                          ↑Q_B.card * F_BA * r_A * r_B < 1 →\n                            ∀ (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),\n                              MultiSpeciesLatticeGas.IsDissipativeCoupling G W →\n                                (∀ (a b : V), G.Adj a b → sideA a = true → ∀ c ∈ Q_A, ∑ c' ∈ Q_B, ‖1 - W a b c c'‖ ≤ F_AB) →\n                                  (∀ (b a : V), G.Adj b a → sideA b = false → ∀ c ∈ Q_B, ∑ c' ∈ Q_A, ‖1 - W b a c c'‖ ≤ F_BA) →\n                                    (∀ (a : V) (c : Fin q), sideA a = true → c ∈ Q_A → ‖lam a c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_A Q_A.card F_AB r_A r_B) →\n                                      (∀ (a : V) (c : Fin q), sideA a = true → c ∉ Q_A → lam a c = 0) →\n                                        (∀ (b : V) (c : Fin q), sideA b = false → c ∈ Q_B → ‖lam b c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_B Q_B.card F_BA r_B r_A) →\n                                          (∀ (b : V) (c : Fin q), sideA b = false → c ∉ Q_B → lam b c = 0) →\n                                            have η := min ((1 - ↑Q_A.card * F_AB * r_A * r_B) / (1 + ↑Q_A.card * r_A)) ((1 - ↑Q_B.card * F_BA * r_A * r_B) / (1 + ↑Q_B.card * r_B));\n                                            0 < η ∧ η ^ Fintype.card V ≤ ‖MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW‖ ∧ MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW ≠ 0",
+      "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement": "∀ {Δ_A Δ_B q : ℕ}, 1 ≤ Δ_B → Δ_B < Δ_A → 1 ≤ q → ∀ {F : ℝ}, 0 < F → ∃ (rA : ℚ) (rB : ℚ), 0 < rA ∧ 0 < rB ∧ ↑q * F * ↑rA * ↑rB < 1 ∧ MultiSpeciesLatticeGas.alphaCrit Δ_A q F < min (MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q F ↑rA ↑rB) (MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q F ↑rB ↑rA)",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates": "(3 * (1873 / 3641) * (125 / 462) < 1 ∧ 13474 / 10000 * MultiSpeciesLatticeGas.alphaCrit 4 3 1 < min (MultiSpeciesLatticeGas.bipartiteAlpha 4 3 1 (1873 / 3641) (125 / 462)) (MultiSpeciesLatticeGas.bipartiteAlpha 2 3 1 (125 / 462) (1873 / 3641))) ∧ (2 * (2497 / 4073) * (826 / 2601) < 1 ∧ 14065 / 10000 * MultiSpeciesLatticeGas.alphaCrit 4 2 1 < min (MultiSpeciesLatticeGas.bipartiteAlpha 4 2 1 (2497 / 4073) (826 / 2601)) (MultiSpeciesLatticeGas.bipartiteAlpha 2 2 1 (826 / 2601) (2497 / 4073))) ∧ (3 * (1030 / 3481) * (709 / 3983) < 1 ∧ 13422 / 10000 * MultiSpeciesLatticeGas.alphaCrit 6 3 1 < min (MultiSpeciesLatticeGas.bipartiteAlpha 6 3 1 (1030 / 3481) (709 / 3983)) (MultiSpeciesLatticeGas.bipartiteAlpha 3 3 1 (709 / 3983) (1030 / 3481))) ∧ MultiSpeciesLatticeGas.alphaCrit 3 3 1 = 3 / 32 ∧ 3 * (61 / 113) * (995 / 2788) < 1 ∧ 11939 / 10000 * MultiSpeciesLatticeGas.alphaCrit 3 3 1 < min (MultiSpeciesLatticeGas.bipartiteAlpha 3 3 1 (61 / 113) (995 / 2788)) (MultiSpeciesLatticeGas.bipartiteAlpha 2 3 1 (995 / 2788) (61 / 113))",
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp": "∀ {q : ℕ}, 1 ≤ q → ∀ {F : ℝ}, 0 < F → F ≤ 2 * ↑q → (∀ (c c' : Fin q), MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c' = MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c' c) ∧ (∀ (c c' : Fin q), |MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c'| ≤ 1) ∧ (∀ (c : Fin q), ∑ c' : Fin q, MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c' = ↑q - F) ∧ (∀ (c : Fin q), ∑ c' : Fin q, ‖1 - ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')‖ = F) ∧ (∃ (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin 2) (c c' : Fin q) => ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')), (∀ (v : Fin 2), ⊤.degree v ≤ 1) ∧ (MultiSpeciesLatticeGas.IsDissipativeCoupling ⊤ fun (x x_1 : Fin 2) (c c' : Fin q) => ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')) ∧ (∀ (u v : Fin 2), ⊤.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')‖ ≤ F) ∧ MultiSpeciesLatticeGas.grandPartition ⊤ Finset.univ (fun (x : Fin 2) (x_1 : Fin q) => -↑(MultiSpeciesLatticeGas.alphaCrit 1 q F)) (fun (x x_1 : Fin 2) (c c' : Fin q) => ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')) hW = 0) ∧ ∀ {Δ : ℕ}, 2 ≤ Δ → ∀ {α : ℝ}, MultiSpeciesLatticeGas.alphaCrit Δ q F < α → ∃ (L : ℕ) (α₀ : ℝ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L) (c c' : Fin q) => ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')), 1 ≤ L ∧ MultiSpeciesLatticeGas.alphaCrit Δ q F < α₀ ∧ α₀ ≤ α ∧ (MultiSpeciesLatticeGas.betheTree (Δ - 1) L).IsAcyclic ∧ (∀ (v : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L), (MultiSpeciesLatticeGas.betheTree (Δ - 1) L).degree v ≤ Δ) ∧ (MultiSpeciesLatticeGas.IsDissipativeCoupling (MultiSpeciesLatticeGas.betheTree (Δ - 1) L) fun (x x_1 : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L) (c c' : Fin q) => ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')) ∧ (∀ (u v : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L), (MultiSpeciesLatticeGas.betheTree (Δ - 1) L).Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')‖ ≤ F) ∧ MultiSpeciesLatticeGas.grandPartition (MultiSpeciesLatticeGas.betheTree (Δ - 1) L) Finset.univ (fun (x : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L) (x_1 : Fin q) => -↑α₀) (fun (x x_1 : MultiSpeciesLatticeGas.BetheVertex (Δ - 1) L) (c c' : Fin q) => ↑(MultiSpeciesLatticeGas.uniformDissipativeMatrix q F c c')) hW = 0",
+      "MultiSpeciesLatticeGas.shifted_species_strict_lt": "∀ {Δ q : ℕ}, 1 ≤ Δ → 2 ≤ q → IsGreatest {y : ℝ | ∃ (μ : ℝ), 0 < μ ∧ μ / ((1 + (↑q - 1) * μ) * (1 + μ) ^ Δ) = y} (MultiSpeciesLatticeGas.alphaCrit (Δ + 1) (q - 1) 1) ∧ MultiSpeciesLatticeGas.alphaCrit (Δ + 1) (q - 1) 1 < MultiSpeciesLatticeGas.alphaCrit Δ q 1",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional": "∀ {n q : ℕ},\n  1 ≤ q →\n    ∀ {w0 w1 : ℝ},\n      0 ≤ w0 →\n        w0 ≤ 1 →\n          0 ≤ w1 →\n            w1 ≤ 1 →\n              0 < 1 - w0 + (↑q - 1) * (1 - w1) →\n                4 ≤ n →\n                  Even n →\n                    have F := 1 - w0 + (↑q - 1) * (1 - w1);\n                    have Dn := MultiSpeciesLatticeGas.ringModeDenomPlus q F (Real.pi / ↑n);\n                    (2 ≤ q → |w0 - w1| ≤ F) ∧ F < √F * (√↑q + √F) ∧ ∃ (lam0 : ℝ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q ↑w0 ↑w1), lam0 < 0 ∧ MultiSpeciesLatticeGas.alphaCrit 2 q F < |lam0| ∧ |lam0| < 1 / Dn ^ 2 ∧ 1 / Dn ^ 2 ≤ MultiSpeciesLatticeGas.alphaCrit 2 q F + 2 * Real.pi ^ 2 * MultiSpeciesLatticeGas.alphaCrit 2 q F / ↑n ^ 2 ∧ MultiSpeciesLatticeGas.grandPartition (SimpleGraph.cycleGraph n) Finset.univ (fun (x : Fin n) (x_1 : Fin q) => ↑lam0) (fun (x x_1 : Fin n) => MultiSpeciesLatticeGas.begCoupling q ↑w0 ↑w1) hW = 0",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {Δ_A Δ_B q : ℕ} {gain r_A r_B : ℝ},\n  Δ_A = 4 ∧ Δ_B = 2 ∧ q = 3 ∧ gain = 13474 / 10000 ∧ r_A = 1873 / 3641 ∧ r_B = 125 / 462 ∨ Δ_A = 4 ∧ Δ_B = 2 ∧ q = 2 ∧ gain = 14065 / 10000 ∧ r_A = 2497 / 4073 ∧ r_B = 826 / 2601 ∨ Δ_A = 6 ∧ Δ_B = 3 ∧ q = 3 ∧ gain = 13422 / 10000 ∧ r_A = 1030 / 3481 ∧ r_B = 709 / 3983 ∨ Δ_A = 3 ∧ Δ_B = 2 ∧ q = 3 ∧ gain = 11939 / 10000 ∧ r_A = 61 / 113 ∧ r_B = 995 / 2788 →\n    ∀ (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (sideA : V → Bool),\n      (∀ (u v : V), G.Adj u v → sideA u ≠ sideA v) →\n        (∀ (a : V), sideA a = true → G.degree a ≤ Δ_A) →\n          (∀ (b : V), sideA b = false → G.degree b ≤ Δ_B) →\n            ∀ (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W),\n              MultiSpeciesLatticeGas.IsDissipativeCoupling G W →\n                (∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ 1) →\n                  (∀ (a : V) (c : Fin q), sideA a = true → ‖lam a c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q 1 r_A r_B) →\n                    (∀ (b : V) (c : Fin q), sideA b = false → ‖lam b c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q 1 r_B r_A) →\n                      gain * MultiSpeciesLatticeGas.alphaCrit Δ_A q 1 < min (MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q 1 r_A r_B) (MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q 1 r_B r_A) ∧\n                        have η := min ((1 - ↑q * r_A * r_B) / (1 + ↑q * r_A)) ((1 - ↑q * r_A * r_B) / (1 + ↑q * r_B));\n                        0 < η ∧ η ^ Fintype.card V ≤ ‖MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW‖ ∧ MultiSpeciesLatticeGas.grandPartition G Finset.univ lam W hW ≠ 0"
+    },
+    "statement_sha256": {
+      "MultiSpeciesLatticeGas.grandPartition_erase_add_damped": "51d5df5b6a90f31a6a3c536c1f1e974b37d368d92dd96a8f519615f32de7f332",
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum": "bacf79611f78e2ed3bc7cb201aeb6c91aa8ef54e414916e31fdaa81acdd2a3bb",
+      "MultiSpeciesLatticeGas.grandPartition_update_site_ratio": "6cc9ff8acc5a5fa73de31549d44cd87dc2bcf99429c32cdcd866686b98adf3f1",
+      "MultiSpeciesLatticeGas.single_neighbor_damping_bound": "92c7005f787c296c281e2e43db80e43bf76473754e6f799fb7e853bfd6de2c28",
+      "MultiSpeciesLatticeGas.rStar_pos_and_quad": "455fc56f9ab2da2a1b88283f8f3cb904ca995870da6ecd276caffc159d930835",
+      "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow": "6eff2a4526afe75efaed28f49d382c8e845f5d40e314dc46875e8843a3b2cba9",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_open": "f86525601bf5e348934f4ad63d1a5e23780176686564a4c721dc3359ff6560a3",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_closed": "970777308e53c23e4019a85371d3c0bf780431127146829645de5dd667e94893",
+      "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample": "5aee4515b3f14f773f6e42bc85bb3137f3cdaf92795d3a1cc6a68fb93cf47f67",
+      "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi": "29033325d4643be2d8f55295f64ad9fd9c6395a212f9fe664e738e8ceb8791c0",
+      "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt": "1e7451af19a40029190c250b67ca545bdb4e632165e272f36c6d022d75043db4",
+      "MultiSpeciesLatticeGas.bfps_strict_lt": "3c3e1aa68b4866fe384b1b8a9afa52aae775256182fc33c378f71a2f06052556",
+      "MultiSpeciesLatticeGas.temmel_scub_strict_lt": "f60852aeb6b286563afe8cae7ffb4a4f88afd1d9edf1439b032565251519d486",
+      "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal": "e2e15c4876faae8ed133497c14774b90bac119f5dc3cab77e742227bede08990",
+      "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson": "ba5b19096c5e6bff33152ac2d30ab6dcbe7934ce2f257d52f952187fc05c5e1e",
+      "MultiSpeciesLatticeGas.K2_boundary_zero": "205d850decfef48cba088e424d255abe741f6fabe943ac8e1c58c843328b8492",
+      "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit": "0093e8bfd8ddd498d87ff77d2bb1a086e5b2d5acb6d32939f00514580b37ea13",
+      "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace": "c9b309bf48af0325740040c3e51970bbc9ac4279d504c8b808b415acc63d8583",
+      "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero": "e0a1831fb62cbc6f5ac8ea7d2778049b272bf9fb3f0fc87b7bbd05192b74cd3f",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich": "a96bd9ba1974c722c34d771be634c180b7d8892e65fef7d7cf489806367ae462",
+      "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free": "e242a136457d8d7f9f1aff0f9e37f1079da8baf3fc90f749a196f7519969f4d2",
+      "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement": "29188d8d40a4c23cbb061f13aa6a7837231a767f4ba4725dc6e6c76226bca443",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates": "588c802e6ceab8ce831894fc7a46f11fd9c5c30031a3714be9a2d2167f37c1ce",
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp": "ea9dadd5af54bd2728d6b2d9a599133b6a6ec28a2a18813affedf843420195e0",
+      "MultiSpeciesLatticeGas.shifted_species_strict_lt": "b7fecd51c341d32601b2971d5c9bc0387baf6d59e39e9d026e8c4b40a966497e",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional": "c72e259b77abf61bbf80e7733f00bba46c043139af3147f12437becb7e7a3e96",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free": "f7129c44a9d0cdfe657e82bc4b70081e529c0d9270bfe8d1c4ef1b3ed954a448"
+    },
+    "binders": {
+      "MultiSpeciesLatticeGas.grandPartition_erase_add_damped": 12,
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum": 14,
+      "MultiSpeciesLatticeGas.grandPartition_update_site_ratio": 15,
+      "MultiSpeciesLatticeGas.single_neighbor_damping_bound": 9,
+      "MultiSpeciesLatticeGas.rStar_pos_and_quad": 6,
+      "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow": 25,
+      "MultiSpeciesLatticeGas.polydisk_zero_free_open": 16,
+      "MultiSpeciesLatticeGas.polydisk_zero_free_closed": 18,
+      "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample": 0,
+      "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi": 6,
+      "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt": 4,
+      "MultiSpeciesLatticeGas.bfps_strict_lt": 5,
+      "MultiSpeciesLatticeGas.temmel_scub_strict_lt": 4,
+      "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal": 16,
+      "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson": 1,
+      "MultiSpeciesLatticeGas.K2_boundary_zero": 7,
+      "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit": 11,
+      "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace": 10,
+      "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero": 9,
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich": 13,
+      "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free": 36,
+      "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement": 8,
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates": 0,
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp": 5,
+      "MultiSpeciesLatticeGas.shifted_species_strict_lt": 4,
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional": 12,
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free": 23
+    },
+    "nonvacuity": {
+      "MultiSpeciesLatticeGas.grandPartition_erase_add_damped": "∃ (V : Type) (inst : Fintype V) (inst : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (inst : DecidableRel G.Adj) (S : Finset V) (u : V) (_ : u ∈ S) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W), True",
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (S : Finset V) (v : V) (_ : v ∈ S) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW ≠ 0) (_ : MultiSpeciesLatticeGas.grandPartition G S lam W hW ≠ 0), True",
+      "MultiSpeciesLatticeGas.grandPartition_update_site_ratio": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (S : Finset V) (v : V) (_ : v ∈ S) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (m : Fin q → ℂ) (_ : MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW ≠ 0) (_ : MultiSpeciesLatticeGas.grandPartition G S lam W hW ≠ 0), True",
+      "MultiSpeciesLatticeGas.single_neighbor_damping_bound": "∃ (q : ℕ) (r : ℝ) (F : ℝ) (_ : 0 < r) (_ : 0 ≤ F) (w : Fin q → ℂ) (z : Fin q → ℂ) (_ : ∀ (c : Fin q), ‖z c‖ ≤ r / (1 + ↑q * r)) (_ : ∑ c : Fin q, ‖1 - w c‖ ≤ F), True",
+      "MultiSpeciesLatticeGas.rStar_pos_and_quad": "∃ (Δ : ℕ) (q : ℕ) (F : ℝ) (_ : 3 ≤ Δ) (_ : 1 ≤ q) (_ : 0 < F), True",
+      "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (Q : V → Finset (Fin q)) (α : V → ℝ) (r : V → ℝ) (F : V → V → ℝ) (η : ℝ) (_ : 0 < η) (_ : η ≤ 1) (_ : ∀ (v : V), 0 ≤ α v) (_ : ∀ (v : V), 0 < r v) (_ : ∀ (u v : V), G.Adj u v → 0 ≤ F u v) (_ : ∀ (u v : V), G.Adj u v → ∀ c ∈ Q u, ∑ c' ∈ Q v, ‖1 - W u v c c'‖ ≤ F u v) (_ : ∀ (v : V), ∀ c ∈ Q v, ‖lam v c‖ ≤ α v) (_ : ∀ (v : V), ∀ c ∉ Q v, lam v c = 0) (_ : ∀ (u : V), ∀ U ⊆ G.neighborFinset u, U.card < G.degree u ∨ U = ∅ → α u * ∏ v ∈ U, (1 + F u v * r v) ≤ r u / (1 + ↑(Q u).card * r u)) (_ : ∀ (u : V), ↑(Q u).card * α u * ∏ v ∈ G.neighborFinset u, (1 + F u v * r v) ≤ 1 - η), True",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_open": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (Δ : ℕ) (q : ℕ) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (_ : Δ = 1 ∨ Δ = 2) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (_ : ∀ (v : V), G.degree v ≤ Δ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F), True",
+      "MultiSpeciesLatticeGas.polydisk_zero_free_closed": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (Δ : ℕ) (q : ℕ) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (_ : 3 ≤ Δ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (_ : ∀ (v : V), G.degree v ≤ Δ) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F) (_ : ∀ (v : V) (c : Fin q), ‖lam v c‖ ≤ MultiSpeciesLatticeGas.alphaCrit Δ q F), True",
+      "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample": "True",
+      "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi": "∃ (Δ : ℕ) (q : ℕ) (F : ℝ) (_ : 2 ≤ Δ) (_ : 1 ≤ q) (_ : 0 < F), True",
+      "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt": "∃ (Δ : ℕ) (F : ℝ) (_ : 1 ≤ Δ) (_ : 0 < F), True",
+      "MultiSpeciesLatticeGas.bfps_strict_lt": "∃ (Δ : ℕ) (q : ℕ) (_ : 1 ≤ Δ) (_ : 1 ≤ q) (_ : 2 ≤ Δ ∨ 2 ≤ q), True",
+      "MultiSpeciesLatticeGas.temmel_scub_strict_lt": "∃ (Δ : ℕ) (q : ℕ) (_ : 1 ≤ Δ) (_ : 2 ≤ q), True",
+      "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal": "∃ (V : Type) (inst : Fintype V) (inst : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (inst : DecidableRel G.Adj) (_ : G.IsAcyclic) (S : Finset V) (lamSite : V → ℂ) (W₁ : V → V → Fin q → Fin q → ℂ) (W₂ : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₁) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₂) (F : V → V → ℂ) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, W₁ u v c c' = ↑q - F u v) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, W₂ u v c c' = ↑q - F u v), True",
+      "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson": "∃ (z : ℂ), True",
+      "MultiSpeciesLatticeGas.K2_boundary_zero": "∃ (q : ℕ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (W : Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin 2) => W) (_ : ∀ (c : Fin q), ∑ c' : Fin q, W c c' = ↑q - ↑F), True",
+      "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit": "∃ (Δ : ℕ) (q : ℕ) (_ : 2 ≤ Δ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (W : Fin q → Fin q → ℝ) (_ : ∀ (c c' : Fin q), W c c' = W c' c) (_ : ∀ (c : Fin q), ∑ c' : Fin q, W c c' = ↑q - F) (α : ℝ) (_ : MultiSpeciesLatticeGas.alphaCrit Δ q F < α), True",
+      "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace": "∃ (n : ℕ) (q : ℕ) (_ : 3 ≤ n) (z : ℂ) (w0 : ℂ) (w1 : ℂ) (μp : ℂ) (μm : ℂ) (_ : μp + μm = 1 + (↑q - (1 - w0 + (↑q - 1) * (1 - w1))) * z) (_ : μp * μm = -(1 - w0 + (↑q - 1) * (1 - w1)) * z), True",
+      "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero": "∃ (n : ℕ) (q : ℕ) (k : ℕ) (_ : 3 ≤ n) (_ : 1 ≤ q) (w : ℝ) (_ : 0 ≤ w) (_ : w < 1) (_ : 2 * k + 1 < n), True",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich": "∃ (n : ℕ) (q : ℕ) (_ : 1 ≤ q) (w0 : ℝ) (w1 : ℝ) (_ : 0 ≤ w0) (_ : w0 ≤ 1) (_ : 0 ≤ w1) (_ : w1 ≤ 1) (_ : 0 < 1 - w0 + (↑q - 1) * (1 - w1)) (_ : 4 ≤ n) (_ : Even n) (_ : (↑q - 1) * (|w0 - w1| / (√(1 - w0 + (↑q - 1) * (1 - w1)) * MultiSpeciesLatticeGas.ringModeDenomPlus q (1 - w0 + (↑q - 1) * (1 - w1)) (Real.pi / ↑n))) ^ n < 2), True",
+      "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (sideA : V → Bool) (_ : ∀ (u v : V), G.Adj u v → sideA u ≠ sideA v) (Δ_A : ℕ) (Δ_B : ℕ) (_ : 1 ≤ Δ_A) (_ : 1 ≤ Δ_B) (_ : ∀ (a : V), sideA a = true → G.degree a ≤ Δ_A) (_ : ∀ (b : V), sideA b = false → G.degree b ≤ Δ_B) (Q_A : Finset (Fin q)) (Q_B : Finset (Fin q)) (F_AB : ℝ) (F_BA : ℝ) (r_A : ℝ) (r_B : ℝ) (_ : 0 < F_AB) (_ : 0 < F_BA) (_ : 0 < r_A) (_ : 0 < r_B) (_ : ↑Q_A.card * F_AB * r_A * r_B < 1) (_ : ↑Q_B.card * F_BA * r_A * r_B < 1) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (a b : V), G.Adj a b → sideA a = true → ∀ c ∈ Q_A, ∑ c' ∈ Q_B, ‖1 - W a b c c'‖ ≤ F_AB) (_ : ∀ (b a : V), G.Adj b a → sideA b = false → ∀ c ∈ Q_B, ∑ c' ∈ Q_A, ‖1 - W b a c c'‖ ≤ F_BA) (_ : ∀ (a : V) (c : Fin q), sideA a = true → c ∈ Q_A → ‖lam a c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_A Q_A.card F_AB r_A r_B) (_ : ∀ (a : V) (c : Fin q), sideA a = true → c ∉ Q_A → lam a c = 0) (_ : ∀ (b : V) (c : Fin q), sideA b = false → c ∈ Q_B → ‖lam b c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_B Q_B.card F_BA r_B r_A) (_ : ∀ (b : V) (c : Fin q), sideA b = false → c ∉ Q_B → lam b c = 0), True",
+      "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement": "∃ (Δ_A : ℕ) (Δ_B : ℕ) (q : ℕ) (_ : 1 ≤ Δ_B) (_ : Δ_B < Δ_A) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F), True",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates": "True",
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp": "∃ (q : ℕ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (_ : F ≤ 2 * ↑q), True",
+      "MultiSpeciesLatticeGas.shifted_species_strict_lt": "∃ (Δ : ℕ) (q : ℕ) (_ : 1 ≤ Δ) (_ : 2 ≤ q), True",
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional": "∃ (n : ℕ) (q : ℕ) (_ : 1 ≤ q) (w0 : ℝ) (w1 : ℝ) (_ : 0 ≤ w0) (_ : w0 ≤ 1) (_ : 0 ≤ w1) (_ : w1 ≤ 1) (_ : 0 < 1 - w0 + (↑q - 1) * (1 - w1)) (_ : 4 ≤ n) (_ : Even n), True",
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free": "∃ (V : Type) (inst : Fintype V) (inst_1 : DecidableEq V) (Δ_A : ℕ) (Δ_B : ℕ) (q : ℕ) (gain : ℝ) (r_A : ℝ) (r_B : ℝ) (_ : Δ_A = 4 ∧ Δ_B = 2 ∧ q = 3 ∧ gain = 13474 / 10000 ∧ r_A = 1873 / 3641 ∧ r_B = 125 / 462 ∨ Δ_A = 4 ∧ Δ_B = 2 ∧ q = 2 ∧ gain = 14065 / 10000 ∧ r_A = 2497 / 4073 ∧ r_B = 826 / 2601 ∨ Δ_A = 6 ∧ Δ_B = 3 ∧ q = 3 ∧ gain = 13422 / 10000 ∧ r_A = 1030 / 3481 ∧ r_B = 709 / 3983 ∨ Δ_A = 3 ∧ Δ_B = 2 ∧ q = 3 ∧ gain = 11939 / 10000 ∧ r_A = 61 / 113 ∧ r_B = 995 / 2788) (G : SimpleGraph V) (inst_2 : DecidableRel G.Adj) (sideA : V → Bool) (_ : ∀ (u v : V), G.Adj u v → sideA u ≠ sideA v) (_ : ∀ (a : V), sideA a = true → G.degree a ≤ Δ_A) (_ : ∀ (b : V), sideA b = false → G.degree b ≤ Δ_B) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ 1) (_ : ∀ (a : V) (c : Fin q), sideA a = true → ‖lam a c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q 1 r_A r_B) (_ : ∀ (b : V) (c : Fin q), sideA b = false → ‖lam b c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q 1 r_B r_A), True"
+    },
+    "witnesses": {
+      "MultiSpeciesLatticeGas.K2_boundary_zero": [
+        "MultiSpeciesLatticeGas.Sanity.K2_boundary_zero_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson": [
+        "MultiSpeciesLatticeGas.Sanity.K3_potts_sub_widomRowlinson_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi": [
+        "MultiSpeciesLatticeGas.Sanity.alphaCrit_isGreatest_treeGaugePhi_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit": [
+        "MultiSpeciesLatticeGas.Sanity.bethe_tree_zero_above_alphaCrit_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.bfps_strict_lt": [
+        "MultiSpeciesLatticeGas.Sanity.bfps_strict_lt_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement": [
+        "MultiSpeciesLatticeGas.Sanity.bipartite_asymmetric_strict_enhancement_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free": [
+        "MultiSpeciesLatticeGas.Sanity.bipartite_bidisk_zero_free_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates": [],
+      "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free": [
+        "MultiSpeciesLatticeGas.Sanity.bipartite_lieb_dice_heavyhex_zero_free_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample": [],
+      "MultiSpeciesLatticeGas.grandPartition_erase_add_damped": [
+        "MultiSpeciesLatticeGas.Sanity.grandPartition_erase_add_damped_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal": [
+        "MultiSpeciesLatticeGas.Sanity.grandPartition_forest_mayer_universal_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow": [
+        "MultiSpeciesLatticeGas.Sanity.grandPartition_norm_ge_pow_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.grandPartition_update_site_ratio": [
+        "MultiSpeciesLatticeGas.Sanity.grandPartition_update_site_ratio_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum": [
+        "MultiSpeciesLatticeGas.Sanity.pinnedOccupationRatio_one_add_sum_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.polydisk_zero_free_closed": [
+        "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_closed_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.polydisk_zero_free_open": [
+        "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_open_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.rStar_pos_and_quad": [
+        "MultiSpeciesLatticeGas.Sanity.rStar_pos_and_quad_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero": [
+        "MultiSpeciesLatticeGas.Sanity.ring_disorder_variety_exact_zero_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace": [
+        "MultiSpeciesLatticeGas.Sanity.ring_grandPartition_transfer_trace_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich": [
+        "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional": [
+        "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_unconditional_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt": [
+        "MultiSpeciesLatticeGas.Sanity.scott_sokal_soft_strict_lt_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.shifted_species_strict_lt": [
+        "MultiSpeciesLatticeGas.Sanity.shifted_species_strict_lt_nonvacuous",
+        "MultiSpeciesLatticeGas.Sanity.temmel_scub_strict_lt_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.single_neighbor_damping_bound": [
+        "MultiSpeciesLatticeGas.Sanity.single_neighbor_damping_bound_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.temmel_scub_strict_lt": [
+        "MultiSpeciesLatticeGas.Sanity.shifted_species_strict_lt_nonvacuous",
+        "MultiSpeciesLatticeGas.Sanity.temmel_scub_strict_lt_nonvacuous"
+      ],
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp": [
+        "MultiSpeciesLatticeGas.Sanity.uniformDissipativeMatrix_polydisk_sharp_nonvacuous"
+      ]
+    },
+    "surface": [
+      "MultiSpeciesLatticeGas.dampedFugacity",
+      "MultiSpeciesLatticeGas.grandPartition",
+      "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+      "MultiSpeciesLatticeGas.siteBondWeight",
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio",
+      "MultiSpeciesLatticeGas.rescaledSiteFugacity",
+      "MultiSpeciesLatticeGas.rStar",
+      "MultiSpeciesLatticeGas.IsDissipativeCoupling",
+      "MultiSpeciesLatticeGas.alphaCrit",
+      "MultiSpeciesLatticeGas.treeGaugePhi",
+      "MultiSpeciesLatticeGas.scottSokalPhi",
+      "MultiSpeciesLatticeGas.bfpsPhi",
+      "MultiSpeciesLatticeGas.temmelPhi",
+      "MultiSpeciesLatticeGas.widomRowlinsonCoupling3",
+      "MultiSpeciesLatticeGas.pottsCoupling3",
+      "MultiSpeciesLatticeGas.instDecidableRelBetheTree",
+      "MultiSpeciesLatticeGas.betheTree",
+      "MultiSpeciesLatticeGas.betheParent",
+      "MultiSpeciesLatticeGas.BetheVertex",
+      "MultiSpeciesLatticeGas.ringTransferMatrix",
+      "MultiSpeciesLatticeGas.begCoupling",
+      "MultiSpeciesLatticeGas.ringModeDenomPlus",
+      "MultiSpeciesLatticeGas.bipartiteAlpha",
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix"
+    ],
+    "domain_model_surface": [
+      "MultiSpeciesLatticeGas.dampedFugacity",
+      "MultiSpeciesLatticeGas.grandPartition",
+      "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+      "MultiSpeciesLatticeGas.siteBondWeight",
+      "MultiSpeciesLatticeGas.pinnedOccupationRatio",
+      "MultiSpeciesLatticeGas.rescaledSiteFugacity",
+      "MultiSpeciesLatticeGas.rStar",
+      "MultiSpeciesLatticeGas.IsDissipativeCoupling",
+      "MultiSpeciesLatticeGas.alphaCrit",
+      "MultiSpeciesLatticeGas.treeGaugePhi",
+      "MultiSpeciesLatticeGas.scottSokalPhi",
+      "MultiSpeciesLatticeGas.bfpsPhi",
+      "MultiSpeciesLatticeGas.temmelPhi",
+      "MultiSpeciesLatticeGas.widomRowlinsonCoupling3",
+      "MultiSpeciesLatticeGas.pottsCoupling3",
+      "MultiSpeciesLatticeGas.betheTree",
+      "MultiSpeciesLatticeGas.betheParent",
+      "MultiSpeciesLatticeGas.BetheVertex",
+      "MultiSpeciesLatticeGas.ringTransferMatrix",
+      "MultiSpeciesLatticeGas.begCoupling",
+      "MultiSpeciesLatticeGas.ringModeDenomPlus",
+      "MultiSpeciesLatticeGas.bipartiteAlpha",
+      "MultiSpeciesLatticeGas.uniformDissipativeMatrix"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.alphaCrit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MultiSpeciesLatticeGas.alphaCrit",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.bfpsPhi",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.bipartiteAlpha",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MultiSpeciesLatticeGas.bipartiteAlpha",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.pinnedOccupationRatio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.rStar",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MultiSpeciesLatticeGas.rStar",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MultiSpeciesLatticeGas.ringModeDenomPlus",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.scottSokalPhi",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.temmelPhi",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.temmel_scub_strict_lt",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.treeGaugePhi",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MultiSpeciesLatticeGas.treeGaugePhi",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MultiSpeciesLatticeGas.widomRowlinsonCoupling3",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.alphaCrit"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.bethe_tree_zero_above_alphaCrit_nonvacuous",
+        "statement": "∃ (Δ : ℕ) (q : ℕ) (_ : 2 ≤ Δ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (W : Fin q → Fin q → ℝ) (_ : ∀ (c c' : Fin q), W c c' = W c' c) (_ : ∀ (c : Fin q), ∑ c' : Fin q, W c c' = ↑q - F) (α : ℝ) (_ : MultiSpeciesLatticeGas.alphaCrit Δ q F < α), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.pottsCoupling3"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_pottsCoupling3_neg",
+        "statement": "MultiSpeciesLatticeGas.pottsCoupling3 0 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+          "MultiSpeciesLatticeGas.IsDissipativeCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.grandPartition_norm_ge_pow_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (x_2 : DecidableRel G.Adj) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (Q : V → Finset (Fin q)) (α : V → ℝ) (r : V → ℝ) (F : V → V → ℝ) (η : ℝ) (_ : 0 < η) (_ : η ≤ 1) (_ : ∀ (v : V), 0 ≤ α v) (_ : ∀ (v : V), 0 < r v) (_ : ∀ (u v : V), G.Adj u v → 0 ≤ F u v) (_ : ∀ (u v : V), G.Adj u v → ∀ c ∈ Q u, ∑ c' ∈ Q v, ‖1 - W u v c c'‖ ≤ F u v) (_ : ∀ (v : V), ∀ c ∈ Q v, ‖lam v c‖ ≤ α v) (_ : ∀ (v : V), ∀ c ∉ Q v, lam v c = 0) (_ : ∀ (u : V), ∀ U ⊆ G.neighborFinset u, U.card < G.degree u ∨ U = ∅ → α u * ∏ v ∈ U, (1 + F u v * r v) ≤ r u / (1 + ↑(Q u).card * r u)) (_ : ∀ (u : V), ↑(Q u).card * α u * ∏ v ∈ G.neighborFinset u, (1 + F u v * r v) ≤ 1 - η), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsDissipativeCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_IsDissipativeCoupling_neg",
+        "statement": "¬MultiSpeciesLatticeGas.IsDissipativeCoupling ⊤ fun (x x_1 : Fin 2) (x_2 x_3 : Fin 1) => 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.ring_disorder_variety_exact_zero_nonvacuous",
+        "statement": "∃ (n : ℕ) (q : ℕ) (k : ℕ) (_ : 3 ≤ n) (_ : 1 ≤ q) (w : ℝ) (_ : 0 ≤ w) (_ : w < 1) (_ : 2 * k + 1 < n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.ringModeDenomPlus"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_ringModeDenomPlus_pos",
+        "statement": "MultiSpeciesLatticeGas.ringModeDenomPlus 1 1 0 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.K2_boundary_zero_nonvacuous",
+        "statement": "∃ (q : ℕ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (W : Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin 2) => W) (_ : ∀ (c : Fin q), ∑ c' : Fin q, W c c' = ↑q - ↑F), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.BetheVertex",
+          "MultiSpeciesLatticeGas.betheTree",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2",
+          "MultiSpeciesLatticeGas.instDecidableRelBetheTree"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_instDecidableRelBetheTree_pos",
+        "statement": "decide ((MultiSpeciesLatticeGas.betheTree 2 1).Adj ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩ ⟨⟨1, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2⟩, fun (x : Fin ↑⟨1, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2⟩) => 0⟩) = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+          "MultiSpeciesLatticeGas.IsDissipativeCoupling",
+          "MultiSpeciesLatticeGas.bipartiteAlpha"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.bipartite_bidisk_zero_free_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (x_2 : DecidableRel G.Adj) (sideA : V → Bool) (_ : ∀ (u v : V), G.Adj u v → sideA u ≠ sideA v) (Δ_A : ℕ) (Δ_B : ℕ) (_ : 1 ≤ Δ_A) (_ : 1 ≤ Δ_B) (_ : ∀ (a : V), sideA a = true → G.degree a ≤ Δ_A) (_ : ∀ (b : V), sideA b = false → G.degree b ≤ Δ_B) (Q_A : Finset (Fin q)) (Q_B : Finset (Fin q)) (F_AB : ℝ) (F_BA : ℝ) (r_A : ℝ) (r_B : ℝ) (_ : 0 < F_AB) (_ : 0 < F_BA) (_ : 0 < r_A) (_ : 0 < r_B) (_ : ↑Q_A.card * F_AB * r_A * r_B < 1) (_ : ↑Q_B.card * F_BA * r_A * r_B < 1) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (a b : V), G.Adj a b → sideA a = true → ∀ c ∈ Q_A, ∑ c' ∈ Q_B, ‖1 - W a b c c'‖ ≤ F_AB) (_ : ∀ (b a : V), G.Adj b a → sideA b = false → ∀ c ∈ Q_B, ∑ c' ∈ Q_A, ‖1 - W b a c c'‖ ≤ F_BA) (_ : ∀ (a : V) (c : Fin q), sideA a = true → c ∈ Q_A → ‖lam a c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_A Q_A.card F_AB r_A r_B) (_ : ∀ (a : V) (c : Fin q), sideA a = true → c ∉ Q_A → lam a c = 0) (_ : ∀ (b : V) (c : Fin q), sideA b = false → c ∈ Q_B → ‖lam b c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_B Q_B.card F_BA r_B r_A) (_ : ∀ (b : V) (c : Fin q), sideA b = false → c ∉ Q_B → lam b c = 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.uniformDissipativeMatrix"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_uniformDissipativeMatrix_neg",
+        "statement": "MultiSpeciesLatticeGas.uniformDissipativeMatrix 2 1 0 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.betheParent",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos",
+        "statement": "MultiSpeciesLatticeGas.betheParent 2 1 ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩ ⟨⟨1, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2⟩, fun (x : Fin ↑⟨1, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2⟩) => 0⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.widomRowlinsonCoupling3"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_widomRowlinsonCoupling3_pos",
+        "statement": "MultiSpeciesLatticeGas.widomRowlinsonCoupling3 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.begCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_begCoupling_pos",
+        "statement": "MultiSpeciesLatticeGas.begCoupling 2 3 5 0 0 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.scott_sokal_soft_strict_lt_nonvacuous",
+        "statement": "∃ (Δ : ℕ) (F : ℝ) (_ : 1 ≤ Δ) (_ : 0 < F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.alphaCrit"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_alphaCrit_pos",
+        "statement": "MultiSpeciesLatticeGas.alphaCrit 2 1 1 = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.bipartite_asymmetric_strict_enhancement_nonvacuous",
+        "statement": "∃ (Δ_A : ℕ) (Δ_B : ℕ) (q : ℕ) (_ : 1 ≤ Δ_B) (_ : Δ_B < Δ_A) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_unconditional_nonvacuous",
+        "statement": "∃ (n : ℕ) (q : ℕ) (_ : 1 ≤ q) (w0 : ℝ) (w1 : ℝ) (_ : 0 ≤ w0) (_ : w0 ≤ 1) (_ : 0 ≤ w1) (_ : w1 ≤ 1) (_ : 0 < 1 - w0 + (↑q - 1) * (1 - w1)) (_ : 4 ≤ n) (_ : Even n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.rescaledSiteFugacity"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_rescaledSiteFugacity_pos",
+        "statement": "MultiSpeciesLatticeGas.rescaledSiteFugacity (fun (x : Fin 2) (x_1 : Fin 1) => 4) 0 (fun (x : Fin 1) => 5) 0 0 = 20"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.rStar"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_rStar_pos",
+        "statement": "MultiSpeciesLatticeGas.rStar 1 1 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.betheParent",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_neg",
+        "statement": "¬MultiSpeciesLatticeGas.betheParent 2 1 ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩ ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.pinnedOccupationRatio"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_pinnedOccupationRatio_pos",
+        "statement": "MultiSpeciesLatticeGas.pinnedOccupationRatio ⊥ {0} (fun (x x_1 : Fin 1) => 0) (fun (x x_1 x_2 x_3 : Fin 1) => 1) ⋯ 0 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.bipartiteAlpha"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_bipartiteAlpha_pos",
+        "statement": "MultiSpeciesLatticeGas.bipartiteAlpha 2 1 1 1 1 = 1 / 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.shifted_species_strict_lt_nonvacuous",
+        "statement": "∃ (Δ : ℕ) (q : ℕ) (_ : 1 ≤ Δ) (_ : 2 ≤ q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.grandPartition"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_grandPartition_pos",
+        "statement": "MultiSpeciesLatticeGas.grandPartition ⊥ Finset.univ (fun (x x_1 : Fin 1) => 0) (fun (x x_1 x_2 x_3 : Fin 1) => 1) ⋯ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.temmelPhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_temmelPhi_neg",
+        "statement": "MultiSpeciesLatticeGas.temmelPhi 2 3 1 ≠ 1 / 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.uniformDissipativeMatrix"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_uniformDissipativeMatrix_pos",
+        "statement": "MultiSpeciesLatticeGas.uniformDissipativeMatrix 2 1 0 1 = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.widomRowlinsonCoupling3"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_widomRowlinsonCoupling3_neg",
+        "statement": "MultiSpeciesLatticeGas.widomRowlinsonCoupling3 0 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+          "MultiSpeciesLatticeGas.IsDissipativeCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_open_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (Δ : ℕ) (q : ℕ) (G : SimpleGraph V) (x_2 : DecidableRel G.Adj) (_ : Δ = 1 ∨ Δ = 2) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (_ : ∀ (v : V), G.degree v ≤ Δ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.BetheVertex",
+          "MultiSpeciesLatticeGas.betheTree",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1",
+          "MultiSpeciesLatticeGas.instDecidableRelBetheTree"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_instDecidableRelBetheTree_neg",
+        "statement": "decide ((MultiSpeciesLatticeGas.betheTree 2 1).Adj ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩ ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩) ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.ringModeDenomPlus"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_ringModeDenomPlus_neg",
+        "statement": "MultiSpeciesLatticeGas.ringModeDenomPlus 1 1 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.rescaledSiteFugacity"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_rescaledSiteFugacity_neg",
+        "statement": "MultiSpeciesLatticeGas.rescaledSiteFugacity (fun (x : Fin 2) (x_1 : Fin 1) => 4) 0 (fun (x : Fin 1) => 5) 1 0 ≠ 20"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.scottSokalPhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_scottSokalPhi_pos",
+        "statement": "MultiSpeciesLatticeGas.scottSokalPhi 1 1 1 = 1 / 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.BetheVertex",
+          "MultiSpeciesLatticeGas.betheTree",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_betheTree_neg",
+        "statement": "¬(MultiSpeciesLatticeGas.betheTree 2 1).Adj ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩ ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.ringTransferMatrix"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_ringTransferMatrix_pos",
+        "statement": "MultiSpeciesLatticeGas.ringTransferMatrix 2 2 0 1 none none = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.treeGaugePhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_treeGaugePhi_neg",
+        "statement": "MultiSpeciesLatticeGas.treeGaugePhi 2 1 1 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.BetheVertex",
+          "MultiSpeciesLatticeGas.betheTree",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1",
+          "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_betheTree_pos",
+        "statement": "(MultiSpeciesLatticeGas.betheTree 2 1).Adj ⟨⟨0, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_1⟩, Fin.elim0⟩ ⟨⟨1, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2⟩, fun (x : Fin ↑⟨1, MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos._proof_2⟩) => 0⟩"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.temmel_scub_strict_lt_nonvacuous",
+        "statement": "∃ (Δ : ℕ) (q : ℕ) (_ : 1 ≤ Δ) (_ : 2 ≤ q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.siteBondWeight"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_siteBondWeight_pos",
+        "statement": "MultiSpeciesLatticeGas.siteBondWeight (fun (x x_1 : Fin 2) (x_2 x_3 : Fin 1) => 0) (fun (x : Fin 2) => some 0) 0 1 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.BetheVertex"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_BetheVertex_pos",
+        "statement": "Fintype.card (MultiSpeciesLatticeGas.BetheVertex 2 0) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.ring_grandPartition_transfer_trace_nonvacuous",
+        "statement": "∃ (n : ℕ) (q : ℕ) (_ : 3 ≤ n) (z : ℂ) (w0 : ℂ) (w1 : ℂ) (μp : ℂ) (μm : ℂ) (_ : μp + μm = 1 + (↑q - (1 - w0 + (↑q - 1) * (1 - w1))) * z) (_ : μp * μm = -(1 - w0 + (↑q - 1) * (1 - w1)) * z), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.dampedFugacity"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_dampedFugacity_neg",
+        "statement": "MultiSpeciesLatticeGas.dampedFugacity ⊥ 0 0 (fun (x : Fin 2) (x_1 : Fin 1) => 3) (fun (x x_1 : Fin 2) (x_2 x_3 : Fin 1) => 2) 1 0 ≠ 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.bfpsPhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_bfpsPhi_pos",
+        "statement": "MultiSpeciesLatticeGas.bfpsPhi 1 2 1 = 1 / 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.begCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_begCoupling_neg",
+        "statement": "MultiSpeciesLatticeGas.begCoupling 2 3 5 0 1 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.BetheVertex"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_BetheVertex_neg",
+        "statement": "Fintype.card (MultiSpeciesLatticeGas.BetheVertex 2 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.pinnedOccupationRatio"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_pinnedOccupationRatio_neg",
+        "statement": "MultiSpeciesLatticeGas.pinnedOccupationRatio ⊥ {0} (fun (x x_1 : Fin 1) => 2) (fun (x x_1 x_2 x_3 : Fin 1) => 1) ⋯ 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsDissipativeCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_IsDissipativeCoupling_pos",
+        "statement": "MultiSpeciesLatticeGas.IsDissipativeCoupling ⊤ fun (x x_1 : Fin 2) (x_2 x_3 : Fin 1) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.bipartiteAlpha"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_bipartiteAlpha_neg",
+        "statement": "MultiSpeciesLatticeGas.bipartiteAlpha 2 1 1 1 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.bfpsPhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_bfpsPhi_neg",
+        "statement": "MultiSpeciesLatticeGas.bfpsPhi 1 2 1 ≠ 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.K3_potts_sub_widomRowlinson_nonvacuous",
+        "statement": "∃ (x : ℂ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.grandPartition_erase_add_damped_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (x : DecidableRel G.Adj) (S : Finset V) (u : V) (_ : u ∈ S) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+          "MultiSpeciesLatticeGas.grandPartition"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.pinnedOccupationRatio_one_add_sum_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (x_2 : DecidableRel G.Adj) (S : Finset V) (v : V) (_ : v ∈ S) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW ≠ 0) (_ : MultiSpeciesLatticeGas.grandPartition G S lam W hW ≠ 0), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.bfps_strict_lt_nonvacuous",
+        "statement": "∃ (Δ : ℕ) (q : ℕ) (_ : 1 ≤ Δ) (_ : 1 ≤ q) (_ : 2 ≤ Δ ∨ 2 ≤ q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.alphaCrit_isGreatest_treeGaugePhi_nonvacuous",
+        "statement": "∃ (Δ : ℕ) (q : ℕ) (F : ℝ) (_ : 2 ≤ Δ) (_ : 1 ≤ q) (_ : 0 < F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.grandPartition_forest_mayer_universal_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (x : DecidableRel G.Adj) (_ : G.IsAcyclic) (S : Finset V) (lamSite : V → ℂ) (W₁ : V → V → Fin q → Fin q → ℂ) (W₂ : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₁) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W₂) (F : V → V → ℂ) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, W₁ u v c c' = ↑q - F u v) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, W₂ u v c c' = ↑q - F u v), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.siteBondWeight"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_siteBondWeight_neg",
+        "statement": "MultiSpeciesLatticeGas.siteBondWeight (fun (x x_1 : Fin 2) (x_2 x_3 : Fin 1) => 0) (fun (x : Fin 2) => none) 0 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.pottsCoupling3"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_pottsCoupling3_pos",
+        "statement": "MultiSpeciesLatticeGas.pottsCoupling3 0 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.scottSokalPhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_scottSokalPhi_neg",
+        "statement": "MultiSpeciesLatticeGas.scottSokalPhi 1 1 1 ≠ 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.ringTransferMatrix"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_ringTransferMatrix_neg",
+        "statement": "MultiSpeciesLatticeGas.ringTransferMatrix 2 2 0 1 (some 0) (some 0) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.dampedFugacity"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_dampedFugacity_pos",
+        "statement": "MultiSpeciesLatticeGas.dampedFugacity ⊤ 0 0 (fun (x : Fin 2) (x_1 : Fin 1) => 3) (fun (x x_1 : Fin 2) (x_2 x_3 : Fin 1) => 2) 1 0 = 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.rStar_pos_and_quad_nonvacuous",
+        "statement": "∃ (Δ : ℕ) (q : ℕ) (F : ℝ) (_ : 3 ≤ Δ) (_ : 1 ≤ q) (_ : 0 < F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+          "MultiSpeciesLatticeGas.IsDissipativeCoupling",
+          "MultiSpeciesLatticeGas.bipartiteAlpha"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.bipartite_lieb_dice_heavyhex_zero_free_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (Δ_A : ℕ) (Δ_B : ℕ) (q : ℕ) (gain : ℝ) (r_A : ℝ) (r_B : ℝ) (_ : Δ_A = 4 ∧ Δ_B = 2 ∧ q = 3 ∧ gain = 13474 / 10000 ∧ r_A = 1873 / 3641 ∧ r_B = 125 / 462 ∨ Δ_A = 4 ∧ Δ_B = 2 ∧ q = 2 ∧ gain = 14065 / 10000 ∧ r_A = 2497 / 4073 ∧ r_B = 826 / 2601 ∨ Δ_A = 6 ∧ Δ_B = 3 ∧ q = 3 ∧ gain = 13422 / 10000 ∧ r_A = 1030 / 3481 ∧ r_B = 709 / 3983 ∨ Δ_A = 3 ∧ Δ_B = 2 ∧ q = 3 ∧ gain = 11939 / 10000 ∧ r_A = 61 / 113 ∧ r_B = 995 / 2788) (G : SimpleGraph V) (x_3 : DecidableRel G.Adj) (sideA : V → Bool) (_ : ∀ (u v : V), G.Adj u v → sideA u ≠ sideA v) (_ : ∀ (a : V), sideA a = true → G.degree a ≤ Δ_A) (_ : ∀ (b : V), sideA b = false → G.degree b ≤ Δ_B) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ 1) (_ : ∀ (a : V) (c : Fin q), sideA a = true → ‖lam a c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_A q 1 r_A r_B) (_ : ∀ (b : V) (c : Fin q), sideA b = false → ‖lam b c‖ ≤ MultiSpeciesLatticeGas.bipartiteAlpha Δ_B q 1 r_B r_A), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_IsSymmetricCoupling_neg",
+        "statement": "¬MultiSpeciesLatticeGas.IsSymmetricCoupling fun (u x : Fin 2) (x_1 x_2 : Fin 1) => if u = 0 then 1 else 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.single_neighbor_damping_bound_nonvacuous",
+        "statement": "∃ (q : ℕ) (r : ℝ) (F : ℝ) (_ : 0 < r) (_ : 0 ≤ F) (w : Fin q → ℂ) (z : Fin q → ℂ) (_ : ∀ (c : Fin q), ‖z c‖ ≤ r / (1 + ↑q * r)) (_ : ∑ c : Fin q, ‖1 - w c‖ ≤ F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_IsSymmetricCoupling_pos",
+        "statement": "MultiSpeciesLatticeGas.IsSymmetricCoupling fun (x x_1 : Fin 2) (x_2 x_3 : Fin 1) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.treeGaugePhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_treeGaugePhi_pos",
+        "statement": "MultiSpeciesLatticeGas.treeGaugePhi 2 1 1 1 = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "MultiSpeciesLatticeGas.Sanity.uniformDissipativeMatrix_polydisk_sharp_nonvacuous",
+        "statement": "∃ (q : ℕ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (_ : F ≤ 2 * ↑q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.alphaCrit"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_alphaCrit_neg",
+        "statement": "MultiSpeciesLatticeGas.alphaCrit 0 1 1 ≠ 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+          "MultiSpeciesLatticeGas.grandPartition"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.grandPartition_update_site_ratio_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (q : ℕ) (G : SimpleGraph V) (x_2 : DecidableRel G.Adj) (S : Finset V) (v : V) (_ : v ∈ S) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (hW : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (m : Fin q → ℂ) (_ : MultiSpeciesLatticeGas.grandPartition G (S.erase v) lam W hW ≠ 0) (_ : MultiSpeciesLatticeGas.grandPartition G S lam W hW ≠ 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.ringModeDenomPlus"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_nonvacuous",
+        "statement": "∃ (n : ℕ) (q : ℕ) (_ : 1 ≤ q) (w0 : ℝ) (w1 : ℝ) (_ : 0 ≤ w0) (_ : w0 ≤ 1) (_ : 0 ≤ w1) (_ : w1 ≤ 1) (_ : 0 < 1 - w0 + (↑q - 1) * (1 - w1)) (_ : 4 ≤ n) (_ : Even n) (_ : (↑q - 1) * (|w0 - w1| / (√(1 - w0 + (↑q - 1) * (1 - w1)) * MultiSpeciesLatticeGas.ringModeDenomPlus q (1 - w0 + (↑q - 1) * (1 - w1)) (Real.pi / ↑n))) ^ n < 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.rStar"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_rStar_neg",
+        "statement": "MultiSpeciesLatticeGas.rStar 0 1 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.IsSymmetricCoupling",
+          "MultiSpeciesLatticeGas.IsDissipativeCoupling",
+          "MultiSpeciesLatticeGas.alphaCrit"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_closed_nonvacuous",
+        "statement": "∃ (V : Type) (x : Fintype V) (x_1 : DecidableEq V) (Δ : ℕ) (q : ℕ) (G : SimpleGraph V) (x_2 : DecidableRel G.Adj) (_ : 3 ≤ Δ) (_ : 1 ≤ q) (F : ℝ) (_ : 0 < F) (_ : ∀ (v : V), G.degree v ≤ Δ) (lam : V → Fin q → ℂ) (W : V → V → Fin q → Fin q → ℂ) (_ : MultiSpeciesLatticeGas.IsSymmetricCoupling W) (_ : MultiSpeciesLatticeGas.IsDissipativeCoupling G W) (_ : ∀ (u v : V), G.Adj u v → ∀ (c : Fin q), ∑ c' : Fin q, ‖1 - W u v c c'‖ ≤ F) (_ : ∀ (v : V) (c : Fin q), ‖lam v c‖ ≤ MultiSpeciesLatticeGas.alphaCrit Δ q F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MultiSpeciesLatticeGas.grandPartition"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_grandPartition_neg",
+        "statement": "MultiSpeciesLatticeGas.grandPartition ⊥ Finset.univ (fun (x x_1 : Fin 1) => 0) (fun (x x_1 x_2 x_3 : Fin 1) => 1) ⋯ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MultiSpeciesLatticeGas.temmelPhi"
+        ],
+        "name": "MultiSpeciesLatticeGas.Sanity.sanity_temmelPhi_pos",
+        "statement": "MultiSpeciesLatticeGas.temmelPhi 2 3 1 = 1 / 16"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "MultiSpeciesLatticeGas.Sanity.sanity_IsDissipativeCoupling_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_IsSymmetricCoupling_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_alphaCrit_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_begCoupling_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_betheTree_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_bfpsPhi_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_bipartiteAlpha_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_dampedFugacity_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_grandPartition_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_instDecidableRelBetheTree_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_pinnedOccupationRatio_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_pottsCoupling3_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_rStar_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_rescaledSiteFugacity_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_ringModeDenomPlus_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_ringTransferMatrix_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_scottSokalPhi_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_siteBondWeight_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_temmelPhi_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_treeGaugePhi_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_uniformDissipativeMatrix_pos",
+        "MultiSpeciesLatticeGas.Sanity.sanity_widomRowlinsonCoupling3_pos"
+      ],
+      "negative": [
+        "MultiSpeciesLatticeGas.Sanity.sanity_IsDissipativeCoupling_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_IsSymmetricCoupling_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_alphaCrit_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_begCoupling_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_betheTree_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_bfpsPhi_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_bipartiteAlpha_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_dampedFugacity_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_grandPartition_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_instDecidableRelBetheTree_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_pinnedOccupationRatio_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_pottsCoupling3_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_rStar_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_rescaledSiteFugacity_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_ringModeDenomPlus_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_ringTransferMatrix_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_scottSokalPhi_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_siteBondWeight_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_temmelPhi_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_treeGaugePhi_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_uniformDissipativeMatrix_neg",
+        "MultiSpeciesLatticeGas.Sanity.sanity_widomRowlinsonCoupling3_neg"
+      ]
+    }
+  },
+  "target": "MultiSpeciesLatticeGas",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "MultiSpeciesLatticeGas/Sanity.lean",
+  "source_files": 9,
+  "sources_sha256": "0b25e681b379592b1a038a44a20dd797b39353a7446189ead273123d252d7cf6",
+  "per_file_sha256": {
+    "MultiSpeciesLatticeGas.lean": "bece5e994aec8cf86d5dc0ae54031583b9f8dcc7f9ca77f606d9f434fe644a24",
+    "MultiSpeciesLatticeGas/Defs.lean": "cb4c00f6204e4ac39f7645dfccfa946cc092e62a35b407f61c8b1e8370810730",
+    "MultiSpeciesLatticeGas/DeletionDamping.lean": "2502814a984bc4cda5feef00c4f0f40108bed10c1a2279fdbc346eecba65609a",
+    "MultiSpeciesLatticeGas/PeriodicRingAndBipartite.lean": "5929282ef34775464dbc6089973df4c5c5cbd4a6b7388e50d15b92e178b795b7",
+    "MultiSpeciesLatticeGas/PolydiskZeroFree.lean": "f6320fd1369b0b1dd8cc4600426aba6d5f811157deffd19bd520c7c588886076",
+    "MultiSpeciesLatticeGas/PriorBoundDominance.lean": "5b862b95e04d3dcb4f37b600d22870fdf800f5092bd831fe72722b182d53b561",
+    "MultiSpeciesLatticeGas/Sanity.lean": "eecedb9dda2ff3b02d4196641a2b61888d50005c0cb714c1073b3d941bd0349d",
+    "MultiSpeciesLatticeGas/TreeUniversality.lean": "0b1504e1fd5cc1f4e103c9ec746bd708aaab25480959e3eaed24fdf690fc786b",
+    "MultiSpeciesLatticeGas/Verify.lean": "67d054a989a0a2f33a50b28fda3c91cb63583f0f26c4d4aeef14508740325e53"
+  },
+  "inputs_sha256": {
+    "MultiSpeciesLatticeGas/Verify.lean": "67d054a989a0a2f33a50b28fda3c91cb63583f0f26c4d4aeef14508740325e53",
+    "MultiSpeciesLatticeGas.lean": "bece5e994aec8cf86d5dc0ae54031583b9f8dcc7f9ca77f606d9f434fe644a24",
+    "MultiSpeciesLatticeGas/Defs.lean": "cb4c00f6204e4ac39f7645dfccfa946cc092e62a35b407f61c8b1e8370810730",
+    "MultiSpeciesLatticeGas/DeletionDamping.lean": "2502814a984bc4cda5feef00c4f0f40108bed10c1a2279fdbc346eecba65609a",
+    "MultiSpeciesLatticeGas/PeriodicRingAndBipartite.lean": "5929282ef34775464dbc6089973df4c5c5cbd4a6b7388e50d15b92e178b795b7",
+    "MultiSpeciesLatticeGas/PolydiskZeroFree.lean": "f6320fd1369b0b1dd8cc4600426aba6d5f811157deffd19bd520c7c588886076",
+    "MultiSpeciesLatticeGas/PriorBoundDominance.lean": "5b862b95e04d3dcb4f37b600d22870fdf800f5092bd831fe72722b182d53b561",
+    "MultiSpeciesLatticeGas/TreeUniversality.lean": "0b1504e1fd5cc1f4e103c9ec746bd708aaab25480959e3eaed24fdf690fc786b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ad611cc78235eba0eae8303af3e8629c411d9859517ccf3a369d5c837eecec49"
+  },
+  "per_file_code_signatures": {
+    "MultiSpeciesLatticeGas.lean": {
+      "code_sha256": "a14d952ec8629ff6d8cedbff93045069a2fd433da8cf945d67e932793bc078e5",
+      "code_lines": 7,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/Defs.lean": {
+      "code_sha256": "55ae4f8aa42b4b6a24ff54db0d3b7edcf48adee206cd93f178a528904c51d9dd",
+      "code_lines": 121,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/DeletionDamping.lean": {
+      "code_sha256": "8b54d45e5c709a24ae6d95b1821350ca9f2bf1b288dbd733d2c8af91c5213be4",
+      "code_lines": 376,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          303,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/PeriodicRingAndBipartite.lean": {
+      "code_sha256": "56020edec7cdbe845f9fd952cabc8816058ee2f8fee08c01f1da1d6d32405e44",
+      "code_lines": 1565,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          472,
+          false,
+          "decl_doc"
+        ],
+        [
+          562,
+          false,
+          "decl_doc"
+        ],
+        [
+          883,
+          false,
+          "decl_doc"
+        ],
+        [
+          960,
+          false,
+          "decl_doc"
+        ],
+        [
+          1064,
+          false,
+          "mod_doc"
+        ],
+        [
+          1064,
+          false,
+          "decl_doc"
+        ],
+        [
+          1243,
+          false,
+          "decl_doc"
+        ],
+        [
+          1376,
+          false,
+          "decl_doc"
+        ],
+        [
+          1478,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/PolydiskZeroFree.lean": {
+      "code_sha256": "948577c7390c452b34cd1bf79cde4adb73f182942e49493acf54b0ea7e687960",
+      "code_lines": 808,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ],
+        [
+          398,
+          false,
+          "decl_doc"
+        ],
+        [
+          507,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/PriorBoundDominance.lean": {
+      "code_sha256": "b48747e269f630915ab5dcec00da19ee80262912e9525324713bf03abcefaa2c",
+      "code_lines": 607,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "mod_doc"
+        ],
+        [
+          345,
+          false,
+          "decl_doc"
+        ],
+        [
+          360,
+          false,
+          "mod_doc"
+        ],
+        [
+          532,
+          false,
+          "decl_doc"
+        ],
+        [
+          543,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/Sanity.lean": {
+      "code_sha256": "c8e1b7860c30e0668f0d98facfae106e0865c43db849f203ebd8ac33be1bb1a1",
+      "code_lines": 439,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          244,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/TreeUniversality.lean": {
+      "code_sha256": "4fc19ac607a588065980a18e79848d55a5cc9d60b8e09d8f2d2279220ab4dd44",
+      "code_lines": 1305,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ],
+        [
+          418,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "decl_doc"
+        ],
+        [
+          502,
+          false,
+          "decl_doc"
+        ],
+        [
+          547,
+          false,
+          "mod_doc"
+        ],
+        [
+          564,
+          false,
+          "decl_doc"
+        ],
+        [
+          608,
+          false,
+          "decl_doc"
+        ],
+        [
+          652,
+          false,
+          "decl_doc"
+        ],
+        [
+          820,
+          false,
+          "decl_doc"
+        ],
+        [
+          1151,
+          false,
+          "decl_doc"
+        ],
+        [
+          1214,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MultiSpeciesLatticeGas/Verify.lean": {
+      "code_sha256": "e5d8f3702c81084fe5638d99ab996b9e700c946bd4562b73883ff6de0a6d4309",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ad611cc78235eba0eae8303af3e8629c411d9859517ccf3a369d5c837eecec49",
+    "lakefile.toml": "4f8b81c0c3af6bb7118ec27e25ac5e340804bc4ab556e16c249232244b1ba228"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "MultiSpeciesLatticeGas.Sanity.bethe_tree_zero_above_alphaCrit_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_pottsCoupling3_neg",
+      "MultiSpeciesLatticeGas.Sanity.grandPartition_norm_ge_pow_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_IsDissipativeCoupling_neg",
+      "MultiSpeciesLatticeGas.Sanity.ring_disorder_variety_exact_zero_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_ringModeDenomPlus_pos",
+      "MultiSpeciesLatticeGas.Sanity.K2_boundary_zero_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_instDecidableRelBetheTree_pos",
+      "MultiSpeciesLatticeGas.Sanity.bipartite_bidisk_zero_free_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_uniformDissipativeMatrix_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_widomRowlinsonCoupling3_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_begCoupling_pos",
+      "MultiSpeciesLatticeGas.Sanity.scott_sokal_soft_strict_lt_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_alphaCrit_pos",
+      "MultiSpeciesLatticeGas.Sanity.bipartite_asymmetric_strict_enhancement_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_unconditional_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_rescaledSiteFugacity_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_rStar_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_betheParent_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_pinnedOccupationRatio_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_bipartiteAlpha_pos",
+      "MultiSpeciesLatticeGas.Sanity.shifted_species_strict_lt_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_grandPartition_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_temmelPhi_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_uniformDissipativeMatrix_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_widomRowlinsonCoupling3_neg",
+      "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_open_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_instDecidableRelBetheTree_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_ringModeDenomPlus_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_rescaledSiteFugacity_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_scottSokalPhi_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_betheTree_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_ringTransferMatrix_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_treeGaugePhi_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_betheTree_pos",
+      "MultiSpeciesLatticeGas.Sanity.temmel_scub_strict_lt_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_siteBondWeight_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_BetheVertex_pos",
+      "MultiSpeciesLatticeGas.Sanity.ring_grandPartition_transfer_trace_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_dampedFugacity_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_bfpsPhi_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_begCoupling_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_BetheVertex_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_pinnedOccupationRatio_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_IsDissipativeCoupling_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_bipartiteAlpha_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_bfpsPhi_neg",
+      "MultiSpeciesLatticeGas.Sanity.K3_potts_sub_widomRowlinson_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.grandPartition_erase_add_damped_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.pinnedOccupationRatio_one_add_sum_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.bfps_strict_lt_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.alphaCrit_isGreatest_treeGaugePhi_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.grandPartition_forest_mayer_universal_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_siteBondWeight_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_pottsCoupling3_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_scottSokalPhi_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_ringTransferMatrix_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_dampedFugacity_pos",
+      "MultiSpeciesLatticeGas.Sanity.rStar_pos_and_quad_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.bipartite_lieb_dice_heavyhex_zero_free_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_IsSymmetricCoupling_neg",
+      "MultiSpeciesLatticeGas.Sanity.single_neighbor_damping_bound_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_IsSymmetricCoupling_pos",
+      "MultiSpeciesLatticeGas.Sanity.sanity_treeGaugePhi_pos",
+      "MultiSpeciesLatticeGas.Sanity.uniformDissipativeMatrix_polydisk_sharp_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_alphaCrit_neg",
+      "MultiSpeciesLatticeGas.Sanity.grandPartition_update_site_ratio_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.ring_real_zero_sandwich_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_rStar_neg",
+      "MultiSpeciesLatticeGas.Sanity.polydisk_zero_free_closed_nonvacuous",
+      "MultiSpeciesLatticeGas.Sanity.sanity_grandPartition_neg",
+      "MultiSpeciesLatticeGas.Sanity.sanity_temmelPhi_pos"
+    ],
+    "nonvacuous_witnesses": 25,
+    "positive_tests": 23,
+    "negative_tests": 23,
+    "errors": []
+  }
+}

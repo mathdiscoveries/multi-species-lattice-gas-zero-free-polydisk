@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MultiSpeciesLatticeGas.grandPartition_erase_add_damped",
+    "MultiSpeciesLatticeGas.pinnedOccupationRatio_one_add_sum",
+    "MultiSpeciesLatticeGas.grandPartition_update_site_ratio",
+    "MultiSpeciesLatticeGas.single_neighbor_damping_bound",
+    "MultiSpeciesLatticeGas.rStar_pos_and_quad",
+    "MultiSpeciesLatticeGas.grandPartition_norm_ge_pow",
+    "MultiSpeciesLatticeGas.polydisk_zero_free_open",
+    "MultiSpeciesLatticeGas.polydisk_zero_free_closed",
+    "MultiSpeciesLatticeGas.ferromagnetic_K11_lee_yang_counterexample",
+    "MultiSpeciesLatticeGas.alphaCrit_isGreatest_treeGaugePhi",
+    "MultiSpeciesLatticeGas.scott_sokal_soft_strict_lt",
+    "MultiSpeciesLatticeGas.bfps_strict_lt",
+    "MultiSpeciesLatticeGas.temmel_scub_strict_lt",
+    "MultiSpeciesLatticeGas.grandPartition_forest_mayer_universal",
+    "MultiSpeciesLatticeGas.K3_potts_sub_widomRowlinson",
+    "MultiSpeciesLatticeGas.K2_boundary_zero",
+    "MultiSpeciesLatticeGas.bethe_tree_zero_above_alphaCrit",
+    "MultiSpeciesLatticeGas.ring_grandPartition_transfer_trace",
+    "MultiSpeciesLatticeGas.ring_disorder_variety_exact_zero",
+    "MultiSpeciesLatticeGas.ring_real_zero_sandwich",
+    "MultiSpeciesLatticeGas.bipartite_bidisk_zero_free",
+    "MultiSpeciesLatticeGas.bipartite_asymmetric_strict_enhancement",
+    "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_certificates",
+    "MultiSpeciesLatticeGas.uniformDissipativeMatrix_polydisk_sharp",
+    "MultiSpeciesLatticeGas.shifted_species_strict_lt",
+    "MultiSpeciesLatticeGas.ring_real_zero_sandwich_unconditional",
+    "MultiSpeciesLatticeGas.bipartite_lieb_dice_heavyhex_zero_free"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

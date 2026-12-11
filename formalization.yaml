@@ -19,12 +19,12 @@ sources:
   - title: "Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-Species Repulsive Lattice Gases"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk"
+    id: "https://doi.org/10.5281/zenodo.25090910"
     type: paper
-    location: "https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk"
+    location: "https://doi.org/10.5281/zenodo.25090910"
     relationship: formalizes
     author_endorsement: participated
-    note: "This Lean 4 + Mathlib package formalizes all 6 of 6 main theorem groups together with their supporting lemmas, rational certificates, and finite-graph/unconditional corollaries unconditionally in pure-kernel Lean 4 across 27 compared theorem targets in Challenge.lean / Solution.lean / comparator.json (definition_names: []; 68 explicit #print axioms queries in MultiSpeciesLatticeGas/Verify.lean; 73 public Sanity.lean theorems; zero outside-Lean barriers within the 27 compared statements, while the BFPS and Temmel G box K_q graph-to-scalar derivations live in the companion paper). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "This Lean 4 + Mathlib package formalizes all 6 of 6 main theorem groups together with their supporting lemmas, rational certificates, and finite-graph/unconditional corollaries unconditionally in pure-kernel Lean 4 across 27 compared theorem targets in Challenge.lean / Solution.lean / comparator.json (definition_names: []; 68 explicit #print axioms queries in MultiSpeciesLatticeGas/Verify.lean; 73 public Sanity.lean theorems; zero outside-Lean barriers within the 27 compared statements, while the BFPS and Temmel G box K_q graph-to-scalar derivations live in the companion paper). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk."
   - title: "On a problem of Spencer"
     authors:
       - "James B. Shearer"
@@ -129,6 +129,16 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Limit zero locus of the q = 1 hard-core independence polynomial on bounded-degree graphs cited as nearest-neighbor background."
+  - title: "Convergence of cluster and virial expansions for repulsive classical gases"
+    authors:
+      - "T. X. Nguyen"
+      - "Roberto Fernández"
+    id: "arXiv:1909.13257"
+    type: paper
+    location: "Journal of Statistical Physics 179 (2020), 448-484 (https://doi.org/10.1007/s10955-020-02536-w)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Forest-graph cluster and virial expansion convergence for single-species repulsive classical gases cited as nearest-neighbor background."
 
 related_formalizations: []
 

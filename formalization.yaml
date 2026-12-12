@@ -139,6 +139,47 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Forest-graph cluster and virial expansion convergence for single-species repulsive classical gases cited as nearest-neighbor background."
+  - title: "Contraction: A unified perspective of correlation decay and zero-freeness of 2-spin systems"
+    authors:
+      - "Shuai Shao"
+      - "Yuxin Sun"
+    id: "arXiv:1909.04244"
+    type: paper
+    location: "Journal of Statistical Physics 185 (2021), 12 (https://doi.org/10.1007/s10955-021-02831-0)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Correlation decay and zero-freeness of 2-spin systems via contraction cited in the companion preprint."
+  - title: "Optimal zero-free regions for the independence polynomial of bounded degree hypergraphs"
+    authors:
+      - "Ferenc Bencs"
+      - "Pjotr Buys"
+    id: "arXiv:2306.00122"
+    type: paper
+    location: "Random Structures and Algorithms (2025), rsa.70018 (https://doi.org/10.1002/rsa.70018)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Optimal zero-free regions for bounded-degree hypergraph independence polynomials cited in the companion preprint."
+  - title: "Phase transitions via complex extensions of Markov chains"
+    authors:
+      - "Jingcheng Liu"
+      - "Chunyang Wang"
+      - "Yitong Yin"
+      - "Yixiao Yu"
+    id: "arXiv:2411.06857"
+    type: paper
+    location: "arXiv:2411.06857v2 (2024)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Complex extensions of Markov chains and zero-freeness cited in the companion preprint."
+  - title: "A Multi-Body Dobrushin-Sokal Criterion - Part II"
+    authors:
+      - "Jan Philipp Neumann"
+    id: "arXiv:2606.29404"
+    type: paper
+    location: "arXiv:2606.29404v1 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Sequel to Neumann (2025, arXiv:2508.12078v1) on multi-body Dobrushin-Sokal criteria cited in the companion preprint."
 
 related_formalizations: []
 

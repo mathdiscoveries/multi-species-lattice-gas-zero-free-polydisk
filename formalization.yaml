@@ -13,7 +13,7 @@ project:
 
 classification:
   arxiv: ["math-ph", "cond-mat.stat-mech", "math.CO"]
-  msc2020: ["82B20", "82B26", "05C31", "30C15", "68V20"]
+  msc2020: ["82B20", "82B26", "05C31", "30C15"]
 
 sources:
   - title: "Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-Species Repulsive Lattice Gases"

@@ -1,0 +1,2158 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "wr3_conflict_full_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wr3_conflict_epsv_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wr3_epsv_dom_epsu",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c1_sc1d_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c1_sc1d_strict_ss",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c1_sc1d_ss_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c1_sc1d_gain_ss_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c2_scsq_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c2_scsq_strict_ss",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c2_scsq_ss_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c2_scsq_gain_ss_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c3_p2_d2_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c3_p2_d2_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c3_p2_d2_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c3_p2_d2_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c3_p2_d2_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c3_p2_d2_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c3_p2_d2_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c4_p3_d2_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c4_p3_d2_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c4_p3_d2_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c4_p3_d2_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c4_p3_d2_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c4_p3_d2_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c4_p3_d2_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_p3_d3_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_p3_d3_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_p3_d3_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_p3_d3_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_p3_d3_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_p3_d3_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_p3_d3_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c6_p3_d4_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c6_p3_d4_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c6_p3_d4_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c6_p3_d4_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c6_p3_d4_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c6_p3_d4_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c6_p3_d4_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c7_p3_d6_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c7_p3_d6_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c7_p3_d6_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c7_p3_d6_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c7_p3_d6_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c7_p3_d6_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c7_p3_d6_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c8_p4_d4_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c8_p4_d4_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c8_p4_d4_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c8_p4_d4_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c8_p4_d4_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c8_p4_d4_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c8_p4_d4_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c9_wr2_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c9_wr2_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c9_wr2_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c9_wr2_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c9_wr2_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c9_wr2_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c9_wr2_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c10_wr3_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c10_wr3_strict_bfps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c10_wr3_strict_tem",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c10_wr3_bfps_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c10_wr3_tem_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c10_wr3_gain_bfps_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c10_wr3_gain_tem_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c11_beg_ac_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c11_beg_positive_ac",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "honeycomb_3potts_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_23_beats_tem23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_3_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shifted_species_lt_4_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k11_exact_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k11_inside_alphac",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q3_row_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tree_universality_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_diff_exact_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_diff_exact_1/5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_diff_exact_1/3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_diff_exact_2/3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_diff_exact_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bethe_d3_5pct_L_first_flip_dec",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bethe_d3_1pct_L_first_flip_dec",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bethe_d4_5pct_L_first_flip_dec",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bethe_d4q2_2pct_L_first_flip_dec",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c6_trace_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c5_disorder_mode_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c5_disorder_mode_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_ac_q3_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c4_exact_dn2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c4_spin_subdom",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c4_sandwich",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c4_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c6_spin_subdom",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c6_sandwich",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c6_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c8_spin_subdom",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c8_sandwich",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c8_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c12_spin_subdom",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c12_sandwich",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c12_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c20_spin_subdom",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c20_sandwich",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c20_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c40_spin_subdom",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c40_sandwich",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_c40_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop23_bracket_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop23_bracket_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop23_bracket_6_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q3_prod_lt1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q3_cert_rational",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q3_cert_strict",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q3_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q3_ac_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q2_prod_lt1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q2_cert_rational",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q2_cert_strict",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q2_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_q2_ac_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dice_q3_prod_lt1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dice_q3_cert_rational",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dice_q3_cert_strict",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dice_q3_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dice_q3_ac_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hhex_q3_prod_lt1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hhex_q3_cert_rational",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hhex_q3_cert_strict",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hhex_q3_outward_lb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hhex_q3_ac_outward_ub",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lieb_plaquette_nonvanishing",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bfps_11_lt_half",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bfps_11_approach_half",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "temmel_23_exact_27_256",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_1_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_1_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_1_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_2_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_2_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_2_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_3_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_3_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_3_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_3_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_3_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_3_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_5_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_5_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_5_1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_5_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_5_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_5_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_diss_5_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_boltz_5_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_mayer_5_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_k2_zero_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unif_bethe_d3q2F4_flip",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_uncond_spin_cap_q2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_uncond_spin_cap_q3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_uncond_spin_cap_q4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_uncond_spin_cap_q5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ring_uncond_spin_cap_q10",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "num_barriers",
+      "note": "input_param: zero outside-Lean barriers",
+      "raw": "0"
+    },
+    {
+      "key": "num_compared_theorems",
+      "note": "input_param: 27 compared Lean 4 statements C01-C27 in comparator.json",
+      "raw": "27"
+    },
+    {
+      "key": "num_corollary_stmts",
+      "note": "input_param: 2 packaging corollaries (Thm. 19, Cor. 27)",
+      "raw": "2"
+    },
+    {
+      "key": "num_main_groups",
+      "note": "input_param: 6 theorem groups in MultiSpeciesLatticeGas",
+      "raw": "6"
+    },
+    {
+      "key": "num_main_results",
+      "note": "input_param: 14 core general theorems across 6 groups (Thms. 6, 7, 8, 11, 12, 13, 15, 18, 20, 23, 24, 25; Props. 14, 21)",
+      "raw": "14"
+    },
+    {
+      "key": "num_nonvacuity_witnesses",
+      "note": "input_param: 25 non-vacuity witness theorems inside Sanity.lean",
+      "raw": "25"
+    },
+    {
+      "key": "num_sanity_theorems",
+      "note": "input_param: 73 public theorems in Sanity.lean (including 25 non-vacuity witnesses)",
+      "raw": "73"
+    },
+    {
+      "key": "num_supporting_stmts",
+      "note": "input_param: 7 supporting lemmas and identities (Thms. 1, 3; Props. 2, 10, 22; Lemmas 4, 5)",
+      "raw": "7"
+    },
+    {
+      "key": "num_verified_decls",
+      "note": "input_param: 68 #print axioms-verified declarations in Verify.lean",
+      "raw": "68"
+    },
+    {
+      "key": "num_witness_cert_stmts",
+      "note": "input_param: 4 concrete witnesses and rational certificates (Props. 9, 16, 17, 26)",
+      "raw": "4"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "bethe_d3_1pct_L": {
+      "auxiliary": false,
+      "key": "bethe_d3_1pct_L",
+      "note": "",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "bethe_d3_5pct_L": {
+      "auxiliary": false,
+      "key": "bethe_d3_5pct_L",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "bethe_d4_5pct_L": {
+      "auxiliary": false,
+      "key": "bethe_d4_5pct_L",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "bethe_d4q2_2pct_L": {
+      "auxiliary": false,
+      "key": "bethe_d4q2_2pct_L",
+      "note": "",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "bfps_gain_max_1d": {
+      "auxiliary": false,
+      "key": "bfps_gain_max_1d",
+      "note": "",
+      "ratio": null,
+      "raw": "32.9",
+      "tex": "32.9",
+      "word": null
+    },
+    "bfps_gain_min_1d": {
+      "auxiliary": false,
+      "key": "bfps_gain_min_1d",
+      "note": "",
+      "ratio": null,
+      "raw": "8.3",
+      "tex": "8.3",
+      "word": null
+    },
+    "c10_wr3_ac": {
+      "auxiliary": false,
+      "key": "c10_wr3_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.047086",
+      "tex": "0.047086",
+      "word": null
+    },
+    "c10_wr3_bfps": {
+      "auxiliary": false,
+      "key": "c10_wr3_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.042491",
+      "tex": "0.042491",
+      "word": null
+    },
+    "c10_wr3_g_bfps": {
+      "auxiliary": false,
+      "key": "c10_wr3_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "10.81",
+      "tex": "10.81",
+      "word": null
+    },
+    "c10_wr3_g_tem": {
+      "auxiliary": false,
+      "key": "c10_wr3_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "11.82",
+      "tex": "11.82",
+      "word": null
+    },
+    "c10_wr3_rstar": {
+      "auxiliary": false,
+      "key": "c10_wr3_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.14946754221241276",
+      "tex": "0.14947",
+      "word": null
+    },
+    "c10_wr3_tem": {
+      "auxiliary": false,
+      "key": "c10_wr3_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.042107",
+      "tex": "0.042107",
+      "word": null
+    },
+    "c11_beg_ac": {
+      "auxiliary": false,
+      "key": "c11_beg_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.098477",
+      "tex": "0.098477",
+      "word": null
+    },
+    "c11_beg_rstar": {
+      "auxiliary": false,
+      "key": "c11_beg_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.31924599123710834",
+      "tex": "0.31925",
+      "word": null
+    },
+    "c1_sc1d_ac": {
+      "auxiliary": false,
+      "key": "c1_sc1d_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.343145",
+      "tex": "0.343145",
+      "word": null
+    },
+    "c1_sc1d_g_ss": {
+      "auxiliary": false,
+      "key": "c1_sc1d_g_ss",
+      "note": "",
+      "ratio": null,
+      "raw": "51.29",
+      "tex": "51.29",
+      "word": null
+    },
+    "c1_sc1d_rstar": {
+      "auxiliary": false,
+      "key": "c1_sc1d_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "1.414213562373095",
+      "tex": "1.41421",
+      "word": null
+    },
+    "c1_sc1d_ss": {
+      "auxiliary": false,
+      "key": "c1_sc1d_ss",
+      "note": "",
+      "ratio": null,
+      "raw": "0.226802",
+      "tex": "0.226802",
+      "word": null
+    },
+    "c2_scsq_ac": {
+      "auxiliary": false,
+      "key": "c2_scsq_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.171199",
+      "tex": "0.171199",
+      "word": null
+    },
+    "c2_scsq_g_ss": {
+      "auxiliary": false,
+      "key": "c2_scsq_g_ss",
+      "note": "",
+      "ratio": null,
+      "raw": "24.06",
+      "tex": "24.06",
+      "word": null
+    },
+    "c2_scsq_rstar": {
+      "auxiliary": false,
+      "key": "c2_scsq_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.5485837703548636",
+      "tex": "0.54858",
+      "word": null
+    },
+    "c2_scsq_ss": {
+      "auxiliary": false,
+      "key": "c2_scsq_ss",
+      "note": "",
+      "ratio": null,
+      "raw": "0.137990",
+      "tex": "0.137990",
+      "word": null
+    },
+    "c3_p2_d2_ac": {
+      "auxiliary": false,
+      "key": "c3_p2_d2_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.171572",
+      "tex": "0.171572",
+      "word": null
+    },
+    "c3_p2_d2_bfps": {
+      "auxiliary": false,
+      "key": "c3_p2_d2_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.129033",
+      "tex": "0.129033",
+      "word": null
+    },
+    "c3_p2_d2_g_bfps": {
+      "auxiliary": false,
+      "key": "c3_p2_d2_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "32.96",
+      "tex": "32.96",
+      "word": null
+    },
+    "c3_p2_d2_g_tem": {
+      "auxiliary": false,
+      "key": "c3_p2_d2_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "15.81",
+      "tex": "15.81",
+      "word": null
+    },
+    "c3_p2_d2_rstar": {
+      "auxiliary": false,
+      "key": "c3_p2_d2_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.7071067811865475",
+      "tex": "0.70711",
+      "word": null
+    },
+    "c3_p2_d2_tem": {
+      "auxiliary": false,
+      "key": "c3_p2_d2_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.148149",
+      "tex": "0.148149",
+      "word": null
+    },
+    "c4_p3_d2_ac": {
+      "auxiliary": false,
+      "key": "c4_p3_d2_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.133974",
+      "tex": "0.133974",
+      "word": null
+    },
+    "c4_p3_d2_bfps": {
+      "auxiliary": false,
+      "key": "c4_p3_d2_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.101851",
+      "tex": "0.101851",
+      "word": null
+    },
+    "c4_p3_d2_g_bfps": {
+      "auxiliary": false,
+      "key": "c4_p3_d2_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "31.54",
+      "tex": "31.54",
+      "word": null
+    },
+    "c4_p3_d2_g_tem": {
+      "auxiliary": false,
+      "key": "c4_p3_d2_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "27.02",
+      "tex": "27.02",
+      "word": null
+    },
+    "c4_p3_d2_rstar": {
+      "auxiliary": false,
+      "key": "c4_p3_d2_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.5773502691896258",
+      "tex": "0.57735",
+      "word": null
+    },
+    "c4_p3_d2_tem": {
+      "auxiliary": false,
+      "key": "c4_p3_d2_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.105469",
+      "tex": "0.105469",
+      "word": null
+    },
+    "c5_p3_d3_ac": {
+      "auxiliary": false,
+      "key": "c5_p3_d3_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.093750",
+      "tex": "0.093750",
+      "word": null
+    },
+    "c5_p3_d3_bfps": {
+      "auxiliary": false,
+      "key": "c5_p3_d3_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.078851",
+      "tex": "0.078851",
+      "word": null
+    },
+    "c5_p3_d3_g_bfps": {
+      "auxiliary": false,
+      "key": "c5_p3_d3_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "18.89",
+      "tex": "18.89",
+      "word": null
+    },
+    "c5_p3_d3_g_tem": {
+      "auxiliary": false,
+      "key": "c5_p3_d3_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "14.44",
+      "tex": "14.44",
+      "word": null
+    },
+    "c5_p3_d3_rstar": {
+      "auxiliary": false,
+      "key": "c5_p3_d3_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.3333333333333333",
+      "tex": "0.33333",
+      "word": null
+    },
+    "c5_p3_d3_tem": {
+      "auxiliary": false,
+      "key": "c5_p3_d3_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.081920",
+      "tex": "0.081920",
+      "word": null
+    },
+    "c6_p3_d4_ac": {
+      "auxiliary": false,
+      "key": "c6_p3_d4_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.073184",
+      "tex": "0.073184",
+      "word": null
+    },
+    "c6_p3_d4_bfps": {
+      "auxiliary": false,
+      "key": "c6_p3_d4_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.064542",
+      "tex": "0.064542",
+      "word": null
+    },
+    "c6_p3_d4_g_bfps": {
+      "auxiliary": false,
+      "key": "c6_p3_d4_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "13.39",
+      "tex": "13.39",
+      "word": null
+    },
+    "c6_p3_d4_g_tem": {
+      "auxiliary": false,
+      "key": "c6_p3_d4_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "9.26",
+      "tex": "9.26",
+      "word": null
+    },
+    "c6_p3_d4_rstar": {
+      "auxiliary": false,
+      "key": "c6_p3_d4_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.24025307335204216",
+      "tex": "0.24025",
+      "word": null
+    },
+    "c6_p3_d4_tem": {
+      "auxiliary": false,
+      "key": "c6_p3_d4_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.066980",
+      "tex": "0.066980",
+      "word": null
+    },
+    "c7_p3_d6_ac": {
+      "auxiliary": false,
+      "key": "c7_p3_d6_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.051477",
+      "tex": "0.051477",
+      "word": null
+    },
+    "c7_p3_d6_bfps": {
+      "auxiliary": false,
+      "key": "c7_p3_d6_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.047519",
+      "tex": "0.047519",
+      "word": null
+    },
+    "c7_p3_d6_g_bfps": {
+      "auxiliary": false,
+      "key": "c7_p3_d6_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "8.33",
+      "tex": "8.33",
+      "word": null
+    },
+    "c7_p3_d6_g_tem": {
+      "auxiliary": false,
+      "key": "c7_p3_d6_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "4.87",
+      "tex": "4.87",
+      "word": null
+    },
+    "c7_p3_d6_rstar": {
+      "auxiliary": false,
+      "key": "c7_p3_d6_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.15725992956937826",
+      "tex": "0.15726",
+      "word": null
+    },
+    "c7_p3_d6_tem": {
+      "auxiliary": false,
+      "key": "c7_p3_d6_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.049087",
+      "tex": "0.049087",
+      "word": null
+    },
+    "c8_p4_d4_ac": {
+      "auxiliary": false,
+      "key": "c8_p4_d4_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.064448",
+      "tex": "0.064448",
+      "word": null
+    },
+    "c8_p4_d4_bfps": {
+      "auxiliary": false,
+      "key": "c8_p4_d4_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.056914",
+      "tex": "0.056914",
+      "word": null
+    },
+    "c8_p4_d4_g_bfps": {
+      "auxiliary": false,
+      "key": "c8_p4_d4_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "13.23",
+      "tex": "13.23",
+      "word": null
+    },
+    "c8_p4_d4_g_tem": {
+      "auxiliary": false,
+      "key": "c8_p4_d4_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "11.35",
+      "tex": "11.35",
+      "word": null
+    },
+    "c8_p4_d4_rstar": {
+      "auxiliary": false,
+      "key": "c8_p4_d4_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.21712927295533244",
+      "tex": "0.21713",
+      "word": null
+    },
+    "c8_p4_d4_tem": {
+      "auxiliary": false,
+      "key": "c8_p4_d4_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.057879",
+      "tex": "0.057879",
+      "word": null
+    },
+    "c9_wr2_ac": {
+      "auxiliary": false,
+      "key": "c9_wr2_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.085599",
+      "tex": "0.085599",
+      "word": null
+    },
+    "c9_wr2_bfps": {
+      "auxiliary": false,
+      "key": "c9_wr2_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "0.075718",
+      "tex": "0.075718",
+      "word": null
+    },
+    "c9_wr2_g_bfps": {
+      "auxiliary": false,
+      "key": "c9_wr2_g_bfps",
+      "note": "",
+      "ratio": null,
+      "raw": "13.05",
+      "tex": "13.05",
+      "word": null
+    },
+    "c9_wr2_g_tem": {
+      "auxiliary": false,
+      "key": "c9_wr2_g_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "4.49",
+      "tex": "4.49",
+      "word": null
+    },
+    "c9_wr2_rstar": {
+      "auxiliary": false,
+      "key": "c9_wr2_rstar",
+      "note": "",
+      "ratio": null,
+      "raw": "0.2742918851774318",
+      "tex": "0.27429",
+      "word": null
+    },
+    "c9_wr2_tem": {
+      "auxiliary": false,
+      "key": "c9_wr2_tem",
+      "note": "",
+      "ratio": null,
+      "raw": "0.081920",
+      "tex": "0.081920",
+      "word": null
+    },
+    "dice_q3_abip": {
+      "auxiliary": false,
+      "key": "dice_q3_abip",
+      "note": "",
+      "ratio": null,
+      "raw": "0.069098",
+      "tex": "0.069098",
+      "word": null
+    },
+    "dice_q3_ac": {
+      "auxiliary": false,
+      "key": "dice_q3_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.051478",
+      "tex": "0.051478",
+      "word": null
+    },
+    "dice_q3_gain_cert": {
+      "auxiliary": false,
+      "key": "dice_q3_gain_cert",
+      "note": "",
+      "ratio": null,
+      "raw": "34.22",
+      "tex": "34.22",
+      "word": null
+    },
+    "dice_q3_gain_exact": {
+      "auxiliary": false,
+      "key": "dice_q3_gain_exact",
+      "note": "",
+      "ratio": null,
+      "raw": "34.22",
+      "tex": "34.22",
+      "word": null
+    },
+    "hhex_q3_abip": {
+      "auxiliary": false,
+      "key": "hhex_q3_abip",
+      "note": "",
+      "ratio": null,
+      "raw": "0.111931",
+      "tex": "0.111931",
+      "word": null
+    },
+    "hhex_q3_ac": {
+      "auxiliary": false,
+      "key": "hhex_q3_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.093750",
+      "tex": "0.093750",
+      "word": null
+    },
+    "hhex_q3_gain_cert": {
+      "auxiliary": false,
+      "key": "hhex_q3_gain_cert",
+      "note": "",
+      "ratio": null,
+      "raw": "19.39",
+      "tex": "19.39",
+      "word": null
+    },
+    "honeycomb_ac_frac": {
+      "auxiliary": false,
+      "key": "honeycomb_ac_frac",
+      "note": "",
+      "ratio": null,
+      "raw": "3/32",
+      "tex": "3/32",
+      "word": null
+    },
+    "k11_ac_exact": {
+      "auxiliary": false,
+      "key": "k11_ac_exact",
+      "note": "",
+      "ratio": null,
+      "raw": "0.0387420489",
+      "tex": "0.0387420489",
+      "word": null
+    },
+    "k11_z_abs": {
+      "auxiliary": false,
+      "key": "k11_z_abs",
+      "note": "",
+      "ratio": null,
+      "raw": "0.03125",
+      "tex": "0.03125",
+      "word": null
+    },
+    "k3_gap_02": {
+      "auxiliary": false,
+      "key": "k3_gap_02",
+      "note": "",
+      "ratio": null,
+      "raw": "0.018",
+      "tex": "0.018",
+      "word": null
+    },
+    "k3_potts_02": {
+      "auxiliary": false,
+      "key": "k3_potts_02",
+      "note": "",
+      "ratio": null,
+      "raw": "3.568",
+      "tex": "3.568",
+      "word": null
+    },
+    "k3_wr_02": {
+      "auxiliary": false,
+      "key": "k3_wr_02",
+      "note": "",
+      "ratio": null,
+      "raw": "3.586",
+      "tex": "3.586",
+      "word": null
+    },
+    "lieb_q2_abip": {
+      "auxiliary": false,
+      "key": "lieb_q2_abip",
+      "note": "",
+      "ratio": null,
+      "raw": "0.120401",
+      "tex": "0.120401",
+      "word": null
+    },
+    "lieb_q2_ac": {
+      "auxiliary": false,
+      "key": "lieb_q2_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.085600",
+      "tex": "0.085600",
+      "word": null
+    },
+    "lieb_q2_gain_cert": {
+      "auxiliary": false,
+      "key": "lieb_q2_gain_cert",
+      "note": "",
+      "ratio": null,
+      "raw": "40.65",
+      "tex": "40.65",
+      "word": null
+    },
+    "lieb_q2_gain_exact": {
+      "auxiliary": false,
+      "key": "lieb_q2_gain_exact",
+      "note": "",
+      "ratio": null,
+      "raw": "40.65",
+      "tex": "40.65",
+      "word": null
+    },
+    "lieb_q3_abip": {
+      "auxiliary": false,
+      "key": "lieb_q3_abip",
+      "note": "",
+      "ratio": null,
+      "raw": "0.098613",
+      "tex": "0.098613",
+      "word": null
+    },
+    "lieb_q3_ac": {
+      "auxiliary": false,
+      "key": "lieb_q3_ac",
+      "note": "",
+      "ratio": null,
+      "raw": "0.073185",
+      "tex": "0.073185",
+      "word": null
+    },
+    "lieb_q3_gain_cert": {
+      "auxiliary": false,
+      "key": "lieb_q3_gain_cert",
+      "note": "",
+      "ratio": null,
+      "raw": "34.74",
+      "tex": "34.74",
+      "word": null
+    },
+    "lieb_q3_gain_exact": {
+      "auxiliary": false,
+      "key": "lieb_q3_gain_exact",
+      "note": "",
+      "ratio": null,
+      "raw": "34.74",
+      "tex": "34.74",
+      "word": null
+    },
+    "num_barriers": {
+      "auxiliary": false,
+      "key": "num_barriers",
+      "note": "input_param: zero outside-Lean barriers",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "num_compared_theorems": {
+      "auxiliary": false,
+      "key": "num_compared_theorems",
+      "note": "input_param: 27 compared Lean 4 statements C01-C27 in comparator.json",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "num_corollary_stmts": {
+      "auxiliary": false,
+      "key": "num_corollary_stmts",
+      "note": "input_param: 2 packaging corollaries (Thm. 19, Cor. 27)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "num_main_groups": {
+      "auxiliary": false,
+      "key": "num_main_groups",
+      "note": "input_param: 6 theorem groups in MultiSpeciesLatticeGas",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "num_main_results": {
+      "auxiliary": false,
+      "key": "num_main_results",
+      "note": "input_param: 14 core general theorems across 6 groups (Thms. 6, 7, 8, 11, 12, 13, 15, 18, 20, 23, 24, 25; Props. 14, 21)",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "num_nonvacuity_witnesses": {
+      "auxiliary": false,
+      "key": "num_nonvacuity_witnesses",
+      "note": "input_param: 25 non-vacuity witness theorems inside Sanity.lean",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "num_sanity_theorems": {
+      "auxiliary": false,
+      "key": "num_sanity_theorems",
+      "note": "input_param: 73 public theorems in Sanity.lean (including 25 non-vacuity witnesses)",
+      "ratio": null,
+      "raw": "73",
+      "tex": "73",
+      "word": "seventy-three"
+    },
+    "num_supporting_stmts": {
+      "auxiliary": false,
+      "key": "num_supporting_stmts",
+      "note": "input_param: 7 supporting lemmas and identities (Thms. 1, 3; Props. 2, 10, 22; Lemmas 4, 5)",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "num_verified_decls": {
+      "auxiliary": false,
+      "key": "num_verified_decls",
+      "note": "input_param: 68 #print axioms-verified declarations in Verify.lean",
+      "ratio": null,
+      "raw": "68",
+      "tex": "68",
+      "word": "sixty-eight"
+    },
+    "num_witness_cert_stmts": {
+      "auxiliary": false,
+      "key": "num_witness_cert_stmts",
+      "note": "input_param: 4 concrete witnesses and rational certificates (Props. 9, 16, 17, 26)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "prop23_42_hi": {
+      "auxiliary": false,
+      "key": "prop23_42_hi",
+      "note": "",
+      "ratio": null,
+      "raw": "0.274292",
+      "tex": "0.274292",
+      "word": null
+    },
+    "prop23_42_lo": {
+      "auxiliary": false,
+      "key": "prop23_42_lo",
+      "note": "",
+      "ratio": null,
+      "raw": "0.274291",
+      "tex": "0.274291",
+      "word": null
+    },
+    "prop23_43_hi": {
+      "auxiliary": false,
+      "key": "prop23_43_hi",
+      "note": "",
+      "ratio": null,
+      "raw": "0.240254",
+      "tex": "0.240254",
+      "word": null
+    },
+    "prop23_43_lo": {
+      "auxiliary": false,
+      "key": "prop23_43_lo",
+      "note": "",
+      "ratio": null,
+      "raw": "0.240253",
+      "tex": "0.240253",
+      "word": null
+    },
+    "prop23_63_hi": {
+      "auxiliary": false,
+      "key": "prop23_63_hi",
+      "note": "",
+      "ratio": null,
+      "raw": "0.15726",
+      "tex": "0.157260",
+      "word": null
+    },
+    "prop23_63_lo": {
+      "auxiliary": false,
+      "key": "prop23_63_lo",
+      "note": "",
+      "ratio": null,
+      "raw": "0.157259",
+      "tex": "0.157259",
+      "word": null
+    },
+    "ring_ac_q3": {
+      "auxiliary": false,
+      "key": "ring_ac_q3",
+      "note": "",
+      "ratio": null,
+      "raw": "0.133974",
+      "tex": "0.133974",
+      "word": null
+    },
+    "ring_c12_absz": {
+      "auxiliary": false,
+      "key": "ring_c12_absz",
+      "note": "",
+      "ratio": null,
+      "raw": "0.1353065557379577",
+      "tex": "0.135307",
+      "word": null
+    },
+    "ring_c12_invdn2": {
+      "auxiliary": false,
+      "key": "ring_c12_invdn2",
+      "note": "",
+      "ratio": null,
+      "raw": "0.139383",
+      "tex": "0.139383",
+      "word": null
+    },
+    "ring_c12_n2gap": {
+      "auxiliary": false,
+      "key": "ring_c12_n2gap",
+      "note": "",
+      "ratio": null,
+      "raw": "0.19180217122507326",
+      "tex": "0.1918",
+      "word": null
+    },
+    "ring_c20_absz": {
+      "auxiliary": false,
+      "key": "ring_c20_absz",
+      "note": "",
+      "ratio": null,
+      "raw": "0.1344525820036762",
+      "tex": "0.134453",
+      "word": null
+    },
+    "ring_c20_invdn2": {
+      "auxiliary": false,
+      "key": "ring_c20_invdn2",
+      "note": "",
+      "ratio": null,
+      "raw": "0.135897",
+      "tex": "0.135897",
+      "word": null
+    },
+    "ring_c20_n2gap": {
+      "auxiliary": false,
+      "key": "ring_c20_n2gap",
+      "note": "",
+      "ratio": null,
+      "raw": "0.1911943152459461",
+      "tex": "0.1912",
+      "word": null
+    },
+    "ring_c40_absz": {
+      "auxiliary": false,
+      "key": "ring_c40_absz",
+      "note": "",
+      "ratio": null,
+      "raw": "0.13409393316721901",
+      "tex": "0.134094",
+      "word": null
+    },
+    "ring_c40_invdn2": {
+      "auxiliary": false,
+      "key": "ring_c40_invdn2",
+      "note": "",
+      "ratio": null,
+      "raw": "0.134453",
+      "tex": "0.134453",
+      "word": null
+    },
+    "ring_c40_n2gap": {
+      "auxiliary": false,
+      "key": "ring_c40_n2gap",
+      "note": "",
+      "ratio": null,
+      "raw": "0.1909391226522672",
+      "tex": "0.1909",
+      "word": null
+    },
+    "ring_c4_absz": {
+      "auxiliary": false,
+      "key": "ring_c4_absz",
+      "note": "",
+      "ratio": null,
+      "raw": "0.14680703592598204",
+      "tex": "0.146807",
+      "word": null
+    },
+    "ring_c4_invdn2": {
+      "auxiliary": false,
+      "key": "ring_c4_invdn2",
+      "note": "",
+      "ratio": null,
+      "raw": "0.190984",
+      "tex": "0.190984",
+      "word": null
+    },
+    "ring_c4_n2gap": {
+      "auxiliary": false,
+      "key": "ring_c4_n2gap",
+      "note": "",
+      "ratio": null,
+      "raw": "0.20531903536673113",
+      "tex": "0.2053",
+      "word": null
+    },
+    "ring_c6_absz": {
+      "auxiliary": false,
+      "key": "ring_c6_absz",
+      "note": "",
+      "ratio": null,
+      "raw": "0.13940113835413076",
+      "tex": "0.139401",
+      "word": null
+    },
+    "ring_c6_invdn2": {
+      "auxiliary": false,
+      "key": "ring_c6_invdn2",
+      "note": "",
+      "ratio": null,
+      "raw": "0.156930",
+      "tex": "0.156930",
+      "word": null
+    },
+    "ring_c6_n2gap": {
+      "auxiliary": false,
+      "key": "ring_c6_n2gap",
+      "note": "",
+      "ratio": null,
+      "raw": "0.19535551698849885",
+      "tex": "0.1954",
+      "word": null
+    },
+    "ring_c8_absz": {
+      "auxiliary": false,
+      "key": "ring_c8_absz",
+      "note": "",
+      "ratio": null,
+      "raw": "0.1369914453351983",
+      "tex": "0.136991",
+      "word": null
+    },
+    "ring_c8_invdn2": {
+      "auxiliary": false,
+      "key": "ring_c8_invdn2",
+      "note": "",
+      "ratio": null,
+      "raw": "0.146447",
+      "tex": "0.146447",
+      "word": null
+    },
+    "ring_c8_n2gap": {
+      "auxiliary": false,
+      "key": "ring_c8_n2gap",
+      "note": "",
+      "ratio": null,
+      "raw": "0.19307834365676513",
+      "tex": "0.1931",
+      "word": null
+    },
+    "tem_gain_max_1d": {
+      "auxiliary": false,
+      "key": "tem_gain_max_1d",
+      "note": "",
+      "ratio": null,
+      "raw": "27.0",
+      "tex": "27.0",
+      "word": null
+    },
+    "tem_gain_min_1d": {
+      "auxiliary": false,
+      "key": "tem_gain_min_1d",
+      "note": "",
+      "ratio": null,
+      "raw": "4.4",
+      "tex": "4.4",
+      "word": null
+    }
+  }
+}
